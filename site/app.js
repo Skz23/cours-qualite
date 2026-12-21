@@ -435,10 +435,13 @@
       <li><b>Q11</b> Poka Yoke : le corrigé dit Contrôler, comme ${r("p. 268, 434")}, mais ${r("p. 39, 432")} le placent en Améliorer. Le site garde Contrôler, avec une note.</li>
       <li><b>Q77</b> 1,5σ : ${r("p. 1034")} parle d'un déréglage de ±1,5σ « non détectable » (convention DPMO) ; les courbes d'efficacité ${r("p. 817")} : n = 5, un décalage de 1σ échappe à un point environ 77 % du temps.</li>
       <li><b>Q86</b> Stock de sécurité : le délai fournisseur compte aussi en théorie ; les cours ne permettent pas de trancher.</li>
-      <li>%R&R : ${r("p. 471, 910")} disent 10-20 % acceptable et 20-30 % selon les coûts ; Minitab ${r("p. 911")} dit 10-30 % « limite ».</li>
+      <li>%R&R : les seuils varient selon la source. ${r("p. 471")} : &lt; 10 % souhaitable, 10-20 % acceptable, 20-30 % acceptable selon l'application et les coûts, &gt; 30 % à améliorer. ${r("p. 910")} : 10-20 % « limite ». Minitab ${r("p. 911")} : 10-30 % « limite ». Tous s'accordent sur &lt; 10 % bon et &gt; 30 % inacceptable.</li>
+      <li>Exemple d'examen 2023, Q1 (Kano) : la réponse officielle est « catégoriser les fonctions du produit », comme la fiche ${r("p. 643")}. Les notes personnelles ${r("p. 54")} parlent d'« évaluer les attentes des clients ».</li>
       <li>Seuil « capable » : 1,33 (ISO 9000) ou 1,66 (QS 9000) ${r("(p. 1033)")}.</li></ul>
     <h3>Sujets du corrigé non couverts par les cours</h3>
-      <p>Double boîte, méthode périodique, PDP, CBN, PIC, données techniques, lot économique, Wilson, stock de sécurité et taux de service (Q15-17, 53-58, 86-90). Les cours ne font que les citer ${r("(p. 28, 650, 661, 672)")}. Ces questions sont gardées avec la mention « Non couvert par les cours » et la réponse du corrigé.</p>
+      <p>Double boîte, méthode périodique, PDP, CBN, PIC, données techniques, lot économique, Wilson, stock de sécurité et taux de service (Q15-17, 52-58, 86-90). Les cours ne font que les citer ${r("(p. 28, 650, 661, 672)")}. Ces questions sont gardées avec la mention « Non couvert par les cours » et la réponse du corrigé.</p>
+    <h3>Explications reprises du corrigé</h3>
+      <p>Pour Q40 (difficulté du SPC : l'adhésion des opérateurs), Q95 (postes en série et variabilité) et Q105 (addition des variances), je n'ai pas trouvé d'explication directe dans les cours : l'explication donnée suit le corrigé.</p>
     <h3>Questions [FIGURE]</h3>
       <p>Les figures des questions 5, 6, 7, 8, 9, 13, 14, 52 et 98 ont été fournies à part et sont intégrées. Les réponses du corrigé sont cohérentes avec les figures et avec les cours. La 52 (MRP) reste « non couverte par les cours ». Les questions 97 et 106 décrivent leur figure dans le texte. Les images des exemples d'examen Q5 et Q6 viennent du PDF d'exemple 2023.</p>
     <h3>Questions ajoutées</h3>
