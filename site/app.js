@@ -27,14 +27,8 @@
   function load() {
     let s = null;
     try { s = JSON.parse(localStorage.getItem(KEY)); } catch (e) { s = null; }
-    if (!s) {
-      s = { stats: {}, erreurs: {}, exams: [], exam: null };
-      // « Mes erreurs » pré-remplie avec les questions du test ARCHE.
-      Q.filter(q => q.ratee).forEach(q => { s.erreurs[q.id] = "ARCHE"; });
-    }
+    if (!s) s = { stats: {}, erreurs: {}, exams: [], exam: null };
     s.stats = s.stats || {}; s.erreurs = s.erreurs || {}; s.exams = s.exams || [];
-    // Mise à jour : les questions [FIGURE] ratées (13, 98) ont maintenant leur image.
-    if (!s.figures) { ["Q13", "Q98"].forEach(id => { if (!s.stats[id]) s.erreurs[id] = "ARCHE"; }); s.figures = 1; }
     return s;
   }
   let S = load();
@@ -81,7 +75,6 @@
     if (q.src === "AJOUT") t += `<span class="tag aj" title="Question écrite à partir des cours, page citée">Ajoutée (cours)</span>`;
     if (q.src === "EXAMEN 2023") t += `<span class="tag ex">Exemple d'examen 2023</span>`;
     if (q.hc) t += `<span class="tag hc" title="Sujet non détaillé dans les cours">Non couvert par les cours</span>`;
-    if (q.ratee) t += `<span class="tag r">Ratée au test ARCHE</span>`;
     if (q.e.includes("⚠")) t += `<span class="tag hc">⚠ à noter</span>`;
     return t;
   }
@@ -202,11 +195,11 @@
     const ids = Object.keys(S.erreurs).filter(id => BYID[id]);
     let h = `<h1>Mes erreurs</h1>`;
     if (!ids.length) { app.innerHTML = h + `<div class="card">Aucune erreur en attente. Bravo !</div>`; return; }
-    h += `<div class="card"><p>${ids.length} question(s) à rejouer. Elles comprennent les questions du test ARCHE et celles que vous ratez ici. Une question juste en mode « Rejouer » sort de la liste.</p>
-      <button class="btn" id="rejouer">Rejouer mes erreurs</button></div><div class="card"><table><tr><th>Question</th><th>Phase</th><th>Origine</th><th></th></tr>`;
+    h += `<div class="card"><p>${ids.length} question(s) à rejouer. Ce sont les questions que vous avez ratées sur le site. Une question juste en mode « Rejouer » sort de la liste.</p>
+      <button class="btn" id="rejouer">Rejouer mes erreurs</button></div><div class="card"><table><tr><th>Question</th><th>Phase</th><th></th></tr>`;
     ids.forEach(id => {
       const q = BYID[id];
-      h += `<tr><td>${esc(q.q.length > 90 ? q.q.slice(0, 90) + "…" : q.q)}</td><td>${PNOM[q.phase]}</td><td>${S.erreurs[id] === "ARCHE" ? "Test ARCHE" : "Site"}</td><td><button class="btn sec" data-rm="${id}" style="font-size:.75rem;padding:.2rem .5rem">Retirer</button></td></tr>`;
+      h += `<tr><td>${esc(q.q.length > 90 ? q.q.slice(0, 90) + "…" : q.q)}</td><td>${PNOM[q.phase]}</td><td><button class="btn sec" data-rm="${id}" style="font-size:.75rem;padding:.2rem .5rem">Retirer</button></td></tr>`;
     });
     app.innerHTML = h + `</table></div>`;
     $("#rejouer").onclick = () => { serie = { ids: shuffle(ids), i: 0, ok: 0, fait: 0, mode: "erreurs", titre: "Mes erreurs" }; afficherSerie(); };
@@ -293,7 +286,7 @@
         <p>Même format que la certification : <b>6 QCM, 100 questions, 3 h</b>, au choix de la navigation entre les QCM.</p>
         <table><tr><th>QCM</th><th>Questions</th><th>Durée indicative</th><th>Questions disponibles</th></tr>
         ${PHASES.map(p => `<tr><td>${p.nom}</td><td>${p.n}</td><td>${p.min} min</td><td>${Q.filter(q => q.phase === p.id).length}</td></tr>`).join("")}</table>
-        <p class="muted">Tirage au hasard dans la banque : questions du test ARCHE (sans les [FIGURE] mises de côté), exemples d'examen 2023 et questions ajoutées à partir des cours.
+        <p class="muted">Tirage au hasard dans la banque : questions du test ARCHE, exemples d'examen 2023 et questions ajoutées à partir des cours.
         Notation : 1 point par question ; une case fausse cochée retire une part de point, sans passer sous 0 par question.
         Le barème exact de l'examen n'est pas publié : celui-ci est une hypothèse. Reçu si total ≥ 70 et chaque QCM ≥ 50 %.</p>
         <p class="muted">Vos réponses sont enregistrées à chaque clic : vous pouvez fermer la page et reprendre.</p>

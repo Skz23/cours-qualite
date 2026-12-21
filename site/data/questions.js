@@ -19,7 +19,6 @@ window.QUESTIONS = [
 432
 ],
 "e": "Analyser = découvrir les causes racines et prouver statistiquement Y = f(X) ; c'est la phase la plus longue (p. 484).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -43,7 +42,6 @@ window.QUESTIONS = [
 659
 ],
 "e": "Le Kanban est une « méthode d'appel par l'aval » qui simplifie le pilotage. Il ne supprime pas tout stock, « kanban » veut dire étiquette, et il exige des conditions : fiabilité et flexibilité du fournisseur, consommation régulière du client (p. 649-659).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -66,7 +64,6 @@ window.QUESTIONS = [
 631
 ],
 "e": "La valeur ajoutée est ce que le client est prêt à payer (p. 5, 631) : être servi à table. Imprimer l'addition, porter la commande ou rendre la monnaie sont des NVA nécessaires.",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -90,7 +87,6 @@ window.QUESTIONS = [
 634
 ],
 "e": "CTQ = Critical To Quality : besoin client traduit en caractéristique mesurable (p. 446, 634).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -114,7 +110,6 @@ window.QUESTIONS = [
 883
 ],
 "e": "La forme est en cloche. Mais un histogramme ne prouve pas la normalité (il faut un test de normalité, p. 883), et sans tolérances on ne peut rien dire de la capabilité. Il montre la forme de la distribution (p. 369).",
-"ratee": false,
 "hc": false,
 "multi": false,
 "img": "img/figures/q5.png"
@@ -139,7 +134,6 @@ window.QUESTIONS = [
 954
 ],
 "e": "p = 0,000 < 0,05 : on rejette H0, au moins une moyenne est différente, pas forcément toutes (p. 954, 985).",
-"ratee": false,
 "hc": false,
 "multi": false,
 "img": "img/figures/q6.png"
@@ -165,7 +159,6 @@ window.QUESTIONS = [
 512
 ],
 "e": "R² = 96,6 % et résidus valides : normaux (AD p = 0,841), sans structure face aux valeurs ajustées ni à l'ordre. La régression est exploitable et la corrélation est forte (p. 979, 983).",
-"ratee": false,
 "hc": false,
 "multi": false,
 "img": "img/figures/q7.png"
@@ -189,7 +182,6 @@ window.QUESTIONS = [
 979
 ],
 "e": "Le graphique des résidus en fonction de l'ordre montre une tendance nette : les résidus ne sont ni indépendants ni stables. Les conditions de la régression ne sont pas remplies, on ne peut pas conclure (p. 979).",
-"ratee": false,
 "hc": false,
 "multi": false,
 "img": "img/figures/q8.png"
@@ -213,7 +205,6 @@ window.QUESTIONS = [
 970
 ],
 "e": "p = 0,001 < 0,05 et l'IC à 95 % de la différence (−10,89 ; −2,81) ne contient pas 0 : les moyennes des populations sont différentes (p. 954, 970).",
-"ratee": false,
 "hc": false,
 "multi": false,
 "img": "img/figures/q9.png"
@@ -237,7 +228,6 @@ window.QUESTIONS = [
 750
 ],
 "e": "Avec des limites à ±3σ, la probabilité qu'un point sorte alors que le procédé est bien réglé est 0,27 % : c'est le risque α (risque fournisseur) (p. 750, 811).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -263,7 +253,6 @@ window.QUESTIONS = [
 432
 ],
 "e": "Le corrigé place le Poka Yoke en Contrôler (standardiser/pérenniser : p. 268, 434). Attention : d'autres pages des cours le placent en Améliorer (p. 39, 432).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -286,7 +275,6 @@ window.QUESTIONS = [
 546
 ],
 "e": "Le Black Belt est chef de projet dédié à 100 % au 6σ ; il forme et accompagne les Green Belts (p. 435, 546).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -309,7 +297,6 @@ window.QUESTIONS = [
 965
 ],
 "e": "Les boîtes semblent différentes en position et en dispersion, mais une boîte à moustaches ne prouve rien : il faut un test (test t ou ANOVA pour les moyennes, égalité des variances) (p. 965).",
-"ratee": false,
 "hc": false,
 "multi": false,
 "img": "img/figures/q13.png"
@@ -334,7 +321,6 @@ window.QUESTIONS = [
 501
 ],
 "e": "Le rapport n'affiche aucune p-value de test de normalité : on ne peut pas conclure sur la loi (p. 883). Les * de la boîte à moustaches sont des valeurs aberrantes (p. 501), qui à elles seules ne permettent pas de conclure non plus.",
-"ratee": false,
 "hc": false,
 "multi": false,
 "img": "img/figures/q14.png"
@@ -358,7 +344,6 @@ window.QUESTIONS = [
 661
 ],
 "e": "Notion non détaillée dans les cours (seulement citée) : réponse et explication d'après le corrigé ARCHE. En double boîte, une boîte couvre le point de commande + le stock de sécurité.",
-"ratee": false,
 "hc": true,
 "multi": false
 },
@@ -378,7 +363,6 @@ window.QUESTIONS = [
 ],
 "p": [],
 "e": "Notion non détaillée dans les cours (seulement citée) : réponse et explication d'après le corrigé ARCHE. La méthode périodique (commande à date fixe) est la plus éloignée du Juste à Temps.",
-"ratee": false,
 "hc": true,
 "multi": false
 },
@@ -401,7 +385,6 @@ window.QUESTIONS = [
 661
 ],
 "e": "Notion non détaillée dans les cours (seulement citée) : réponse et explication d'après le corrigé ARCHE. Le double bac simplifie la gestion de l'article (pas de calcul : on recommande quand le premier bac est vide).",
-"ratee": false,
 "hc": true,
 "multi": false
 },
@@ -425,7 +408,6 @@ window.QUESTIONS = [
 966
 ],
 "e": "Y continu, X discret à plus de 2 modalités (4 fournisseurs) : ANOVA (p. 508, 966).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -450,7 +432,6 @@ window.QUESTIONS = [
 985
 ],
 "e": "Pour l'ANOVA et la régression, on vérifie que les résidus sont normaux, indépendants et stables (p. 967, 979).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -474,7 +455,6 @@ window.QUESTIONS = [
 968
 ],
 "e": "Le test d'égalité des variances de Minitab donne Bartlett (si normalité) ET Levene (sans normalité) : aucune vérification préalable n'est exigée (p. 968, 971).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -498,7 +478,6 @@ window.QUESTIONS = [
 970
 ],
 "e": "Le test t suppose la normalité des échantillons (et des mesures indépendantes) (p. 967).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -522,7 +501,6 @@ window.QUESTIONS = [
 985
 ],
 "e": "L'ANOVA compare des moyennes : H0 µA = µB = … (p. 985).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -545,7 +523,6 @@ window.QUESTIONS = [
 943
 ],
 "e": "H0 est l'hypothèse « pas d'écart », c'est-à-dire d'égalité (p. 509).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -569,7 +546,6 @@ window.QUESTIONS = [
 500
 ],
 "e": "L'histogramme sert d'abord à visualiser la forme de la distribution (p. 369, 498).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -592,7 +568,6 @@ window.QUESTIONS = [
 634
 ],
 "e": "Les CTQ déclinent les besoins du client en exigences puis en caractéristiques mesurables : Besoin → Exigences → Caractéristiques → Spécification (p. 446, 634).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -621,7 +596,6 @@ window.QUESTIONS = [
 463
 ],
 "e": "La charte (7 cases : problème, indicateurs/objectifs, gains/coûts, périmètre, équipe, risques, planning) définit le problème, ses frontières et ses contraintes. C'est un contrat entre sponsor et chef de projet (p. 456-463).",
-"ratee": false,
 "hc": false,
 "multi": true
 },
@@ -644,7 +618,6 @@ window.QUESTIONS = [
 436
 ],
 "e": "Le 6σ (DMAIC) s'applique aux problèmes dont la solution est inconnue a priori ; c'est un des critères de sélection d'un projet (p. 410, 436).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -667,7 +640,6 @@ window.QUESTIONS = [
 48
 ],
 "e": "Fonction perte de Taguchi : L = K(X − cible)², la perte croît avec le carré de l'écart à la cible (p. 778).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -690,7 +662,6 @@ window.QUESTIONS = [
 947
 ],
 "e": "Théorème central limite : un phénomène soumis à de nombreux facteurs indépendants et du même ordre de grandeur suit une loi normale (p. 753).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -714,7 +685,6 @@ window.QUESTIONS = [
 636
 ],
 "e": "Le SMED réduit le temps de changement de série, ce qui permet des lots plus petits, donc moins de stock moyen (p. 27, 258, 636).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -737,7 +707,6 @@ window.QUESTIONS = [
 679
 ],
 "e": "La théorie des contraintes (TOC) est d'Eliyahu Goldratt, livre « Le But », 1984 (p. 679).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -759,7 +728,6 @@ window.QUESTIONS = [
 680
 ],
 "e": "Devise de la TOC : « la somme des optima locaux n'est pas l'optimum global » (p. 680).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -783,7 +751,6 @@ window.QUESTIONS = [
 723
 ],
 "e": "La variabilité impose des stocks tampons ; les stocks cachent les problèmes (analogie du bateau, p. 659 ; loi de Little p. 12).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -807,7 +774,6 @@ window.QUESTIONS = [
 648
 ],
 "e": "VOC = Voice Of the Customer, la voix du client (p. 52, 444, 648).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -831,7 +797,6 @@ window.QUESTIONS = [
 696
 ],
 "e": "La VSM visualise le flux de valeur pour l'aligner sur la demande client (takt time, flux tiré) (p. 691-704).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -855,7 +820,6 @@ window.QUESTIONS = [
 740
 ],
 "e": "La carte de contrôle est un outil de maîtrise du procédé (causes communes vs spéciales), pas un tri des produits ; le contrôle à 100 % est inefficace (p. 638, 740).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -878,7 +842,6 @@ window.QUESTIONS = [
 357
 ],
 "e": "Le DMAIC est une méthode de résolution de problèmes, comme le PDCA, le 8D ou l'A3 (p. 132, 357).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -902,7 +865,6 @@ window.QUESTIONS = [
 635
 ],
 "e": "Kaizen = KAI (changement) + ZEN (mieux) : petites améliorations continues sur le terrain (p. 344-351, 635).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -928,7 +890,6 @@ window.QUESTIONS = [
 637
 ],
 "e": "Le management visuel diffuse l'information, rend les problèmes visibles et prévient les erreurs (Poka Yoke au sommet de la pyramide) (p. 637). Il ne doit pas cacher le négatif.",
-"ratee": false,
 "hc": false,
 "multi": true
 },
@@ -948,7 +909,6 @@ window.QUESTIONS = [
 ],
 "p": [],
 "e": "Explication d'après le corrigé : la difficulté principale du SPC est humaine, faire adhérer les opérateurs (non détaillé dans les cours).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -972,7 +932,6 @@ window.QUESTIONS = [
 636
 ],
 "e": "Le SMED raccourcit les changements de série (de la dernière pièce bonne à la première pièce bonne), ce qui permet de diminuer la taille des lots (p. 27, 258, 636).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -997,7 +956,6 @@ window.QUESTIONS = [
 943
 ],
 "e": "Risque α : conclure à un écart alors que H0 est vraie (condamner un innocent) (p. 509-510).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -1022,7 +980,6 @@ window.QUESTIONS = [
 943
 ],
 "e": "Risque β : conclure à l'absence d'écart alors qu'il existe (acquitter un coupable) (p. 509-510).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -1044,7 +1001,6 @@ window.QUESTIONS = [
 811
 ],
 "e": "Carte de contrôle : α = risque fournisseur (déréglage conclu à tort), β = risque client (déréglage non vu) (p. 811).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -1069,7 +1025,6 @@ window.QUESTIONS = [
 432
 ],
 "e": "Le SIPOC est un outil de la phase Définir (p. 268, 432, 451).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -1093,7 +1048,6 @@ window.QUESTIONS = [
 8
 ],
 "e": "Takt time = temps disponible / demande client : le rythme auquel le client achète (p. 8, 633, 644).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -1117,7 +1071,6 @@ window.QUESTIONS = [
 714
 ],
 "e": "Norme NF E 60-182 : TRS = temps utile / temps requis ; TRG = temps utile / temps d'ouverture, il inclut donc les arrêts planifiés (p. 7, 714).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -1140,7 +1093,6 @@ window.QUESTIONS = [
 965
 ],
 "e": "La boîte à moustaches compare visuellement des groupes (Q1, médiane, Q3) ; prouver une différence demande un test (p. 501, 965).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -1164,7 +1116,6 @@ window.QUESTIONS = [
 486
 ],
 "e": "Le diagramme causes-effet (6M) classe et visualise toutes les causes potentielles (p. 363-366).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -1191,7 +1142,6 @@ window.QUESTIONS = [
 672
 ],
 "e": "Les deux piliers du temple Toyota : Juste À Temps (quantité) et Jidoka (qualité) (p. 257, 672).",
-"ratee": false,
 "hc": false,
 "multi": true
 },
@@ -1216,7 +1166,6 @@ window.QUESTIONS = [
 972
 ],
 "e": "Y discret (conforme / non conforme) et X discret (site) : test du Khi 2 (p. 508, 966).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -1238,7 +1187,6 @@ window.QUESTIONS = [
 650
 ],
 "e": "Notion non détaillée dans les cours (seulement citée) : réponse et explication d'après le corrigé ARCHE. Période 3 : 70 − 80 = −10, donc besoin net de 10. Le lot de 100 lancé en période 2 (délai 1) arrive : stock disponible = 70 + 100 − 80 = 90.",
-"ratee": false,
 "hc": true,
 "multi": false,
 "img": "img/figures/q52.png"
@@ -1264,7 +1212,6 @@ window.QUESTIONS = [
 650
 ],
 "e": "Notion non détaillée dans les cours (seulement citée) : réponse et explication d'après le corrigé ARCHE.",
-"ratee": false,
 "hc": true,
 "multi": true
 },
@@ -1287,7 +1234,6 @@ window.QUESTIONS = [
 672
 ],
 "e": "Notion non détaillée dans les cours (seulement citée) : réponse et explication d'après le corrigé ARCHE. Ordre : PIC → PDP → CBN.",
-"ratee": false,
 "hc": true,
 "multi": false
 },
@@ -1309,7 +1255,6 @@ window.QUESTIONS = [
 650
 ],
 "e": "Notion non détaillée dans les cours (seulement citée) : réponse et explication d'après le corrigé ARCHE.",
-"ratee": false,
 "hc": true,
 "multi": false
 },
@@ -1331,7 +1276,6 @@ window.QUESTIONS = [
 650
 ],
 "e": "Notion non détaillée dans les cours (seulement citée) : réponse et explication d'après le corrigé ARCHE. Données techniques : nomenclatures, gammes, articles, postes de charge.",
-"ratee": false,
 "hc": true,
 "multi": false
 },
@@ -1353,7 +1297,6 @@ window.QUESTIONS = [
 672
 ],
 "e": "Notion non détaillée dans les cours (seulement citée) : réponse et explication d'après le corrigé ARCHE. Le PDP porte sur les articles à demande indépendante.",
-"ratee": false,
 "hc": true,
 "multi": false
 },
@@ -1375,7 +1318,6 @@ window.QUESTIONS = [
 672
 ],
 "e": "Notion non détaillée dans les cours (seulement citée) : réponse et explication d'après le corrigé ARCHE.",
-"ratee": false,
 "hc": true,
 "multi": false
 },
@@ -1399,7 +1341,6 @@ window.QUESTIONS = [
 707
 ],
 "e": "Muda = gaspillage, Mura = variabilité, Muri = excès, surcharge, pénibilité (p. 256, 671).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -1421,7 +1362,6 @@ window.QUESTIONS = [
 410
 ],
 "e": "Problème simple, solution connue a priori, traité en une journée : Kaizen (p. 410).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -1445,7 +1385,6 @@ window.QUESTIONS = [
 488
 ],
 "e": "Les 5 Pourquoi cherchent une cause unique avec l'opérateur, sur le terrain (p. 365-366, 488).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -1467,7 +1406,6 @@ window.QUESTIONS = [
 410
 ],
 "e": "Problème récurrent mesurable, origine et solution inconnues : démarche 6σ DMAIC (p. 410).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -1490,7 +1428,6 @@ window.QUESTIONS = [
 684
 ],
 "e": "En TOC, tout gain de temps sur un non-goulot est un leurre (p. 683-684). Les autres propositions sont des règles de la TOC.",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -1518,7 +1455,6 @@ window.QUESTIONS = [
 794
 ],
 "e": "La carte sert à détecter les causes spéciales et à permettre à l'opérateur de voir un déréglage ; en réduisant la variabilité, elle permet d'alléger le contrôle de conformité (p. 638, 742, 794).",
-"ratee": false,
 "hc": false,
 "multi": true
 },
@@ -1542,7 +1478,6 @@ window.QUESTIONS = [
 971
 ],
 "e": "La régularité est une question de dispersion : test d'égalité des variances (p. 508, 971).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -1565,7 +1500,6 @@ window.QUESTIONS = [
 1038
 ],
 "e": "Les limites de contrôle (variation naturelle) ne sont pas des tolérances : les comparer n'a pas de sens (p. 513).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -1587,7 +1521,6 @@ window.QUESTIONS = [
 804
 ],
 "e": "L'écart type des moyennes vaut σ/√n : les limites de la carte X̄ sont plus serrées que celles des individuels (p. 804).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -1610,7 +1543,6 @@ window.QUESTIONS = [
 750
 ],
 "e": "Hors ±3σ : 100 − 99,73 = 0,27 % (p. 423).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -1632,7 +1564,6 @@ window.QUESTIONS = [
 423
 ],
 "e": "±2σ contient 95,44 % des valeurs : 10 ± 2 × 2 = (6 ; 14) (p. 423).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -1653,7 +1584,6 @@ window.QUESTIONS = [
 357
 ],
 "e": "Traiter le symptôme ne supprime pas la cause : « trouver la cause avant la solution » (p. 352-357).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -1676,7 +1606,6 @@ window.QUESTIONS = [
 255
 ],
 "e": "L'Andon (« lampe ») est un signal lumineux ou sonore, outil du Jidoka (p. 255, 645).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -1699,7 +1628,6 @@ window.QUESTIONS = [
 9
 ],
 "e": "Le Poka Yoke est un détrompeur, un système anti-erreur (contact, signalement, démarrage) (p. 9, 645).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -1721,7 +1649,6 @@ window.QUESTIONS = [
 1028
 ],
 "e": "Formulaire : nombre de classes Kt = 1 + 10 log(N)/3 ≈ 6,7 ou √N ≈ 7,1, soit 7 classes pour N = 50 (p. 1028).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -1747,7 +1674,6 @@ window.QUESTIONS = [
 672
 ],
 "e": "Un des 3 principes du Lean : remise en cause permanente (p. 670-672).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -1770,7 +1696,6 @@ window.QUESTIONS = [
 410
 ],
 "e": "DMAIC, 8D et A3 sont des méthodes de résolution de problèmes ; le SMED est une technique de changement rapide d'outil (p. 399, 410).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -1794,7 +1719,6 @@ window.QUESTIONS = [
 671
 ],
 "e": "Le corrigé traite d'abord la variabilité (Mura), puis la surcharge (Muri), puis les gaspillages (Muda) ; voir le schéma des 3 M (p. 707).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -1817,7 +1741,6 @@ window.QUESTIONS = [
 1034
 ],
 "e": "D'après le corrigé, une carte X̄-R (n = 5) détecte très probablement un déréglage de 1,5σ. Nuance des cours : les courbes d'efficacité (p. 817) montrent qu'un décalage de 1σ échappe environ 77 % du temps à un point. La p. 1034 parle d'un déréglage de ±1,5σ « non détectable » pour la convention des DPMO.",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -1839,7 +1762,6 @@ window.QUESTIONS = [
 644
 ],
 "e": "Les cours parlent de produire « au plus juste » (p. 633, 644). ⚠ Le corrigé ARCHE donnait « agile », un terme qui n'apparaît pas dans les cours. Le site suit les cours.",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -1862,7 +1784,6 @@ window.QUESTIONS = [
 632
 ],
 "e": "Fiche 5S : « éliminer le temps perdu à chercher ses outils ou équipements » (p. 632).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -1887,7 +1808,6 @@ window.QUESTIONS = [
 480
 ],
 "e": "La phase Mesurer recueille les données sur l'existant (p. 465-466).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -1910,7 +1830,6 @@ window.QUESTIONS = [
 244
 ],
 "e": "Définir, Mesurer, Analyser, Améliorer, Maîtriser (p. 429 ; NF X06-091 p. 244).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -1937,7 +1856,6 @@ window.QUESTIONS = [
 714
 ],
 "e": "Pertes de TRS : arrêts subis (pannes, réglages, changements), écarts de cadence et micro-arrêts, non-qualité. Les arrêts planifiés et la fermeture ne sont pas dans le temps requis (p. 633, 714).",
-"ratee": false,
 "hc": false,
 "multi": true
 },
@@ -1960,7 +1878,6 @@ window.QUESTIONS = [
 518
 ],
 "e": "Choix des solutions : efficacité/impact face au coût, à la faisabilité ou à l'effort (matrice p. 376 ; Effet/Faisabilité/Économie p. 518).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -1985,7 +1902,6 @@ window.QUESTIONS = [
 642
 ],
 "e": "Cellule en U : moins d'en-cours, meilleure visibilité des flux, plus de flexibilité (p. 642).",
-"ratee": false,
 "hc": false,
 "multi": true
 },
@@ -2010,7 +1926,6 @@ window.QUESTIONS = [
 471
 ],
 "e": "R&R = Répétabilité et Reproductibilité du système de mesure (p. 469-471).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -2034,7 +1949,6 @@ window.QUESTIONS = [
 650
 ],
 "e": "Notion non détaillée dans les cours (seulement citée) : réponse et explication d'après le corrigé ARCHE. ⚠ En théorie, le délai fournisseur (e) compte aussi.",
-"ratee": false,
 "hc": true,
 "multi": true
 },
@@ -2056,7 +1970,6 @@ window.QUESTIONS = [
 423
 ],
 "e": "Notion non détaillée dans les cours (seulement citée) : réponse et explication d'après le corrigé ARCHE. Sans stock de sécurité, on ne couvre que la moyenne : 50 % (loi normale, p. 423).",
-"ratee": false,
 "hc": true,
 "multi": false
 },
@@ -2078,7 +1991,6 @@ window.QUESTIONS = [
 423
 ],
 "e": "Notion non détaillée dans les cours (seulement citée) : réponse et explication d'après le corrigé ARCHE. 80 = 2σ (σ = 40) ; P(X < µ + 2σ) ≈ 97,7 %, donc 97,5 % parmi les choix (loi normale ±2σ, p. 423).",
-"ratee": false,
 "hc": true,
 "multi": false
 },
@@ -2098,7 +2010,6 @@ window.QUESTIONS = [
 ],
 "p": [],
 "e": "Notion non détaillée dans les cours (seulement citée) : réponse et explication d'après le corrigé ARCHE. La formule de Wilson donne la quantité économique.",
-"ratee": false,
 "hc": true,
 "multi": false
 },
@@ -2118,7 +2029,6 @@ window.QUESTIONS = [
 ],
 "p": [],
 "e": "Notion non détaillée dans les cours (seulement citée) : réponse et explication d'après le corrigé ARCHE. Le modèle de Wilson minimise le coût total (lancement + possession).",
-"ratee": false,
 "hc": true,
 "multi": false
 },
@@ -2141,7 +2051,6 @@ window.QUESTIONS = [
 788
 ],
 "e": "Cpk = min(TS − X̄ ; X̄ − TI)/3σ ≤ Cp = IT/6σ : Cpk > Cp est impossible (p. 788).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -2166,7 +2075,6 @@ window.QUESTIONS = [
 423
 ],
 "e": "Cp = Cpk = 1 : procédé centré, tolérances à ±3σ, donc 0,27 % hors tolérance (p. 423, 789).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -2188,7 +2096,6 @@ window.QUESTIONS = [
 788
 ],
 "e": "Cp = Cpk quand la moyenne est au milieu des tolérances (p. 788).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -2211,7 +2118,6 @@ window.QUESTIONS = [
 1041
 ],
 "e": "Table z → DPMO : z = 5 correspond à 233 DPMO (p. 427, 1041).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -2234,7 +2140,6 @@ window.QUESTIONS = [
 723
 ],
 "e": "Explication d'après le corrigé : avec de la variabilité, les postes en série s'attendent mutuellement, donc le temps moyen entre deux produits dépasse 6 min (voir attentes et loi de Little, p. 12, 723).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -2257,7 +2162,6 @@ window.QUESTIONS = [
 58
 ],
 "e": "Stratifier, c'est séparer les données selon un facteur pouvant expliquer l'écart (p. 884). Le corrigé retient les effectifs des classes.",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -2280,7 +2184,6 @@ window.QUESTIONS = [
 1038
 ],
 "e": "Les règles de pilotage demandent toujours de « renseigner le journal du procédé » (p. 1038).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -2303,7 +2206,6 @@ window.QUESTIONS = [
 1038
 ],
 "e": "Explication d'après le corrigé : dès l'échantillon 8, la proportion de rebuts chute nettement (beaucoup de points sous la LCI). C'est une cause spéciale favorable, à conserver (p. 822). Le procédé a changé de niveau : on recalcule les limites sur la période stable qui suit, les échantillons 10 à 25.",
-"ratee": false,
 "hc": false,
 "multi": false,
 "img": "img/figures/q98.png"
@@ -2327,7 +2229,6 @@ window.QUESTIONS = [
 794
 ],
 "e": "Un point hors limites sur la carte des moyennes signifie un déréglage : il faut régler (p. 794, 1038).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -2350,7 +2251,6 @@ window.QUESTIONS = [
 546
 ],
 "e": "Le Black Belt est un chef de projet dédié à 100 % (p. 435, 546).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -2373,7 +2273,6 @@ window.QUESTIONS = [
 546
 ],
 "e": "Le Green Belt est chef de projet à temps partiel sur des projets simples (p. 546).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -2397,7 +2296,6 @@ window.QUESTIONS = [
 1033
 ],
 "e": "Cpk = 1,33 : tolérance la plus proche à 4σ de la moyenne ; limite de contrôle à 3σ, donc 1σ d'écart (p. 789, 798).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -2423,7 +2321,6 @@ window.QUESTIONS = [
 256
 ],
 "e": "Muda = gaspillage = non-valeur ajoutée (p. 256, 631).",
-"ratee": false,
 "hc": false,
 "multi": true
 },
@@ -2448,7 +2345,6 @@ window.QUESTIONS = [
 535
 ],
 "e": "6σ = 3,4 ppm (DPMO), avec un décalage de 1,5σ (p. 35, 427, 534-535).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -2468,7 +2364,6 @@ window.QUESTIONS = [
 ],
 "p": [],
 "e": "Les variances s'additionnent : √(1,5² + 4²) = √18,25 = 4,27 h (calcul du corrigé).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -2492,7 +2387,6 @@ window.QUESTIONS = [
 976
 ],
 "e": "Khi 2, p = 0,009 < 0,05 : on rejette H0, au moins un site diffère (p. 972-976).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -2516,7 +2410,6 @@ window.QUESTIONS = [
 910
 ],
 "e": "%R&R < 10 % : système de mesure acceptable (p. 471, 910).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -2539,7 +2432,6 @@ window.QUESTIONS = [
 906
 ],
 "e": "Plusieurs opérateurs : reproductibilité (p. 469).",
-"ratee": false,
 "hc": false,
 "multi": true
 },
@@ -2562,7 +2454,6 @@ window.QUESTIONS = [
 906
 ],
 "e": "Même opérateur : répétabilité (p. 469).",
-"ratee": false,
 "hc": false,
 "multi": true
 },
@@ -2586,7 +2477,6 @@ window.QUESTIONS = [
 949
 ],
 "e": "Des catégories ordonnées forment une variable discrète (ordinale) (p. 63, 949).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -2611,7 +2501,6 @@ window.QUESTIONS = [
 511
 ],
 "e": "R² = 10 % : le modèle n'explique presque rien et la p-value n'est pas donnée, donc on ne peut pas conclure (p. 979).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -2639,7 +2528,6 @@ window.QUESTIONS = [
 463
 ],
 "e": "La charte a 7 cases : problème, indicateurs et objectifs, valorisation gains/coûts, périmètre, équipe, risques, planning. Pas de solution : en 6σ elle est inconnue a priori (p. 456-463).",
-"ratee": false,
 "hc": false,
 "multi": true
 },
@@ -2662,7 +2550,6 @@ window.QUESTIONS = [
 433
 ],
 "e": "Les 3 livrables de Définir sont la charte, la description haut niveau et la synthèse VOC. Les causes racines validées sont le livrable d'Analyser (p. 433, 443).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -2685,7 +2572,6 @@ window.QUESTIONS = [
 59
 ],
 "e": "SIPOC : Fournisseurs, Entrées, Processus, Sorties, Clients (p. 451).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -2708,7 +2594,6 @@ window.QUESTIONS = [
 449
 ],
 "e": "Attente obligatoire : faible ou absente → insatisfaction ; bien satisfaite → indifférence (p. 448).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -2732,7 +2617,6 @@ window.QUESTIONS = [
 445
 ],
 "e": "Matrice des parties prenantes : Pouvoir (1 à 5), Intérêt (−5 à +5), Engagement (0 à 5) (p. 445).",
-"ratee": false,
 "hc": false,
 "multi": true
 },
@@ -2754,7 +2638,6 @@ window.QUESTIONS = [
 454
 ],
 "e": "Dedans/Dehors fixe la frontière, le périmètre de l'étude (p. 454).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -2778,7 +2661,6 @@ window.QUESTIONS = [
 436
 ],
 "e": "Parmi les 7 critères : problème connu, SMART, pas de solution a priori, lien avec la stratégie, outils 6σ applicables, données quantifiées (p. 436).",
-"ratee": false,
 "hc": false,
 "multi": true
 },
@@ -2802,7 +2684,6 @@ window.QUESTIONS = [
 437
 ],
 "e": "Bénéfice client, gains financiers, amélioration de Y (p. 437).",
-"ratee": false,
 "hc": false,
 "multi": true
 },
@@ -2825,7 +2706,6 @@ window.QUESTIONS = [
 463
 ],
 "e": "R réalise, A approuve (autorité), C est consulté, I est informé (exemple p. 463 : le DG est « I »).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -2848,7 +2728,6 @@ window.QUESTIONS = [
 244
 ],
 "e": "GB : conduire un projet simple et animer un atelier simple. Le BB conduit les projets complexes (p. 253).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -2872,7 +2751,6 @@ window.QUESTIONS = [
 482
 ],
 "e": "Cmc = (TS − TI) / (6 σmesure) ; capable si Cmc > 4 (p. 401, 479). En dessous de 3, il faut améliorer (p. 482).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -2895,7 +2773,6 @@ window.QUESTIONS = [
 910
 ],
 "e": "%R&R entre 20 et 30 % : acceptable selon l'application et les coûts (p. 471, 910). Minitab classe 10-30 % en « limite » (p. 911).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -2917,7 +2794,6 @@ window.QUESTIONS = [
 788
 ],
 "e": "Cp = IT / 6σ = 0,6 / 0,3 = 2 (p. 788).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -2939,7 +2815,6 @@ window.QUESTIONS = [
 788
 ],
 "e": "Cpk = min(TS − X̄ ; X̄ − TI) / 3σ = min(0,2 ; 0,4) / 0,15 = 1,33 (p. 788).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -2962,7 +2837,6 @@ window.QUESTIONS = [
 1033
 ],
 "e": "Cp et Cpk utilisent la dispersion court terme ; Pp et Ppk la dispersion globale, long terme (p. 788).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -2985,7 +2859,6 @@ window.QUESTIONS = [
 426
 ],
 "e": "z = min((TS − X̄)/σ ; (X̄ − TI)/σ) = min(5 ; 3) = 3, la tolérance la plus proche (p. 532).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -3008,7 +2881,6 @@ window.QUESTIONS = [
 470
 ],
 "e": "Variabilité perçue = variabilité du processus + variabilité des moyens de mesure (p. 468-470).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -3030,7 +2902,6 @@ window.QUESTIONS = [
 474
 ],
 "e": "Essai destructif : R&R emboîtée ; sinon croisée, de préférence par l'ANOVA (p. 474).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -3053,7 +2924,6 @@ window.QUESTIONS = [
 965
 ],
 "e": "La moustache s'arrête à Q3 + 1,5 × (Q3 − Q1) = 14 + 6 = 20 ; au-delà, la valeur est aberrante (*) (p. 501).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -3076,7 +2946,6 @@ window.QUESTIONS = [
 966
 ],
 "e": "Y continu, X continu : régression (p. 508, 966).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -3098,7 +2967,6 @@ window.QUESTIONS = [
 972
 ],
 "e": "ddl = (r − 1)(c − 1) = 2 × 3 = 6 (p. 972).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -3121,7 +2989,6 @@ window.QUESTIONS = [
 954
 ],
 "e": "Le test de normalité est un test de non-normalité : p < 0,05 → on rejette H0, la distribution n'est pas normale (« p bas → Ha », p. 883, 954).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -3147,7 +3014,6 @@ window.QUESTIONS = [
 432
 ],
 "e": "Améliorer : imaginer des solutions, expérimenter, analyser les risques (AMDEC), planifier, valider par un pilote (p. 432, 517-518).",
-"ratee": false,
 "hc": false,
 "multi": true
 },
@@ -3169,7 +3035,6 @@ window.QUESTIONS = [
 361
 ],
 "e": "Règles : interdiction de critiquer, pas d'autocensure, toutes les idées sont bonnes. On trie seulement une fois la production terminée (p. 361).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -3192,7 +3057,6 @@ window.QUESTIONS = [
 639
 ],
 "e": "IPR = F × G × D = 4 × 5 × 3 = 60 (p. 292).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -3216,7 +3080,6 @@ window.QUESTIONS = [
 300
 ],
 "e": "On réduit la criticité en agissant sur G, F ou D (p. 300). Relever le seuil ne réduit pas le risque.",
-"ratee": false,
 "hc": false,
 "multi": true
 },
@@ -3238,7 +3101,6 @@ window.QUESTIONS = [
 291
 ],
 "e": "La note est forte si la défaillance n'est pas détectée et risque d'atteindre l'utilisateur (p. 291).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -3262,7 +3124,6 @@ window.QUESTIONS = [
 271
 ],
 "e": "Produit (« concevoir bien du 1er coup »), processus (« fabriquer bien du 1er coup »), moyen de production (sécurité, disponibilité) (p. 271).",
-"ratee": false,
 "hc": false,
 "multi": true
 },
@@ -3287,7 +3148,6 @@ window.QUESTIONS = [
 92
 ],
 "e": "Filtrage (paramètres critiques), optimisation (affiner les niveaux), vérification (confirmer). On finit par un essai de confirmation (p. 644).",
-"ratee": false,
 "hc": false,
 "multi": true
 },
@@ -3310,7 +3170,6 @@ window.QUESTIONS = [
 39
 ],
 "e": "La matrice de Pugh sert à synthétiser et sélectionner des solutions par tri croisé (p. 93).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -3332,7 +3191,6 @@ window.QUESTIONS = [
 375
 ],
 "e": "Vote pondéré par critères : notes de 1 à 9 ou 1, 3, 9, multipliées par le poids de chaque critère (p. 375).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -3355,7 +3213,6 @@ window.QUESTIONS = [
 27
 ],
 "e": "Interne = machine arrêtée ; externe = machine en marche. On convertit l'interne en externe (p. 27, 636).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -3378,7 +3235,6 @@ window.QUESTIONS = [
 255
 ],
 "e": "Seiri = trier/débarrasser, Seiton = ranger, Seiso = nettoyer, Seiketsu = standardiser, Shitsuke = rigueur (p. 255, 261).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -3401,7 +3257,6 @@ window.QUESTIONS = [
 432
 ],
 "e": "Améliorer : réalisation d'un chantier pilote et validation (p. 432, 543).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -3423,7 +3278,6 @@ window.QUESTIONS = [
 1038
 ],
 "e": "Plus de 7 points consécutifs du même côté ou en tendance : régler (p. 1038).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -3446,7 +3300,6 @@ window.QUESTIONS = [
 827
 ],
 "e": "p = proportion de NC, taille variable ; np = nombre de NC, taille constante ; c = nombre de non-conformités (p. 792).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -3468,7 +3321,6 @@ window.QUESTIONS = [
 808
 ],
 "e": "LSC/LIC = X̿ ± A2 × R̄ = 20 ± 1,154 (p. 808).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -3491,7 +3343,6 @@ window.QUESTIONS = [
 521
 ],
 "e": "Maîtriser = contrôler (MSP sur les points critiques) + standardiser (cliquets anti-retour) (p. 520).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -3514,7 +3365,6 @@ window.QUESTIONS = [
 3
 ],
 "e": "Les 5 principes : identifier la VA client, réduire la NVA, tendre les flux, impliquer tous les collaborateurs, admettre que l'amélioration est infinie (p. 3).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -3536,7 +3386,6 @@ window.QUESTIONS = [
 3
 ],
 "e": "Le Lean réduit les gaspillages dans les flux ; le Six Sigma est un outil « chirurgical » qui réduit la variabilité grâce aux statistiques (p. 3).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -3558,7 +3407,6 @@ window.QUESTIONS = [
 4
 ],
 "e": "DAMNESS = Déplacements inutiles, Attentes, Mouvements inutiles, Non-qualité, En-cours en excès, Surproduction, Surprocessing (p. 4).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -3581,7 +3429,6 @@ window.QUESTIONS = [
 8
 ],
 "e": "Takt time = temps disponible / demande = 60 / 12 = 5 s par produit (p. 26).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -3603,7 +3450,6 @@ window.QUESTIONS = [
 26
 ],
 "e": "(18 s + 30 %) = 23,4 s ; 23,4 / 5 ≈ 4,7 postes, puis on ajuste à ±20 % (p. 26).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -3625,7 +3471,6 @@ window.QUESTIONS = [
 711
 ],
 "e": "Temps d'ouverture = 20 × 16 h = 19 200 min ; 19 200 / 16 000 = 1,2 min (p. 711).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -3647,7 +3492,6 @@ window.QUESTIONS = [
 713
 ],
 "e": "TRS = 80 × 30 s / 3 600 s = 2 400 / 3 600 ≈ 66 % (p. 713).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -3669,7 +3513,6 @@ window.QUESTIONS = [
 715
 ],
 "e": "TRS (TPM) = taux de disponibilité × taux de performance × taux de qualité (p. 715). Exemple d'objectif chez un équipementier auto : 85 %.",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -3691,7 +3534,6 @@ window.QUESTIONS = [
 714
 ],
 "e": "Le temps d'ouverture inclut les arrêts de désengagement (nettoyage, pause, préventif…). Le temps requis ne garde que les périodes où l'on veut produire, avec les arrêts subis : pannes, changements de série, réglages (p. 714).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -3714,7 +3556,6 @@ window.QUESTIONS = [
 17
 ],
 "e": "Boucle terrain = AIC (quotidienne, par équipe) ; boucle fonctions support = rituel 2 ; comité de direction (hebdomadaire) = rituel 3 (p. 16).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -3736,7 +3577,6 @@ window.QUESTIONS = [
 15
 ],
 "e": "Les réunions inefficaces sont un gaspillage de type sur-processus (p. 15).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -3758,7 +3598,6 @@ window.QUESTIONS = [
 15
 ],
 "e": "Règles du Kaizen : s'attaquer aux processus, jamais aux personnes ; 40-60 % tout de suite ; utiliser l'intelligence plutôt que le portefeuille ; les idées de 10 personnes… (p. 15).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -3780,7 +3619,6 @@ window.QUESTIONS = [
 28
 ],
 "e": "Stock du supermarché = (2 × fréquence d'appro) × consommation max = 2 × 1 h × 100 = 200 pièces (p. 28).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -3802,7 +3640,6 @@ window.QUESTIONS = [
 664
 ],
 "e": "Indice rouge : kanbans revenus au planning pendant le délai de réaction ; indice vert : lot de fabrication (p. 664).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -3824,7 +3661,6 @@ window.QUESTIONS = [
 689
 ],
 "e": "Throughput = revenu des ventes − coûts variables : l'argent réellement obtenu, pas la valeur potentielle du stock (p. 689).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -3847,7 +3683,6 @@ window.QUESTIONS = [
 841
 ],
 "e": "On relève la VSM actuelle en remontant le flux depuis le client, à pied, en mesurant soi-même (p. 691, 841).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -3869,7 +3704,6 @@ window.QUESTIONS = [
 845
 ],
 "e": "Stocks = « avertissements » : volumes en pièces et couverture en jours (p. 845).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -3891,7 +3725,6 @@ window.QUESTIONS = [
 198
 ],
 "e": "« Doit » = exigence ; « il convient » = recommandation ; « peut » = autorisation ou possibilité (p. 198).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -3914,7 +3747,6 @@ window.QUESTIONS = [
 213
 ],
 "e": "Chapitres : 4 contexte, 5 leadership, 6 planification, 7 support, 8 réalisation, 9 évaluation des performances, 10 amélioration (p. 199).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -3938,7 +3770,6 @@ window.QUESTIONS = [
 196
 ],
 "e": "Les 7 principes : orientation client, leadership, implication du personnel, approche processus, amélioration, décision fondée sur des preuves, management des relations avec les parties intéressées (p. 196).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -3961,7 +3792,6 @@ window.QUESTIONS = [
 157
 ],
 "e": "ISO 9000 : principes et vocabulaire ; 9001 : exigences ; 9004 : performances durables ; 19011 : audit (p. 156-157).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -3986,7 +3816,6 @@ window.QUESTIONS = [
 176
 ],
 "e": "Processus de réalisation, de support et de management/pilotage (p. 173, 176).",
-"ratee": false,
 "hc": false,
 "multi": true
 },
@@ -4009,7 +3838,6 @@ window.QUESTIONS = [
 256
 ],
 "e": "Heijunka = nivellement : lisser le volume et le mix (p. 640).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -4031,7 +3859,6 @@ window.QUESTIONS = [
 641
 ],
 "e": "NPS = % promoteurs (notes 9-10) − % détracteurs (0-6) = 50 − 20 = 30 (p. 641).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -4054,7 +3881,6 @@ window.QUESTIONS = [
 256
 ],
 "e": "FIFO (premier entré, premier sorti) est strictement nécessaire en flux tiré (p. 638).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -4077,7 +3903,6 @@ window.QUESTIONS = [
 720
 ],
 "e": "7 + 1 : le potentiel humain inexploité, la sous-utilisation des compétences (p. 631).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -4099,7 +3924,6 @@ window.QUESTIONS = [
 257
 ],
 "e": "Jidoka (autonomation) : Sakichi Toyoda et son métier à tisser qui s'arrête en cas de problème (p. 257).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -4121,7 +3945,6 @@ window.QUESTIONS = [
 3
 ],
 "e": "« Le Six Sigma est complémentaire au Lean » (p. 3).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -4144,7 +3967,6 @@ window.QUESTIONS = [
 547
 ],
 "e": "Définir, point 2 : formulation factuelle et chiffrée, avec le QQOQCPC (p. 464).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -4166,7 +3988,6 @@ window.QUESTIONS = [
 55
 ],
 "e": "CTS = Critical To Satisfaction, qui regroupe Critical To Quality, To Cost et To Delivery (p. 55).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -4188,7 +4009,6 @@ window.QUESTIONS = [
 556
 ],
 "e": "Jalon : D = charte, parties prenantes, SIPOC, VOC ; M = CTQ et Y, plan de collecte, stats descriptives des Y ; A = causes potentielles (p. 556).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -4212,7 +4032,6 @@ window.QUESTIONS = [
 556
 ],
 "e": "D : charte, parties prenantes, SIPOC, VOC/VOE/VOS/VOB. Les statistiques descriptives des Y relèvent de M (p. 556).",
-"ratee": false,
 "hc": false,
 "multi": true
 },
@@ -4235,7 +4054,6 @@ window.QUESTIONS = [
 643
 ],
 "e": "Une attente de séduction surprend quand elle est présente ; absente, elle ne crée pas d'insatisfaction (p. 448).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -4258,7 +4076,6 @@ window.QUESTIONS = [
 464
 ],
 "e": "Gains et coûts : coûts de non-qualité, gains mesurables, apports non mesurables (p. 455, 464).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -4280,7 +4097,6 @@ window.QUESTIONS = [
 432
 ],
 "e": "Définir : définition de l'équipe projet, compétences, Belbin, RACI (p. 432).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -4302,7 +4118,6 @@ window.QUESTIONS = [
 4
 ],
 "e": "« Cette méthode est une évolution du PDCA ou roue de Deming » (p. 4).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -4326,7 +4141,6 @@ window.QUESTIONS = [
 3
 ],
 "e": "Le Lean privilégie les informations des personnes les plus proches des problèmes ; il ne cherche pas de coupable (p. 3).",
-"ratee": false,
 "hc": false,
 "multi": true
 },
@@ -4348,7 +4162,6 @@ window.QUESTIONS = [
 548
 ],
 "e": "Mesurer, point 3 : valider l'étalonnage, R&R (Cmc < 3 améliorer, > 4 continuer), verrouiller par une instruction de contrôle (p. 548).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -4374,7 +4187,6 @@ window.QUESTIONS = [
 548
 ],
 "e": "Boîte noire : variables d'entrée, facteurs de bruit, facteurs de pilotage, variables de sortie Y (p. 450).",
-"ratee": false,
 "hc": false,
 "multi": true
 },
@@ -4398,7 +4210,6 @@ window.QUESTIONS = [
 788
 ],
 "e": "Cp = IT / 6σ = 6 / 18 = 0,33 : non capable ; environ 34 % de non-conformes (p. 785).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -4421,7 +4232,6 @@ window.QUESTIONS = [
 787
 ],
 "e": "TS est à 1σ de la moyenne : environ 16 % au-dessus de TS ; il faut recentrer (p. 787).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -4443,7 +4253,6 @@ window.QUESTIONS = [
 1033
 ],
 "e": "La précision de l'appareil doit être au moins le dixième de la dispersion (p. 1033).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -4465,7 +4274,6 @@ window.QUESTIONS = [
 1033
 ],
 "e": "Cm/Cmk : capabilité machine (dispersion instantanée), exigée > 2 ; Cp/Cpk : processus (dispersion globale, 5M) (p. 1033).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -4487,7 +4295,6 @@ window.QUESTIONS = [
 401
 ],
 "e": "Dispersion = 6σ = 0,06 ; Cmc = 0,4 / 0,06 ≈ 6,7 > 4, donc capable (p. 401).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -4509,7 +4316,6 @@ window.QUESTIONS = [
 428
 ],
 "e": "6σ = 99,99966 % conformes, soit 3,4 DPMO, contre 99 % pour z ≈ 3,8 (p. 428).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -4532,7 +4338,6 @@ window.QUESTIONS = [
 949
 ],
 "e": "Une durée mesurée est une variable continue (p. 63).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -4557,7 +4362,6 @@ window.QUESTIONS = [
 549
 ],
 "e": "Mesurer : campagne de relevés, graphique en fréquences, position et dispersion, Cp, Cpk, z (p. 480).",
-"ratee": false,
 "hc": false,
 "multi": true
 },
@@ -4580,7 +4384,6 @@ window.QUESTIONS = [
 485
 ],
 "e": "1 expérience, 2 chiffres, 3 graphiques (Pareto), 4 descriptive (histogramme, boîte à moustaches), 5 inférentielle (tests) (p. 551).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -4603,7 +4406,6 @@ window.QUESTIONS = [
 968
 ],
 "e": "Mêmes individus mesurés deux fois : test t apparié, avec des différences normales (p. 968, 977).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -4626,7 +4428,6 @@ window.QUESTIONS = [
 968
 ],
 "e": "Variances inégales : test t de Welch, moins puissant (p. 968).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -4648,7 +4449,6 @@ window.QUESTIONS = [
 968
 ],
 "e": "Pearson suppose chaque variable normale ; sinon Spearman (p. 968).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -4671,7 +4471,6 @@ window.QUESTIONS = [
 511
 ],
 "e": "R proche de −1 : corrélation négative forte (exemples p. 512). Corrélation ne veut pas dire causalité.",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -4693,7 +4492,6 @@ window.QUESTIONS = [
 972
 ],
 "e": "Condition du Khi 2 : effectifs théoriques ≥ 5, sinon on regroupe des cellules (p. 972).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -4716,7 +4514,6 @@ window.QUESTIONS = [
 985
 ],
 "e": "R² ajusté pour comparer des modèles à nombre de X différent ; R² prévu pour la capacité de prévision (p. 979).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -4739,7 +4536,6 @@ window.QUESTIONS = [
 895
 ],
 "e": "Non-normalité : valeurs aberrantes, autre loi, ou transformation de Box-Cox (p. 894-895).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -4762,7 +4558,6 @@ window.QUESTIONS = [
 515
 ],
 "e": "Hiérarchiser les X : pertinence par ANAVAR ou régression, puis plan d'expériences (p. 550).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -4785,7 +4580,6 @@ window.QUESTIONS = [
 517
 ],
 "e": "Imaginer des solutions : brainstorming, créativité, vote pondéré, technique de l'inversion (p. 553).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -4809,7 +4603,6 @@ window.QUESTIONS = [
 552
 ],
 "e": "Validation : processus expérimental, essais, fixer les X (signal/bruit), essais de confirmation, nouvelles capabilités (p. 552).",
-"ratee": false,
 "hc": false,
 "multi": true
 },
@@ -4831,7 +4624,6 @@ window.QUESTIONS = [
 273
 ],
 "e": "Groupe de 5 à 8 personnes, avec un animateur garant de la méthode (p. 273).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -4853,7 +4645,6 @@ window.QUESTIONS = [
 266
 ],
 "e": "Années 1960, USA, sécurité des avions ; puis nucléaire, chimie, automobile (p. 266).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -4875,7 +4666,6 @@ window.QUESTIONS = [
 302
 ],
 "e": "HACCP (agroalimentaire), HAZOP (chimie), HFMEA (santé) (p. 302).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -4899,7 +4689,6 @@ window.QUESTIONS = [
 552
 ],
 "e": "Améliorer, point 5 : acteurs, étapes, liens, jalons, plan de changement (p. 552).",
-"ratee": false,
 "hc": false,
 "multi": true
 },
@@ -4921,7 +4710,6 @@ window.QUESTIONS = [
 647
 ],
 "e": "TRIZ : 40 principes, matrice des contradictions (p. 647).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -4944,7 +4732,6 @@ window.QUESTIONS = [
 521
 ],
 "e": "Contrôler, point 4 : systèmes zéro défaut là où c'est possible, et documentation du poste (procédures, instructions) (p. 554).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -4970,7 +4757,6 @@ window.QUESTIONS = [
 522
 ],
 "e": "Bilan technique, financier, humain et méthodologique (p. 555).",
-"ratee": false,
 "hc": false,
 "multi": true
 },
@@ -4995,7 +4781,6 @@ window.QUESTIONS = [
 522
 ],
 "e": "Clôture : documenter, présenter, diffuser à tous les BB, fêter la fin du projet (p. 555).",
-"ratee": false,
 "hc": false,
 "multi": true
 },
@@ -5018,7 +4803,6 @@ window.QUESTIONS = [
 1036
 ],
 "e": "c̄ ± 3√c̄ = 9 ± 9, soit LIC = 0 et LSC = 18 (p. 827).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -5041,7 +4825,6 @@ window.QUESTIONS = [
 819
 ],
 "e": "Prélever au moins 4 fois plus souvent que la fréquence des actions correctives (déréglages) (p. 1037).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -5063,7 +4846,6 @@ window.QUESTIONS = [
 1038
 ],
 "e": "Règles de pilotage : tous les points au centre → recalculer les limites, espacer les prélèvements (p. 1038).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -5085,7 +4867,6 @@ window.QUESTIONS = [
 1038
 ],
 "e": "Limite inférieure de la carte R franchie : la dispersion diminue, la capabilité s'améliore (p. 1038).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -5107,7 +4888,6 @@ window.QUESTIONS = [
 780
 ],
 "e": "Causes communes : on vit avec ; causes spéciales (assignables) : actions correctives (p. 780).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -5129,7 +4909,6 @@ window.QUESTIONS = [
 822
 ],
 "e": "Une amélioration nette est aussi une cause spéciale : on l'analyse pour la conserver (p. 822).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -5152,7 +4931,6 @@ window.QUESTIONS = [
 448
 ],
 "e": "Fiche Kano : on catégorise les critères/fonctions du produit (attractives, proportionnelles, obligatoires, hostiles, indifférentes) (p. 643).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -5173,7 +4951,6 @@ window.QUESTIONS = [
 469
 ],
 "e": "Répétabilité : même méthode, mêmes instruments, même opérateur (p. 469). Le corrigé officiel retient b.",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -5196,7 +4973,6 @@ window.QUESTIONS = [
 261
 ],
 "e": "Seiketsu = standardiser, formaliser les principes de rangement (p. 264).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -5218,7 +4994,6 @@ window.QUESTIONS = [
 910
 ],
 "e": "%R&R > 30 % : amélioration nécessaire, le système n'est pas capable (p. 471, 910).",
-"ratee": false,
 "hc": false,
 "multi": false
 },
@@ -5243,7 +5018,6 @@ window.QUESTIONS = [
 970
 ],
 "e": "p = 0,000 < 0,05 : « p bas → Ha », la différence est significative (p. 954).",
-"ratee": false,
 "hc": false,
 "multi": true,
 "img": "img/exemple-q5.png"
@@ -5269,7 +5043,6 @@ window.QUESTIONS = [
 954
 ],
 "e": "p = 0,004 < 0,05 : on retient Ha, au moins une moyenne diffère, pas forcément toutes (p. 985).",
-"ratee": false,
 "hc": false,
 "multi": true,
 "img": "img/exemple-q6.png"
