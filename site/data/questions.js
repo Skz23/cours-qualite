@@ -4913,6 +4913,470 @@ window.QUESTIONS = [
 "multi": false
 },
 {
+"id": "N111",
+"src": "AJOUT",
+"phase": "ANA",
+"q": "Problème « Poids du pain » : on compare les poids des baguettes de Bernard et de Kevin. Quelles sont les conclusions du test t ci-dessous ? (2 réponses)",
+"o": [
+"Bernard fait en moyenne des baguettes plus légères que Kevin",
+"Vous n'avez pas la preuve qu'une différence existe entre les deux boulangers",
+"Kevin fait en moyenne des baguettes plus légères que Bernard",
+"Vous acceptez l'hypothèse nulle H0 : µ(Bernard) = µ(Kevin)",
+"Vous retenez l'hypothèse alternative H1 : µ(Bernard) ≠ µ(Kevin)"
+],
+"a": [
+0,
+4
+],
+"p": [
+887,
+883
+],
+"e": "p = 0,022 < 0,05 : « P est bas = Ha » (p. 883). La différence Bernard − Kevin vaut −3,32 g avec un IC à 95 % (−6,15 ; −0,48) qui ne contient pas 0 : Bernard fait des baguettes plus légères (p. 887).",
+"hc": false,
+"multi": true,
+"sortie": "Test T à deux échantillons : Poids en fonction de Boulanger\n\nBoulanger    N   Moyenne  EcTyp\nBernard     62    271,60   8,57\nKevin      115    274,91  10,02\n\nDifférence = µ (Bernard) - µ (Kevin)\nEstimation de la différence : -3,32\nIC à 95 % pour la différence : (-6,15 ; -0,48)\nValeur de p = 0,022"
+},
+{
+"id": "N112",
+"src": "AJOUT",
+"phase": "ANA",
+"q": "Même problème : test d'égalité des variances entre les deux boulangers. Que conclure ?",
+"o": [
+"Le test est invalide car la valeur de p de Levene est inférieure à 0,10",
+"Non concluant : pas de preuve que les écarts types diffèrent",
+"Les écarts types sont significativement différents",
+"Il est prouvé que Kevin a une dispersion plus grande que Bernard"
+],
+"a": [
+1
+],
+"p": [
+887
+],
+"e": "Les deux valeurs de p (0,173 et 0,062) sont supérieures à 0,05 : « non concluant », même si les baguettes de Kevin semblent plus dispersées (p. 887). Le graphique n'est pas une preuve (p. 883).",
+"hc": false,
+"multi": false,
+"sortie": "Test de l'égalité des variances : Poids en fonction de Boulanger\nIntervalles de comparaisons multiples pour l'écart type, α = 0,05\n\nComparaisons multiples   Valeur de P  0,173\nTest de Levene           Valeur de P  0,062\n\nEcTyp : Bernard 8,57   Kevin 10,02"
+},
+{
+"id": "N113",
+"src": "AJOUT",
+"phase": "MES",
+"q": "Rapports récapitulatifs du poids des baguettes, par boulanger. Quelles affirmations sont justes ? (2 réponses)",
+"o": [
+"Les poids de Bernard sont normaux puisque p < 0,05",
+"Les poids des baguettes de Bernard ne suivent pas une loi normale",
+"Avec N > 30, la normalité est forcément acquise pour les deux boulangers",
+"Rien ne permet de rejeter la normalité des poids des baguettes de Kevin",
+"Les poids de Kevin ne sont pas normaux puisque p > 0,05"
+],
+"a": [
+1,
+3
+],
+"p": [
+886,
+884,
+883
+],
+"e": "Bernard : p < 0,005, on rejette la normalité ; Kevin : p = 0,107, on garde H0 (p. 886). Le test de normalité est un test de non-normalité (p. 883). Confondre « p < 0,05 » avec « normale » et invoquer N > 30 sont deux erreurs relevées à l'examen (p. 884).",
+"hc": false,
+"multi": true,
+"sortie": "Test de normalité d'Anderson-Darling\n                 Bernard     Kevin\nA au carré         2,46       0,62\nValeur de P      < 0,005      0,107\nMoyenne          271,60     274,91\nEcTyp              8,57      10,02\nN                    62        115"
+},
+{
+"id": "N114",
+"src": "AJOUT",
+"phase": "ANA",
+"q": "Rapport récapitulatif de la distance (cm) obtenue avec un élastique usé. Quelles affirmations sont justes ? (2 réponses)",
+"o": [
+"Avec 95 % de confiance, la moyenne de la population est comprise entre 339,17 et 342,27 cm",
+"Rien ne permet de rejeter l'hypothèse de normalité",
+"95 % des distances mesurées sont comprises entre 339,17 et 342,27 cm",
+"La moitié des distances sont inférieures à 340,72 cm",
+"La distribution n'est pas normale car p > 0,05"
+],
+"a": [
+0,
+1
+],
+"p": [
+499,
+883
+],
+"e": "p = 0,131 > 0,05 : on ne rejette pas H0 (normalité). L'intervalle 339,17 – 342,27 est l'IC de la moyenne, pas l'étendue des mesures (de 309,88 à 372,13). C'est la médiane (341,51), pas la moyenne, qui partage les données en deux (p. 499).",
+"hc": false,
+"multi": true,
+"sortie": "Rapport récapitulatif pour Distance (cm) — Elastique = Usé\nTest de normalité d'Anderson-Darling\n  A au carré   0,58\n  Valeur de P  0,131\nMoyenne 340,72   EcTyp 11,10   N 200\nMinimum 309,88   1er quartile 334,09   Médiane 341,51\n3e quartile 347,45   Maximum 372,13\nIC à 95 % pour la moyenne : 339,17 ; 342,27"
+},
+{
+"id": "N115",
+"src": "AJOUT",
+"phase": "MES",
+"q": "Analyse de capabilité de la distance (cm), spécifications 400 à 600. Quelles affirmations sont justes ? (2 réponses)",
+"o": [
+"Le procédé est centré sur la tolérance",
+"Le procédé est décentré vers la limite supérieure",
+"Le procédé n'est pas capable",
+"Moins de 1 % des valeurs sont hors spécifications",
+"Le procédé est capable puisque Cpk > 0"
+],
+"a": [
+1,
+2
+],
+"p": [
+884,
+789
+],
+"e": "Pp = 0,36 et Cpk = 0,29, très loin de 1,33 (p. 789) : non capable. PPS (0,27) < PPI (0,45) et la moyenne 524,6 est au-dessus du milieu (500) : décentré vers la LSS. Environ 27 % de valeurs observées hors spécifications (p. 884).",
+"hc": false,
+"multi": true,
+"sortie": "Rapport de capabilité du procédé pour Distance (cm)\nLSI 400   LSS 600   Moyenne 524,587   N 106\nCapabilité globale :     Pp 0,36  PPI 0,45  PPS 0,27  Ppk 0,27\nCapabilité potentielle : Cp 0,38  CPI 0,48  CPS 0,29  Cpk 0,29\nPPM Total observé : 273 584,91"
+},
+{
+"id": "N116",
+"src": "AJOUT",
+"phase": "MES",
+"q": "Étude R&R : 10 pièces représentatives, 3 opérateurs, 2 répétitions. Que concluez-vous ? (2 réponses)",
+"o": [
+"Il faut regarder la répétabilité et la reproductibilité pour orienter les améliorations",
+"Le système de mesure est inacceptable",
+"Le procédé est non capable",
+"On peut lancer directement l'étude de capabilité du procédé",
+"Le système de mesure est acceptable"
+],
+"a": [
+0,
+1
+],
+"p": [
+911,
+910
+],
+"e": "32,7 % > 30 % : inacceptable selon les règles rappelées par Minitab (p. 911). Minitab invite alors à examiner les composantes répétabilité et reproductibilité. Un %R&R ne dit rien de la capabilité du procédé.",
+"hc": false,
+"multi": true,
+"sortie": "Etude R&R de l'instrumentation pour Mesures — Rapport récapitulatif\nNombre de pièces 10 ; opérateurs 3 ; répétitions 2\nLa variation du système de mesure est égale à 32,7 % de la variation du procédé.\nRègles générales : < 10 % acceptable ; 10 % - 30 % limite ; > 30 % inacceptable"
+},
+{
+"id": "N117",
+"src": "AJOUT",
+"phase": "ANA",
+"q": "Problème « Transmission » : ANOVA à un facteur de la transmission selon le réacteur (4 réacteurs). Conclusions ? (2 réponses)",
+"o": [
+"Vous retenez l'hypothèse alternative H1",
+"Aucune preuve de différence entre les réacteurs",
+"Tous les réacteurs ont des moyennes différentes",
+"Le réacteur 2 est significativement différent des autres",
+"Vous ne rejetez pas l'hypothèse nulle H0"
+],
+"a": [
+1,
+4
+],
+"p": [
+920,
+883
+],
+"e": "p = 0,37 > 0,05 : aucune preuve de différence. Le réacteur 2 paraît décalé sur le graphique, mais ce n'est qu'une intuition (p. 920) : le graphique n'est pas une preuve (p. 883).",
+"hc": false,
+"multi": true,
+"sortie": "ANOVA à un facteur contrôlé : Transmission en fonction de Réacteur\nFacteur Réacteur : 4 niveaux (1 ; 2 ; 3 ; 4)\nValeur de p = 0,37\nGraphique des intervalles (IC à 95 %) : réacteur 2 un peu plus bas que les trois autres"
+},
+{
+"id": "N118",
+"src": "AJOUT",
+"phase": "ANA",
+"q": "Problème « Transmission » : régression linéaire de la transmission en fonction du temps de séchage. Conclusions ? (2 réponses)",
+"o": [
+"Le temps de séchage explique 97,8 % de la variation de la transmission",
+"Le lien n'est pas prouvé au seuil α = 0,05",
+"Le temps de séchage explique très peu de la variation de la transmission",
+"La régression prouve une relation de cause à effet",
+"Vous retenez H1 : le lien est prouvé"
+],
+"a": [
+1,
+2
+],
+"p": [
+917,
+920,
+883
+],
+"e": "p = 0,075, proche mais supérieur à 0,05 ; R² ajusté = 2,2 % : lien non prouvé et très faible (p. 917). Le cours le garde comme piste d'amélioration (p. 920). Les statistiques montrent une corrélation, pas une cause (p. 883).",
+"hc": false,
+"multi": true,
+"sortie": "Régression : Transmission en fonction de Temps de séchage\nValeur de p = 0,075\nR carré (ajust) = 2,2 %\nRésidus : OK"
+},
+{
+"id": "N119",
+"src": "AJOUT",
+"phase": "ANA",
+"q": "Problème « Lead time labo » : ANOVA de Welch de la racine du lead time selon le produit (6 produits). Conclusions ? (2 réponses)",
+"o": [
+"Au moins un produit a un lead time moyen différent des autres",
+"Le facteur « N° Produit » explique environ 44 % de la variation",
+"Les variances ont été supposées égales",
+"Tous les produits ont des lead times moyens différents",
+"Vous n'avez pas la preuve d'une différence entre produits"
+],
+"a": [
+0,
+1
+],
+"p": [
+926
+],
+"e": "p = 0,000 : on retient Ha « toutes les moyennes ne sont pas égales », ce qui ne veut pas dire qu'elles diffèrent toutes (les produits 1 et 3 ont des moyennes presque identiques). R² = 43,98 %. Le test de Welch ne suppose pas les variances égales (p. 926).",
+"hc": false,
+"multi": true,
+"sortie": "ANOVA à un facteur contrôlé : Racine LeadTime en fonction de N° Produit\nLes variances n'ont pas été supposées égales pour l'analyse.\nTest de Welch\nSource      DL Num  DL Dén   Valeur F  Valeur de p\nN° Produit     5   147,318    79,92      0,000\nR carré 43,98 %   R carré (ajust) 43,25 %\nMoyennes : 1 → 3,59 ; 2 → 2,30 ; 3 → 3,59 ; 4 → 2,23 ; 5 → 2,61 ; 6 → 2,95"
+},
+{
+"id": "N120",
+"src": "AJOUT",
+"phase": "ANA",
+"q": "Pour comparer les rendements de deux variétés de blé A et B, on ensemence 10 couples de parcelles voisines (une A, une B), dans des localités différentes. Quel test utiliser ?",
+"o": [
+"Un test t à 2 échantillons indépendants",
+"Un test du Khi² d'ajustement",
+"Une étude R&R",
+"Un test t pour données appariées"
+],
+"a": [
+3
+],
+"p": [
+977,
+978
+],
+"e": "Mesures appariées (une parcelle A et une B par localité) : test t apparié, c'est-à-dire un test t à 1 échantillon sur la différence, avec n − 1 degrés de liberté. Ho : la différence est nulle (p. 977).",
+"hc": false,
+"multi": false
+},
+{
+"id": "N121",
+"src": "AJOUT",
+"phase": "ANA",
+"q": "Test t apparié, valeur de p = 0,21. Que concluez-vous ? (2 réponses)",
+"o": [
+"Il existe une différence réelle entre les deux moyennes",
+"Vous n'avez pas la preuve qu'une différence existe",
+"Soit il n'y a pas de différence, soit l'échantillon est trop petit",
+"Vous retenez l'hypothèse alternative",
+"Il est prouvé que les deux moyennes sont égales"
+],
+"a": [
+1,
+2
+],
+"p": [
+978
+],
+"e": "p ≥ 0,05 : « Ne rejetez pas Ho : vous n'avez pas la preuve qu'une différence existe. Soit il n'y a pas de différence, soit votre échantillon est trop petit » (p. 978).",
+"hc": false,
+"multi": true
+},
+{
+"id": "N122",
+"src": "AJOUT",
+"phase": "ANA",
+"q": "Test d'indépendance du Khi² entre la tranche d'âge (7 modalités) et le niveau de satisfaction (4 modalités). Combien de degrés de liberté ?",
+"o": [
+"18",
+"24",
+"28",
+"21"
+],
+"a": [
+0
+],
+"p": [
+975
+],
+"e": "dl = (7 − 1) × (4 − 1) = 18 (p. 975).",
+"hc": false,
+"multi": false
+},
+{
+"id": "N123",
+"src": "AJOUT",
+"phase": "MES",
+"q": "Un test d'Anderson-Darling donne p = 0,02. Un candidat écrit : « p < 0,05, donc la distribution est normale ». Qu'en pensez-vous ?",
+"o": [
+"C'est juste si N > 30",
+"C'est juste : p < 0,05 confirme la normalité",
+"On ne peut rien conclure d'un test de normalité",
+"C'est faux : p bas, on retient Ha, la distribution n'est pas normale"
+],
+"a": [
+3
+],
+"p": [
+884,
+883
+],
+"e": "C'est l'erreur relevée chez plus d'un tiers des candidats (p. 884). Le test de normalité est un test de non-normalité : p bas = Ha = non normale (p. 883).",
+"hc": false,
+"multi": false
+},
+{
+"id": "N124",
+"src": "AJOUT",
+"phase": "ANA",
+"q": "Dans un rapport d'analyse, quelles phrases sont correctes ? (2 réponses)",
+"o": [
+"Le graphique prouve une différence de moyenne entre les deux populations",
+"« Ha, c'est conclure (et agir) ; Ho, c'est ne pas conclure et rester comme on est »",
+"Les statistiques prouvent un lien de cause à effet",
+"Le graphique n'est pas une preuve",
+"p est la probabilité que Ha soit vraie"
+],
+"a": [
+1,
+3
+],
+"p": [
+883
+],
+"e": "Phrases types du rapport (p. 883). « p » est la probabilité que le hasard puisse expliquer à lui seul une différence au moins aussi grande que celle observée. Les statistiques identifient une corrélation, pas une cause.",
+"hc": false,
+"multi": true
+},
+{
+"id": "N125",
+"src": "AJOUT",
+"phase": "MES",
+"q": "Variabilité obtenue par des mesures répétées, avec la même méthode, sur des échantillons identiques, avec les mêmes instruments et le même opérateur. C'est :",
+"o": [
+"La justesse",
+"La linéarité",
+"La reproductibilité",
+"La répétabilité"
+],
+"a": [
+3
+],
+"p": [
+469
+],
+"e": "Définition de la répétabilité (p. 469).",
+"hc": false,
+"multi": false
+},
+{
+"id": "N126",
+"src": "AJOUT",
+"phase": "MES",
+"q": "Variabilité obtenue en répétant les mesures avec la même méthode sur des échantillons identiques, mais avec des opérateurs, des instruments ou des réactifs différents. C'est :",
+"o": [
+"La discrimination",
+"La stabilité",
+"La reproductibilité",
+"La répétabilité"
+],
+"a": [
+2
+],
+"p": [
+469
+],
+"e": "Définition de la reproductibilité (p. 469).",
+"hc": false,
+"multi": false
+},
+{
+"id": "N127",
+"src": "AJOUT",
+"phase": "MES",
+"q": "Dans la dispersion des moyens de mesure, à quoi correspondent ces termes ? (2 réponses)",
+"o": [
+"Linéarité : justesse sur la plage d'utilisation",
+"Discrimination : écart moyen par rapport à l'étalon",
+"Linéarité : variation sur une période de temps",
+"Justesse : écart moyen par rapport à une référence étalon",
+"Stabilité : dispersion des mesures"
+],
+"a": [
+0,
+3
+],
+"p": [
+468
+],
+"e": "Justesse = écart moyen / étalon ; discrimination = dispersion des mesures ; linéarité = justesse sur la plage d'utilisation ; stabilité = variation sur une période de temps (p. 468).",
+"hc": false,
+"multi": true
+},
+{
+"id": "N128",
+"src": "AJOUT",
+"phase": "MES",
+"q": "Selon le cours de MSA, quand faut-il recalibrer un appareil de mesure ?",
+"o": [
+"À chaque prise de poste",
+"Jamais, si l'étude R&R est acceptable",
+"Chaque fois qu'une mesure sort de la tolérance",
+"Uniquement lorsqu'il présente la preuve d'une dérive statistique"
+],
+"a": [
+3
+],
+"p": [
+906
+],
+"e": "« Les appareils de mesure devraient être recalibrés uniquement lorsqu'ils présentent la preuve d'une dérive statistique » (p. 906).",
+"hc": false,
+"multi": false
+},
+{
+"id": "N129",
+"src": "AJOUT",
+"phase": "MES",
+"q": "Valeur observée = ?",
+"o": [
+"Moyenne + 3 écarts types",
+"Valeur réelle + erreur du système de mesure",
+"Valeur réelle × erreur du système de mesure",
+"Valeur réelle − variabilité du processus"
+],
+"a": [
+1
+],
+"p": [
+906
+],
+"e": "Valeur observée = valeur réelle + erreur du système de mesure ; variabilité observée = variabilité du processus + variabilité du système de mesure (p. 906).",
+"hc": false,
+"multi": false
+},
+{
+"id": "N130",
+"src": "AJOUT",
+"phase": "MGT",
+"q": "Les 3 sources d'inefficacité du Lean : quelles associations sont justes ? (2 réponses)",
+"o": [
+"Muda : surcharges",
+"Muri : variations",
+"Mura : gaspillages",
+"Mura : variations",
+"Muri : surcharges"
+],
+"a": [
+3,
+4
+],
+"p": [
+671
+],
+"e": "Muda = gaspillages, Mura = variations, Muri = surcharges (p. 671).",
+"hc": false,
+"multi": true
+},
+{
 "id": "E1",
 "src": "EXAMEN 2023",
 "phase": "DEF",

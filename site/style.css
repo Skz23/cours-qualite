@@ -57,3 +57,4 @@ details.liste summary{cursor:pointer;list-style:none}details.liste summary::-web
 details.liste summary .q{display:block;margin-top:.3rem}details.liste ol{margin:.6rem 0}
 details.liste li.bonne{color:var(--ok);font-weight:600}
 .fiche ol{padding-left:1.3rem}.fiche ol li{margin:.2rem 0}
+pre.sortie { background: #f4f6f8; border: 1px solid #d5dbe1; border-left: 4px solid #4a6fa5; border-radius: 6px; padding: .6em .8em; font: .85em/1.45 ui-monospace, Menlo, Consolas, monospace; white-space: pre-wrap; overflow-x: auto; margin: .5em 0; }

@@ -85,6 +85,7 @@
     const consigne = q.a.length > 1 ? "Veuillez choisir au moins une réponse" : "Veuillez choisir une réponse";
     let h = `<div class="meta">${tags(q)}</div><p class="q">${esc(q.q)}</p>`;
     if (q.img) h += `<img class="fig" src="${q.img}" alt="Sortie Minitab de la question">`;
+    if (q.sortie) h += `<pre class="sortie">${esc(q.sortie)}</pre>`;
     h += `<div class="muted">${consigne}</div>`;
     q.o.forEach((o, i) => {
       let cls = "";
@@ -258,6 +259,7 @@
         sub.forEach(q => {
           h += `<details class="card liste" ${f.rep ? "open" : ""}><summary><div class="meta">${tags(q)}</div><span class="q">${esc(q.q)}</span></summary>
             ${q.img ? `<img class="fig" src="${q.img}" alt="Figure de la question">` : ""}
+            ${q.sortie ? `<pre class="sortie">${esc(q.sortie)}</pre>` : ""}
             <ol type="a">${q.o.map((o, i) => `<li class="${q.a.includes(i) ? "bonne" : ""}">${esc(o)}${q.a.includes(i) ? " ✔" : ""}</li>`).join("")}</ol>
             <div class="expl">${lierPages(q.e)}${q.p.length ? `<div class="muted">Pages : ${q.p.map(lienPage).join(" ")}</div>` : ""}</div></details>`;
         });
