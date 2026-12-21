@@ -33,6 +33,8 @@
       Q.filter(q => q.ratee).forEach(q => { s.erreurs[q.id] = "ARCHE"; });
     }
     s.stats = s.stats || {}; s.erreurs = s.erreurs || {}; s.exams = s.exams || [];
+    // Mise à jour : les questions [FIGURE] ratées (13, 98) ont maintenant leur image.
+    if (!s.figures) { ["Q13", "Q98"].forEach(id => { if (!s.stats[id]) s.erreurs[id] = "ARCHE"; }); s.figures = 1; }
     return s;
   }
   let S = load();
@@ -201,7 +203,6 @@
     let h = `<h1>Mes erreurs</h1>`;
     if (!ids.length) { app.innerHTML = h + `<div class="card">Aucune erreur en attente. Bravo !</div>`; return; }
     h += `<div class="card"><p>${ids.length} question(s) à rejouer. Elles comprennent les questions du test ARCHE et celles que vous ratez ici. Une question juste en mode « Rejouer » sort de la liste.</p>
-      <p class="muted">Les questions ratées 13 et 98 ne sont pas reprises : elles dépendent d'une figure absente des cours.</p>
       <button class="btn" id="rejouer">Rejouer mes erreurs</button></div><div class="card"><table><tr><th>Question</th><th>Phase</th><th>Origine</th><th></th></tr>`;
     ids.forEach(id => {
       const q = BYID[id];
@@ -438,8 +439,8 @@
       <li>Seuil « capable » : 1,33 (ISO 9000) ou 1,66 (QS 9000) ${r("(p. 1033)")}.</li></ul>
     <h3>Sujets du corrigé non couverts par les cours</h3>
       <p>Double boîte, méthode périodique, PDP, CBN, PIC, données techniques, lot économique, Wilson, stock de sécurité et taux de service (Q15-17, 53-58, 86-90). Les cours ne font que les citer ${r("(p. 28, 650, 661, 672)")}. Ces questions sont gardées avec la mention « Non couvert par les cours » et la réponse du corrigé.</p>
-    <h3>Questions [FIGURE] mises de côté</h3>
-      <p>5, 6, 7, 8, 9, 13, 14, 52 et 98 : leurs sorties Minitab ou leur tableau MRP ne sont pas dans les cours. Les questions 97 et 106 sont gardées, car leur figure est décrite dans le texte. Les images des exemples d'examen Q5 et Q6 viennent du PDF d'exemple 2023.</p>
+    <h3>Questions [FIGURE]</h3>
+      <p>Les figures des questions 5, 6, 7, 8, 9, 13, 14, 52 et 98 ont été fournies à part et sont intégrées. Les réponses du corrigé sont cohérentes avec les figures et avec les cours. La 52 (MRP) reste « non couverte par les cours ». Les questions 97 et 106 décrivent leur figure dans le texte. Les images des exemples d'examen Q5 et Q6 viennent du PDF d'exemple 2023.</p>
     <h3>Questions ajoutées</h3>
       <p>${Q.filter(q => q.src === "AJOUT").length} questions ont été écrites à partir des cours pour compléter l'examen blanc, surtout en Define et Improve. Chacune cite sa page source et porte l'étiquette « Ajoutée (cours) ».</p></div>`;
   }

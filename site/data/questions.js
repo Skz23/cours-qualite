@@ -95,6 +95,130 @@ window.QUESTIONS = [
 "multi": false
 },
 {
+"id": "Q5",
+"src": "ARCHE",
+"phase": "MES",
+"q": "D'après la figure, on peut affirmer que...",
+"o": [
+"La distribution suit une loi Normale",
+"Le processus est capable",
+"L'échantillon est trop petit",
+"La distribution a une forme en cloche"
+],
+"a": [
+3
+],
+"p": [
+369,
+498,
+883
+],
+"e": "La forme est en cloche. Mais un histogramme ne prouve pas la normalité (il faut un test de normalité, p. 883), et sans tolérances on ne peut rien dire de la capabilité. Il montre la forme de la distribution (p. 369).",
+"ratee": false,
+"hc": false,
+"multi": false,
+"img": "img/figures/q5.png"
+},
+{
+"id": "Q6",
+"src": "ARCHE",
+"phase": "ANA",
+"q": "D'après le rapport (conditions du test remplies, risque 5 %) :",
+"o": [
+"toutes les moyennes sont différentes",
+"au moins une moyenne est différente",
+"toutes sont égales",
+"au moins une est égale aux autres",
+"pas assez de preuves"
+],
+"a": [
+1
+],
+"p": [
+985,
+954
+],
+"e": "p = 0,000 < 0,05 : on rejette H0, au moins une moyenne est différente, pas forcément toutes (p. 954, 985).",
+"ratee": false,
+"hc": false,
+"multi": false,
+"img": "img/figures/q6.png"
+},
+{
+"id": "Q7",
+"src": "ARCHE",
+"phase": "ANA",
+"q": "D'après les résultats Minitab, l'affirmation la plus correcte sur les 2 groupes de variables :",
+"o": [
+"corrélées",
+"non corrélées",
+"faiblement corrélées",
+"fortement corrélées",
+"on ne peut pas conclure"
+],
+"a": [
+3
+],
+"p": [
+979,
+983,
+512
+],
+"e": "R² = 96,6 % et résidus valides : normaux (AD p = 0,841), sans structure face aux valeurs ajustées ni à l'ordre. La régression est exploitable et la corrélation est forte (p. 979, 983).",
+"ratee": false,
+"hc": false,
+"multi": false,
+"img": "img/figures/q7.png"
+},
+{
+"id": "Q8",
+"src": "ARCHE",
+"phase": "ANA",
+"q": "Même question, autres résultats Minitab.",
+"o": [
+"corrélés",
+"non corrélés",
+"faiblement corrélés",
+"fortement corrélés",
+"on ne peut pas conclure"
+],
+"a": [
+4
+],
+"p": [
+979
+],
+"e": "Le graphique des résidus en fonction de l'ordre montre une tendance nette : les résidus ne sont ni indépendants ni stables. Les conditions de la régression ne sont pas remplies, on ne peut pas conclure (p. 979).",
+"ratee": false,
+"hc": false,
+"multi": false,
+"img": "img/figures/q8.png"
+},
+{
+"id": "Q9",
+"src": "ARCHE",
+"phase": "ANA",
+"q": "Test t à 2 échantillons (risque 5 %) :",
+"o": [
+"intervalle de confiance trop grand",
+"échantillons trop petits",
+"les moyennes des populations sont différentes",
+"pas de preuve suffisante"
+],
+"a": [
+2
+],
+"p": [
+954,
+970
+],
+"e": "p = 0,001 < 0,05 et l'IC à 95 % de la différence (−10,89 ; −2,81) ne contient pas 0 : les moyennes des populations sont différentes (p. 954, 970).",
+"ratee": false,
+"hc": false,
+"multi": false,
+"img": "img/figures/q9.png"
+},
+{
 "id": "Q10",
 "src": "ARCHE",
 "phase": "CTL",
@@ -165,6 +289,55 @@ window.QUESTIONS = [
 "ratee": false,
 "hc": false,
 "multi": false
+},
+{
+"id": "Q13",
+"src": "ARCHE",
+"phase": "ANA",
+"q": "Boîtes à moustaches des diamètres de 2 machines :",
+"o": [
+"les moyennes sont différentes",
+"les variances sont différentes",
+"moyennes et variances différentes",
+"on ne peut affirmer aucune de ces propositions"
+],
+"a": [
+3
+],
+"p": [
+501,
+965
+],
+"e": "Les boîtes semblent différentes en position et en dispersion, mais une boîte à moustaches ne prouve rien : il faut un test (test t ou ANOVA pour les moyennes, égalité des variances) (p. 965).",
+"ratee": false,
+"hc": false,
+"multi": false,
+"img": "img/figures/q13.png"
+},
+{
+"id": "Q14",
+"src": "ARCHE",
+"phase": "MES",
+"q": "D'après le rapport Minitab :",
+"o": [
+"la population peut être modélisée par une loi Normale",
+"par une loi LogNormale",
+"refaire le rapport sans les valeurs aberrantes",
+"une barre qui dépasse empêche de conclure à la normalité",
+"on ne peut pas conclure sur la loi de distribution"
+],
+"a": [
+4
+],
+"p": [
+883,
+501
+],
+"e": "Le rapport n'affiche aucune p-value de test de normalité : on ne peut pas conclure sur la loi (p. 883). Les * de la boîte à moustaches sont des valeurs aberrantes (p. 501), qui à elles seules ne permettent pas de conclure non plus.",
+"ratee": false,
+"hc": false,
+"multi": false,
+"img": "img/figures/q14.png"
 },
 {
 "id": "Q15",
@@ -1046,6 +1219,29 @@ window.QUESTIONS = [
 "ratee": false,
 "hc": false,
 "multi": false
+},
+{
+"id": "Q52",
+"src": "ARCHE",
+"phase": "MGT",
+"q": "MRP : en période 3, « Stock Disponible » et « Besoins Nets » valent :",
+"o": [
+"50 et 100",
+"90 et 10",
+"90 et 100",
+"10 et 0"
+],
+"a": [
+1
+],
+"p": [
+650
+],
+"e": "Notion non détaillée dans les cours (seulement citée) : réponse et explication d'après le corrigé ARCHE. Période 3 : 70 − 80 = −10, donc besoin net de 10. Le lot de 100 lancé en période 2 (délai 1) arrive : stock disponible = 70 + 100 − 80 = 90.",
+"ratee": false,
+"hc": true,
+"multi": false,
+"img": "img/figures/q52.png"
 },
 {
 "id": "Q53",
@@ -2087,6 +2283,30 @@ window.QUESTIONS = [
 "ratee": false,
 "hc": false,
 "multi": false
+},
+{
+"id": "Q98",
+"src": "ARCHE",
+"phase": "CTL",
+"q": "Recalculer les limites pour les échantillons 26 à 50 à partir des échantillons :",
+"o": [
+"1 à 25",
+"1 à 25 sauf 2, 3, 5, 8, 9, 19, 21",
+"1 à 9",
+"10 à 25"
+],
+"a": [
+3
+],
+"p": [
+822,
+1038
+],
+"e": "Explication d'après le corrigé : dès l'échantillon 8, la proportion de rebuts chute nettement (beaucoup de points sous la LCI). C'est une cause spéciale favorable, à conserver (p. 822). Le procédé a changé de niveau : on recalcule les limites sur la période stable qui suit, les échantillons 10 à 25.",
+"ratee": false,
+"hc": false,
+"multi": false,
+"img": "img/figures/q98.png"
 },
 {
 "id": "Q99",

@@ -7,6 +7,6 @@ Ouvrir `site/index.html` dans un navigateur (double-clic). Rien n'est envoyé su
 - Pour le téléphone, copier tout le dossier du dépôt (site + PDF) sur le téléphone et ouvrir `index.html` avec un navigateur qui lit les fichiers locaux.
 
 Contenu :
-- `data/questions.js` : 218 questions : 102 du test ARCHE (les [FIGURE] sans image sont mises de côté), 6 exemples d'examen 2023 et 110 questions ajoutées à partir des cours, page citée.
+- `data/questions.js` : 227 questions : les 111 du test ARCHE (figures comprises), 6 exemples d'examen 2023 et 110 questions ajoutées à partir des cours, page citée.
 - `data/fiches.js` : 8 fiches (6 phases, formulaire, glossaire), tirées des cours.
 - `data/pages.js` : texte des 1 043 pages, pour la recherche hors ligne.
