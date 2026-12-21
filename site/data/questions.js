@@ -3276,6 +3276,1644 @@ window.QUESTIONS = [
 "multi": false
 },
 {
+"id": "N39",
+"src": "AJOUT",
+"phase": "MGT",
+"q": "Lequel N'EST PAS un des 5 principes clés du Lean ?",
+"o": [
+"Identifier la valeur ajoutée client",
+"Identifier et réduire les non-valeurs ajoutées",
+"Tendre les flux",
+"Impliquer tous les collaborateurs",
+"Maximiser le taux de charge de chaque machine"
+],
+"a": [
+4
+],
+"p": [
+3
+],
+"e": "Les 5 principes : identifier la VA client, réduire la NVA, tendre les flux, impliquer tous les collaborateurs, admettre que l'amélioration est infinie (p. 3).",
+"ratee": false,
+"hc": false,
+"multi": false
+},
+{
+"id": "N40",
+"src": "AJOUT",
+"phase": "MGT",
+"q": "Selon les anti-sèches, l'objectif du Six Sigma est surtout de :",
+"o": [
+"Réduire la variabilité du processus",
+"Réduire le temps de traversée",
+"Supprimer les stocks",
+"Augmenter la cadence"
+],
+"a": [
+0
+],
+"p": [
+3
+],
+"e": "Le Lean réduit les gaspillages dans les flux ; le Six Sigma est un outil « chirurgical » qui réduit la variabilité grâce aux statistiques (p. 3).",
+"ratee": false,
+"hc": false,
+"multi": false
+},
+{
+"id": "N41",
+"src": "AJOUT",
+"phase": "MGT",
+"q": "L'acronyme DAMNESS désigne :",
+"o": [
+"Les gaspillages (mudas)",
+"Les étapes du 5S",
+"Les phases du DMAIC",
+"Les 6M d'Ishikawa"
+],
+"a": [
+0
+],
+"p": [
+4
+],
+"e": "DAMNESS = Déplacements inutiles, Attentes, Mouvements inutiles, Non-qualité, En-cours en excès, Surproduction, Surprocessing (p. 4).",
+"ratee": false,
+"hc": false,
+"multi": false
+},
+{
+"id": "N42",
+"src": "AJOUT",
+"phase": "MGT",
+"q": "Le client demande 12 drones par période de 60 s. Que vaut le takt time ?",
+"o": [
+"5 s",
+"12 s",
+"60 s",
+"0,2 s"
+],
+"a": [
+0
+],
+"p": [
+26,
+8
+],
+"e": "Takt time = temps disponible / demande = 60 / 12 = 5 s par produit (p. 26).",
+"ratee": false,
+"hc": false,
+"multi": false
+},
+{
+"id": "N43",
+"src": "AJOUT",
+"phase": "MGT",
+"q": "Équilibrage de ligne : somme des temps de cycle 18 s, takt time 5 s. Avec la marge de 30 % du cours, combien de postes faut-il prévoir ?",
+"o": [
+"Environ 4,7, donc 5 postes",
+"3,6 postes",
+"2 postes",
+"18 postes"
+],
+"a": [
+0
+],
+"p": [
+26
+],
+"e": "(18 s + 30 %) = 23,4 s ; 23,4 / 5 ≈ 4,7 postes, puis on ajuste à ±20 % (p. 26).",
+"ratee": false,
+"hc": false,
+"multi": false
+},
+{
+"id": "N44",
+"src": "AJOUT",
+"phase": "MGT",
+"q": "16 000 pièces par mois, 2 équipes de 8 h, 20 jours. Que vaut le takt time ?",
+"o": [
+"1,2 min",
+"0,83 min",
+"2,4 min",
+"12 min"
+],
+"a": [
+0
+],
+"p": [
+711
+],
+"e": "Temps d'ouverture = 20 × 16 h = 19 200 min ; 19 200 / 16 000 = 1,2 min (p. 711).",
+"ratee": false,
+"hc": false,
+"multi": false
+},
+{
+"id": "N45",
+"src": "AJOUT",
+"phase": "MGT",
+"q": "Temps de cycle optimal 30 s par pièce, 80 pièces bonnes par heure. Que vaut le TRS ?",
+"o": [
+"≈ 66 %",
+"80 %",
+"30 %",
+"≈ 50 %"
+],
+"a": [
+0
+],
+"p": [
+713
+],
+"e": "TRS = 80 × 30 s / 3 600 s = 2 400 / 3 600 ≈ 66 % (p. 713).",
+"ratee": false,
+"hc": false,
+"multi": false
+},
+{
+"id": "N46",
+"src": "AJOUT",
+"phase": "MGT",
+"q": "Selon la TPM, le TRS se calcule comme :",
+"o": [
+"Disponibilité × performance × qualité",
+"Temps d'ouverture / temps total",
+"Pièces bonnes / pièces produites",
+"Disponibilité + performance + qualité"
+],
+"a": [
+0
+],
+"p": [
+715
+],
+"e": "TRS (TPM) = taux de disponibilité × taux de performance × taux de qualité (p. 715). Exemple d'objectif chez un équipementier auto : 85 %.",
+"ratee": false,
+"hc": false,
+"multi": false
+},
+{
+"id": "N47",
+"src": "AJOUT",
+"phase": "MGT",
+"q": "NF E 60-182 : la pause, le nettoyage et la maintenance préventive font partie :",
+"o": [
+"Du temps d'ouverture, mais pas du temps requis",
+"Du temps requis",
+"Du temps utile",
+"Du temps de fonctionnement"
+],
+"a": [
+0
+],
+"p": [
+714
+],
+"e": "Le temps d'ouverture inclut les arrêts de désengagement (nettoyage, pause, préventif…). Le temps requis ne garde que les périodes où l'on veut produire, avec les arrêts subis : pannes, changements de série, réglages (p. 714).",
+"ratee": false,
+"hc": false,
+"multi": false
+},
+{
+"id": "N48",
+"src": "AJOUT",
+"phase": "MGT",
+"q": "Rituels d'animation : la boucle « terrain », une par équipe, s'appelle :",
+"o": [
+"L'AIC (animation à intervalle court)",
+"Le comité de direction",
+"La revue de direction",
+"Le Gemba walk"
+],
+"a": [
+0
+],
+"p": [
+16,
+17
+],
+"e": "Boucle terrain = AIC (quotidienne, par équipe) ; boucle fonctions support = rituel 2 ; comité de direction (hebdomadaire) = rituel 3 (p. 16).",
+"ratee": false,
+"hc": false,
+"multi": false
+},
+{
+"id": "N49",
+"src": "AJOUT",
+"phase": "MGT",
+"q": "Une réunion inefficace (pas de décision, pas d'action) est classée dans quel muda ?",
+"o": [
+"Sur-processus",
+"Transport",
+"Surstock",
+"Défauts"
+],
+"a": [
+0
+],
+"p": [
+15
+],
+"e": "Les réunions inefficaces sont un gaspillage de type sur-processus (p. 15).",
+"ratee": false,
+"hc": false,
+"multi": false
+},
+{
+"id": "N50",
+"src": "AJOUT",
+"phase": "MGT",
+"q": "Laquelle fait partie des 10 règles du Kaizen ?",
+"o": [
+"Ne pas chercher la perfection : gagner 40 à 60 % dès maintenant",
+"Attendre l'idée géniale d'un expert",
+"Rechercher le responsable de l'erreur",
+"Investir d'abord dans de nouveaux équipements"
+],
+"a": [
+0
+],
+"p": [
+15
+],
+"e": "Règles du Kaizen : s'attaquer aux processus, jamais aux personnes ; 40-60 % tout de suite ; utiliser l'intelligence plutôt que le portefeuille ; les idées de 10 personnes… (p. 15).",
+"ratee": false,
+"hc": false,
+"multi": false
+},
+{
+"id": "N51",
+"src": "AJOUT",
+"phase": "MGT",
+"q": "Fréquence d'approvisionnement 1 h, consommation maximale 100 pièces par heure. Stock du supermarché selon la formule du cours ?",
+"o": [
+"200 pièces",
+"100 pièces",
+"50 pièces",
+"400 pièces"
+],
+"a": [
+0
+],
+"p": [
+28
+],
+"e": "Stock du supermarché = (2 × fréquence d'appro) × consommation max = 2 × 1 h × 100 = 200 pièces (p. 28).",
+"ratee": false,
+"hc": false,
+"multi": false
+},
+{
+"id": "N52",
+"src": "AJOUT",
+"phase": "MGT",
+"q": "Dans un système Kanban, l'indice vert correspond :",
+"o": [
+"Au lot de fabrication",
+"Au stock de sécurité",
+"Au délai de réaction",
+"À la consommation journalière"
+],
+"a": [
+0
+],
+"p": [
+664
+],
+"e": "Indice rouge : kanbans revenus au planning pendant le délai de réaction ; indice vert : lot de fabrication (p. 664).",
+"ratee": false,
+"hc": false,
+"multi": false
+},
+{
+"id": "N53",
+"src": "AJOUT",
+"phase": "MGT",
+"q": "En théorie des contraintes, le Throughput (T) est :",
+"o": [
+"Revenu des ventes − coûts variables",
+"La production totale de l'usine",
+"La valeur des produits finis en stock",
+"Le temps de cycle du goulot"
+],
+"a": [
+0
+],
+"p": [
+689
+],
+"e": "Throughput = revenu des ventes − coûts variables : l'argent réellement obtenu, pas la valeur potentielle du stock (p. 689).",
+"ratee": false,
+"hc": false,
+"multi": false
+},
+{
+"id": "N54",
+"src": "AJOUT",
+"phase": "MGT",
+"q": "Pour dessiner la VSM de l'état actuel, on parcourt le flux :",
+"o": [
+"En partant du client, vers l'amont",
+"En partant du fournisseur, vers l'aval",
+"Dans un ordre quelconque",
+"Sur plan, sans aller sur le terrain"
+],
+"a": [
+0
+],
+"p": [
+691,
+841
+],
+"e": "On relève la VSM actuelle en remontant le flux depuis le client, à pied, en mesurant soi-même (p. 691, 841).",
+"ratee": false,
+"hc": false,
+"multi": false
+},
+{
+"id": "N55",
+"src": "AJOUT",
+"phase": "MGT",
+"q": "Sur une VSM, les stocks sont indiqués :",
+"o": [
+"En pièces et en jours de couverture",
+"En euros uniquement",
+"En mètres carrés",
+"En nombre de palettes uniquement"
+],
+"a": [
+0
+],
+"p": [
+845
+],
+"e": "Stocks = « avertissements » : volumes en pièces et couverture en jours (p. 845).",
+"ratee": false,
+"hc": false,
+"multi": false
+},
+{
+"id": "N56",
+"src": "AJOUT",
+"phase": "MGT",
+"q": "Dans la norme ISO 9001, le verbe « doit » exprime :",
+"o": [
+"Une exigence",
+"Une recommandation",
+"Une autorisation",
+"Une possibilité"
+],
+"a": [
+0
+],
+"p": [
+198
+],
+"e": "« Doit » = exigence ; « il convient » = recommandation ; « peut » = autorisation ou possibilité (p. 198).",
+"ratee": false,
+"hc": false,
+"multi": false
+},
+{
+"id": "N57",
+"src": "AJOUT",
+"phase": "MGT",
+"q": "Dans l'ISO 9001, le chapitre 9 porte sur :",
+"o": [
+"L'évaluation des performances",
+"Le leadership",
+"La réalisation des activités",
+"L'amélioration"
+],
+"a": [
+0
+],
+"p": [
+199,
+213
+],
+"e": "Chapitres : 4 contexte, 5 leadership, 6 planification, 7 support, 8 réalisation, 9 évaluation des performances, 10 amélioration (p. 199).",
+"ratee": false,
+"hc": false,
+"multi": false
+},
+{
+"id": "N58",
+"src": "AJOUT",
+"phase": "MGT",
+"q": "Lequel N'EST PAS un des 7 principes du management de la qualité ?",
+"o": [
+"Orientation client",
+"Leadership",
+"Approche processus",
+"Contrôle à 100 % des produits",
+"Prise de décision fondée sur des preuves"
+],
+"a": [
+3
+],
+"p": [
+160,
+196
+],
+"e": "Les 7 principes : orientation client, leadership, implication du personnel, approche processus, amélioration, décision fondée sur des preuves, management des relations avec les parties intéressées (p. 196).",
+"ratee": false,
+"hc": false,
+"multi": false
+},
+{
+"id": "N59",
+"src": "AJOUT",
+"phase": "MGT",
+"q": "Quelle norme de la famille ISO 9000 donne les lignes directrices pour l'audit ?",
+"o": [
+"ISO 19011",
+"ISO 9001",
+"ISO 9004",
+"ISO 9000"
+],
+"a": [
+0
+],
+"p": [
+156,
+157
+],
+"e": "ISO 9000 : principes et vocabulaire ; 9001 : exigences ; 9004 : performances durables ; 19011 : audit (p. 156-157).",
+"ratee": false,
+"hc": false,
+"multi": false
+},
+{
+"id": "N60",
+"src": "AJOUT",
+"phase": "MGT",
+"q": "Quels sont les 3 types de processus ? (plusieurs réponses)",
+"o": [
+"Processus de management (pilotage)",
+"Processus de réalisation",
+"Processus support",
+"Processus de contrôle final"
+],
+"a": [
+0,
+1,
+2
+],
+"p": [
+173,
+176
+],
+"e": "Processus de réalisation, de support et de management/pilotage (p. 173, 176).",
+"ratee": false,
+"hc": false,
+"multi": true
+},
+{
+"id": "N61",
+"src": "AJOUT",
+"phase": "MGT",
+"q": "Le Heijunka consiste à :",
+"o": [
+"Lisser la production en volume et en mix",
+"Arrêter la ligne dès qu'un défaut apparaît",
+"Ranger le poste de travail",
+"Changer d'outil en moins de 10 minutes"
+],
+"a": [
+0
+],
+"p": [
+640,
+256
+],
+"e": "Heijunka = nivellement : lisser le volume et le mix (p. 640).",
+"ratee": false,
+"hc": false,
+"multi": false
+},
+{
+"id": "N62",
+"src": "AJOUT",
+"phase": "MGT",
+"q": "NPS : 50 % de promoteurs, 30 % de neutres, 20 % de détracteurs. Que vaut le NPS ?",
+"o": [
+"30",
+"50",
+"70",
+"−20"
+],
+"a": [
+0
+],
+"p": [
+641
+],
+"e": "NPS = % promoteurs (notes 9-10) − % détracteurs (0-6) = 50 − 20 = 30 (p. 641).",
+"ratee": false,
+"hc": false,
+"multi": false
+},
+{
+"id": "N63",
+"src": "AJOUT",
+"phase": "MGT",
+"q": "Le FIFO est :",
+"o": [
+"Une condition nécessaire du flux tiré",
+"Un outil de calcul du takt time",
+"Une méthode de rangement",
+"Un indicateur de TRS"
+],
+"a": [
+0
+],
+"p": [
+638,
+256
+],
+"e": "FIFO (premier entré, premier sorti) est strictement nécessaire en flux tiré (p. 638).",
+"ratee": false,
+"hc": false,
+"multi": false
+},
+{
+"id": "N64",
+"src": "AJOUT",
+"phase": "MGT",
+"q": "Le 8e gaspillage ajouté aux 7 mudas classiques est :",
+"o": [
+"La sous-utilisation des compétences",
+"Le transport",
+"La surproduction",
+"Le surstock"
+],
+"a": [
+0
+],
+"p": [
+631,
+720
+],
+"e": "7 + 1 : le potentiel humain inexploité, la sous-utilisation des compétences (p. 631).",
+"ratee": false,
+"hc": false,
+"multi": false
+},
+{
+"id": "N65",
+"src": "AJOUT",
+"phase": "MGT",
+"q": "Le Jidoka trouve son origine dans :",
+"o": [
+"Le métier à tisser de Sakichi Toyoda",
+"La chaîne de montage Ford",
+"Les cartes de Shewhart",
+"Le Kanban de supermarché"
+],
+"a": [
+0
+],
+"p": [
+257
+],
+"e": "Jidoka (autonomation) : Sakichi Toyoda et son métier à tisser qui s'arrête en cas de problème (p. 257).",
+"ratee": false,
+"hc": false,
+"multi": false
+},
+{
+"id": "N66",
+"src": "AJOUT",
+"phase": "MGT",
+"q": "Le Lean (« au plus juste ») et le Six Sigma sont :",
+"o": [
+"Complémentaires",
+"Incompatibles",
+"Identiques",
+"Réservés à l'automobile"
+],
+"a": [
+0
+],
+"p": [
+3
+],
+"e": "« Le Six Sigma est complémentaire au Lean » (p. 3).",
+"ratee": false,
+"hc": false,
+"multi": false
+},
+{
+"id": "N67",
+"src": "AJOUT",
+"phase": "DEF",
+"q": "Selon la synthèse de Définir, la formulation du problème doit être :",
+"o": [
+"Factuelle et chiffrée (QQOQCPC)",
+"Accompagnée de la solution",
+"Générale, pour laisser de la marge",
+"Rédigée par le sponsor seul"
+],
+"a": [
+0
+],
+"p": [
+464,
+547
+],
+"e": "Définir, point 2 : formulation factuelle et chiffrée, avec le QQOQCPC (p. 464).",
+"ratee": false,
+"hc": false,
+"multi": false
+},
+{
+"id": "N68",
+"src": "AJOUT",
+"phase": "DEF",
+"q": "CTS signifie :",
+"o": [
+"Critical To Satisfaction (CTQ, CTC, CTD)",
+"Customer Time Service",
+"Control The Standard",
+"Critical Time to Ship"
+],
+"a": [
+0
+],
+"p": [
+55
+],
+"e": "CTS = Critical To Satisfaction, qui regroupe Critical To Quality, To Cost et To Delivery (p. 55).",
+"ratee": false,
+"hc": false,
+"multi": false
+},
+{
+"id": "N69",
+"src": "AJOUT",
+"phase": "DEF",
+"q": "Jalon DMAIC du cours : à quelle phase appartient le « plan de collecte des données » ?",
+"o": [
+"Mesurer",
+"Définir",
+"Analyser",
+"Contrôler"
+],
+"a": [
+0
+],
+"p": [
+556
+],
+"e": "Jalon : D = charte, parties prenantes, SIPOC, VOC ; M = CTQ et Y, plan de collecte, stats descriptives des Y ; A = causes potentielles (p. 556).",
+"ratee": false,
+"hc": false,
+"multi": false
+},
+{
+"id": "N70",
+"src": "AJOUT",
+"phase": "DEF",
+"q": "Quels livrables le jalon DMAIC du cours rattache-t-il à Définir ? (plusieurs réponses)",
+"o": [
+"La charte complète et synthétique",
+"L'analyse des parties prenantes",
+"Le SIPOC",
+"Les statistiques descriptives des Y"
+],
+"a": [
+0,
+1,
+2
+],
+"p": [
+556
+],
+"e": "D : charte, parties prenantes, SIPOC, VOC/VOE/VOS/VOB. Les statistiques descriptives des Y relèvent de M (p. 556).",
+"ratee": false,
+"hc": false,
+"multi": true
+},
+{
+"id": "N71",
+"src": "AJOUT",
+"phase": "DEF",
+"q": "Kano : une fonction « attractive » (séduction) absente provoque :",
+"o": [
+"Pas d'insatisfaction",
+"Une forte insatisfaction",
+"Une insatisfaction proportionnelle",
+"Le rejet du produit"
+],
+"a": [
+0
+],
+"p": [
+448,
+643
+],
+"e": "Une attente de séduction surprend quand elle est présente ; absente, elle ne crée pas d'insatisfaction (p. 448).",
+"ratee": false,
+"hc": false,
+"multi": false
+},
+{
+"id": "N72",
+"src": "AJOUT",
+"phase": "DEF",
+"q": "En phase Définir, les gains du projet se classent en :",
+"o": [
+"Gains mesurables et non mesurables",
+"Gains directs uniquement",
+"Gains fiscaux",
+"Gains de capabilité uniquement"
+],
+"a": [
+0
+],
+"p": [
+455,
+464
+],
+"e": "Gains et coûts : coûts de non-qualité, gains mesurables, apports non mesurables (p. 455, 464).",
+"ratee": false,
+"hc": false,
+"multi": false
+},
+{
+"id": "N73",
+"src": "AJOUT",
+"phase": "DEF",
+"q": "Le test de Belbin (rôles en équipe) s'utilise surtout en phase :",
+"o": [
+"Définir (constitution de l'équipe)",
+"Mesurer",
+"Analyser",
+"Contrôler"
+],
+"a": [
+0
+],
+"p": [
+432
+],
+"e": "Définir : définition de l'équipe projet, compétences, Belbin, RACI (p. 432).",
+"ratee": false,
+"hc": false,
+"multi": false
+},
+{
+"id": "N74",
+"src": "AJOUT",
+"phase": "DEF",
+"q": "Le DMAIC est présenté par les anti-sèches comme :",
+"o": [
+"Une évolution du PDCA (roue de Deming)",
+"Une méthode de rangement",
+"Un outil de calcul de capabilité",
+"Une norme ISO"
+],
+"a": [
+0
+],
+"p": [
+4
+],
+"e": "« Cette méthode est une évolution du PDCA ou roue de Deming » (p. 4).",
+"ratee": false,
+"hc": false,
+"multi": false
+},
+{
+"id": "N75",
+"src": "AJOUT",
+"phase": "DEF",
+"q": "Lors d'un Gemba walk, on demande notamment aux opérateurs : (plusieurs réponses)",
+"o": [
+"Quelles tâches réalisez-vous ?",
+"Quels problèmes rencontrez-vous ?",
+"Avez-vous des idées d'amélioration ?",
+"Qui est responsable des erreurs ?"
+],
+"a": [
+0,
+1,
+2
+],
+"p": [
+3
+],
+"e": "Le Lean privilégie les informations des personnes les plus proches des problèmes ; il ne cherche pas de coupable (p. 3).",
+"ratee": false,
+"hc": false,
+"multi": true
+},
+{
+"id": "N76",
+"src": "AJOUT",
+"phase": "MES",
+"q": "Synthèse de Mesurer : une fois le moyen de mesure validé, on :",
+"o": [
+"Verrouille le processus par une instruction de contrôle",
+"Lance immédiatement les solutions",
+"Supprime le contrôle",
+"Rédige la charte"
+],
+"a": [
+0
+],
+"p": [
+548
+],
+"e": "Mesurer, point 3 : valider l'étalonnage, R&R (Cmc < 3 améliorer, > 4 continuer), verrouiller par une instruction de contrôle (p. 548).",
+"ratee": false,
+"hc": false,
+"multi": false
+},
+{
+"id": "N77",
+"src": "AJOUT",
+"phase": "MES",
+"q": "Dans la « boîte noire » du processus, on distingue : (plusieurs réponses)",
+"o": [
+"Les variables d'entrée",
+"Les facteurs de bruit",
+"Les facteurs de pilotage",
+"Les variables de sortie"
+],
+"a": [
+0,
+1,
+2,
+3
+],
+"p": [
+450,
+548
+],
+"e": "Boîte noire : variables d'entrée, facteurs de bruit, facteurs de pilotage, variables de sortie Y (p. 450).",
+"ratee": false,
+"hc": false,
+"multi": true
+},
+{
+"id": "N78",
+"src": "AJOUT",
+"phase": "MES",
+"q": "Exemple du cours : moyenne 100, σ = 3, tolérances 98 à 104. Que vaut Cp ?",
+"o": [
+"0,33",
+"1",
+"1,33",
+"2"
+],
+"a": [
+0
+],
+"p": [
+783,
+785,
+788
+],
+"e": "Cp = IT / 6σ = 6 / 18 = 0,33 : non capable ; environ 34 % de non-conformes (p. 785).",
+"ratee": false,
+"hc": false,
+"multi": false
+},
+{
+"id": "N79",
+"src": "AJOUT",
+"phase": "MES",
+"q": "Exemple du cours : moyenne 103,5, σ = 0,5, TS = 104. Le procédé :",
+"o": [
+"A une dispersion faible mais il est décentré : ≈ 16 % hors tolérance",
+"Est parfaitement capable",
+"A une dispersion trop forte",
+"Ne produit aucun non-conforme"
+],
+"a": [
+0
+],
+"p": [
+786,
+787
+],
+"e": "TS est à 1σ de la moyenne : environ 16 % au-dessus de TS ; il faut recentrer (p. 787).",
+"ratee": false,
+"hc": false,
+"multi": false
+},
+{
+"id": "N80",
+"src": "AJOUT",
+"phase": "MES",
+"q": "Quelle précision minimale le formulaire demande-t-il à un appareil de mesure ?",
+"o": [
+"1/10 de la dispersion",
+"1/2 de la tolérance",
+"Égale à la tolérance",
+"1/100 de la moyenne"
+],
+"a": [
+0
+],
+"p": [
+1033
+],
+"e": "La précision de l'appareil doit être au moins le dixième de la dispersion (p. 1033).",
+"ratee": false,
+"hc": false,
+"multi": false
+},
+{
+"id": "N81",
+"src": "AJOUT",
+"phase": "MES",
+"q": "Cm et Cmk se distinguent de Cp et Cpk car ils concernent :",
+"o": [
+"La machine (dispersion instantanée)",
+"Le processus sur le long terme",
+"Le moyen de mesure",
+"Le fournisseur"
+],
+"a": [
+0
+],
+"p": [
+1033
+],
+"e": "Cm/Cmk : capabilité machine (dispersion instantanée), exigée > 2 ; Cp/Cpk : processus (dispersion globale, 5M) (p. 1033).",
+"ratee": false,
+"hc": false,
+"multi": false
+},
+{
+"id": "N82",
+"src": "AJOUT",
+"phase": "MES",
+"q": "Charbonneau : TS − TI = 0,4 et σmesure = 0,01. Le moyen de mesure est :",
+"o": [
+"Capable (Cmc ≈ 6,7)",
+"Non capable (Cmc ≈ 0,4)",
+"Juste capable (Cmc = 1)",
+"Impossible à évaluer"
+],
+"a": [
+0
+],
+"p": [
+401
+],
+"e": "Dispersion = 6σ = 0,06 ; Cmc = 0,4 / 0,06 ≈ 6,7 > 4, donc capable (p. 401).",
+"ratee": false,
+"hc": false,
+"multi": false
+},
+{
+"id": "N83",
+"src": "AJOUT",
+"phase": "MES",
+"q": "Un taux de conformité de 99,99966 % correspond à :",
+"o": [
+"Un processus 6σ",
+"Un processus 3σ",
+"Un processus 4σ",
+"Un Cp de 1"
+],
+"a": [
+0
+],
+"p": [
+428
+],
+"e": "6σ = 99,99966 % conformes, soit 3,4 DPMO, contre 99 % pour z ≈ 3,8 (p. 428).",
+"ratee": false,
+"hc": false,
+"multi": false
+},
+{
+"id": "N84",
+"src": "AJOUT",
+"phase": "MES",
+"q": "Une variable « temps de traversée en heures » est :",
+"o": [
+"Continue",
+"Discrète",
+"Ordinale",
+"Binaire"
+],
+"a": [
+0
+],
+"p": [
+63,
+949
+],
+"e": "Une durée mesurée est une variable continue (p. 63).",
+"ratee": false,
+"hc": false,
+"multi": false
+},
+{
+"id": "N85",
+"src": "AJOUT",
+"phase": "MES",
+"q": "Que calcule-t-on en phase Mesurer sur les relevés des Y ? (plusieurs réponses)",
+"o": [
+"La moyenne et l'écart type",
+"Cp, Cpk et le z du processus",
+"La représentation en fréquences",
+"Le plan d'expériences de confirmation"
+],
+"a": [
+0,
+1,
+2
+],
+"p": [
+480,
+549
+],
+"e": "Mesurer : campagne de relevés, graphique en fréquences, position et dispersion, Cp, Cpk, z (p. 480).",
+"ratee": false,
+"hc": false,
+"multi": true
+},
+{
+"id": "N86",
+"src": "AJOUT",
+"phase": "ANA",
+"q": "Dans les niveaux d'analyse, un diagramme de Pareto relève du niveau :",
+"o": [
+"3 : les graphiques",
+"1 : l'expérience",
+"4 : la statistique descriptive",
+"5 : la statistique inférentielle"
+],
+"a": [
+0
+],
+"p": [
+551,
+485
+],
+"e": "1 expérience, 2 chiffres, 3 graphiques (Pareto), 4 descriptive (histogramme, boîte à moustaches), 5 inférentielle (tests) (p. 551).",
+"ratee": false,
+"hc": false,
+"multi": false
+},
+{
+"id": "N87",
+"src": "AJOUT",
+"phase": "ANA",
+"q": "Rendement de deux variétés de blé mesuré sur les mêmes parcelles : quel test ?",
+"o": [
+"Test t apparié",
+"Test t à 2 échantillons indépendants",
+"Khi 2",
+"Régression"
+],
+"a": [
+0
+],
+"p": [
+977,
+968
+],
+"e": "Mêmes individus mesurés deux fois : test t apparié, avec des différences normales (p. 968, 977).",
+"ratee": false,
+"hc": false,
+"multi": false
+},
+{
+"id": "N88",
+"src": "AJOUT",
+"phase": "ANA",
+"q": "Test t à 2 échantillons avec des variances inégales : on utilise :",
+"o": [
+"Le test de Welch",
+"Le test de Bartlett",
+"Le test du Khi 2",
+"Aucun test"
+],
+"a": [
+0
+],
+"p": [
+967,
+968
+],
+"e": "Variances inégales : test t de Welch, moins puissant (p. 968).",
+"ratee": false,
+"hc": false,
+"multi": false
+},
+{
+"id": "N89",
+"src": "AJOUT",
+"phase": "ANA",
+"q": "Pour une corrélation sans hypothèse de normalité, on utilise :",
+"o": [
+"Spearman",
+"Pearson",
+"Bartlett",
+"Anderson-Darling"
+],
+"a": [
+0
+],
+"p": [
+968
+],
+"e": "Pearson suppose chaque variable normale ; sinon Spearman (p. 968).",
+"ratee": false,
+"hc": false,
+"multi": false
+},
+{
+"id": "N90",
+"src": "AJOUT",
+"phase": "ANA",
+"q": "Un coefficient de corrélation R = −0,80 indique :",
+"o": [
+"Une corrélation négative forte",
+"Une corrélation positive faible",
+"Aucune corrélation",
+"Une relation de causalité"
+],
+"a": [
+0
+],
+"p": [
+512,
+511
+],
+"e": "R proche de −1 : corrélation négative forte (exemples p. 512). Corrélation ne veut pas dire causalité.",
+"ratee": false,
+"hc": false,
+"multi": false
+},
+{
+"id": "N91",
+"src": "AJOUT",
+"phase": "ANA",
+"q": "Khi 2 : certains effectifs théoriques sont inférieurs à 5. Que faire ?",
+"o": [
+"Regrouper des cellules",
+"Ignorer et conclure",
+"Faire un test t",
+"Doubler les effectifs observés"
+],
+"a": [
+0
+],
+"p": [
+972
+],
+"e": "Condition du Khi 2 : effectifs théoriques ≥ 5, sinon on regroupe des cellules (p. 972).",
+"ratee": false,
+"hc": false,
+"multi": false
+},
+{
+"id": "N92",
+"src": "AJOUT",
+"phase": "ANA",
+"q": "Pour comparer deux modèles de régression avec des nombres de X différents, on regarde :",
+"o": [
+"Le R² ajusté",
+"Le R² simple",
+"La p-value du test de normalité",
+"L'écart type de Y"
+],
+"a": [
+0
+],
+"p": [
+979,
+985
+],
+"e": "R² ajusté pour comparer des modèles à nombre de X différent ; R² prévu pour la capacité de prévision (p. 979).",
+"ratee": false,
+"hc": false,
+"multi": false
+},
+{
+"id": "N93",
+"src": "AJOUT",
+"phase": "ANA",
+"q": "Des données Y non normales peuvent être transformées par :",
+"o": [
+"Box-Cox",
+"Pareto",
+"SMED",
+"Kano"
+],
+"a": [
+0
+],
+"p": [
+894,
+895
+],
+"e": "Non-normalité : valeurs aberrantes, autre loi, ou transformation de Box-Cox (p. 894-895).",
+"ratee": false,
+"hc": false,
+"multi": false
+},
+{
+"id": "N94",
+"src": "AJOUT",
+"phase": "ANA",
+"q": "Synthèse d'Analyser : comment hiérarchise-t-on les X ?",
+"o": [
+"Par l'ANAVAR ou la régression",
+"Par ordre alphabétique",
+"Par le coût",
+"Par vote du sponsor seul"
+],
+"a": [
+0
+],
+"p": [
+550,
+515
+],
+"e": "Hiérarchiser les X : pertinence par ANAVAR ou régression, puis plan d'expériences (p. 550).",
+"ratee": false,
+"hc": false,
+"multi": false
+},
+{
+"id": "N95",
+"src": "AJOUT",
+"phase": "IMP",
+"q": "La « technique de l'inversion » en phase Améliorer consiste à se demander :",
+"o": [
+"Que faudrait-il faire pour générer le problème ?",
+"Qui est responsable du problème ?",
+"Quel est le coût du problème ?",
+"Quand le problème a-t-il commencé ?"
+],
+"a": [
+0
+],
+"p": [
+553,
+517
+],
+"e": "Imaginer des solutions : brainstorming, créativité, vote pondéré, technique de l'inversion (p. 553).",
+"ratee": false,
+"hc": false,
+"multi": false
+},
+{
+"id": "N96",
+"src": "AJOUT",
+"phase": "IMP",
+"q": "Pour valider une solution, la synthèse d'Améliorer demande : (plusieurs réponses)",
+"o": [
+"Fixer les X pour réduire le ratio signal/bruit",
+"Réaliser des essais de confirmation",
+"Calculer les nouvelles capabilités",
+"Rédiger la charte"
+],
+"a": [
+0,
+1,
+2
+],
+"p": [
+552
+],
+"e": "Validation : processus expérimental, essais, fixer les X (signal/bruit), essais de confirmation, nouvelles capabilités (p. 552).",
+"ratee": false,
+"hc": false,
+"multi": true
+},
+{
+"id": "N97",
+"src": "AJOUT",
+"phase": "IMP",
+"q": "Combien de personnes compte un groupe AMDEC selon le cours ?",
+"o": [
+"5 à 8, avec un animateur garant de la méthode",
+"1 expert seul",
+"15 à 20",
+"Toute l'usine"
+],
+"a": [
+0
+],
+"p": [
+273
+],
+"e": "Groupe de 5 à 8 personnes, avec un animateur garant de la méthode (p. 273).",
+"ratee": false,
+"hc": false,
+"multi": false
+},
+{
+"id": "N98",
+"src": "AJOUT",
+"phase": "IMP",
+"q": "L'AMDEC (FMEA) est née :",
+"o": [
+"Dans les années 1960 aux USA, dans l'aéronautique",
+"Au Japon chez Toyota",
+"En France dans l'agroalimentaire",
+"Chez Motorola en 1986"
+],
+"a": [
+0
+],
+"p": [
+266
+],
+"e": "Années 1960, USA, sécurité des avions ; puis nucléaire, chimie, automobile (p. 266).",
+"ratee": false,
+"hc": false,
+"multi": false
+},
+{
+"id": "N99",
+"src": "AJOUT",
+"phase": "IMP",
+"q": "Quelle méthode proche de l'AMDEC est utilisée dans l'agroalimentaire ?",
+"o": [
+"HACCP",
+"HAZOP",
+"SMED",
+"TRIZ"
+],
+"a": [
+0
+],
+"p": [
+302
+],
+"e": "HACCP (agroalimentaire), HAZOP (chimie), HFMEA (santé) (p. 302).",
+"ratee": false,
+"hc": false,
+"multi": false
+},
+{
+"id": "N100",
+"src": "AJOUT",
+"phase": "IMP",
+"q": "Planifier la mise en œuvre de la solution, c'est : (plusieurs réponses)",
+"o": [
+"Identifier les acteurs",
+"Identifier les étapes, les liens et les jalons",
+"Planifier le changement",
+"Recalculer le takt time"
+],
+"a": [
+0,
+1,
+2
+],
+"p": [
+552
+],
+"e": "Améliorer, point 5 : acteurs, étapes, liens, jalons, plan de changement (p. 552).",
+"ratee": false,
+"hc": false,
+"multi": true
+},
+{
+"id": "N101",
+"src": "AJOUT",
+"phase": "IMP",
+"q": "Le TRIZ repose sur :",
+"o": [
+"40 principes d'innovation et la résolution des contradictions",
+"Le calcul du TRS",
+"Les 5 Pourquoi",
+"La carte de contrôle"
+],
+"a": [
+0
+],
+"p": [
+647
+],
+"e": "TRIZ : 40 principes, matrice des contradictions (p. 647).",
+"ratee": false,
+"hc": false,
+"multi": false
+},
+{
+"id": "N102",
+"src": "AJOUT",
+"phase": "CTL",
+"q": "Synthèse de Contrôler : pour éliminer les causes d'erreurs, on :",
+"o": [
+"Met en place des systèmes « zéro défaut » et documente le poste",
+"Augmente le contrôle final",
+"Change d'opérateur",
+"Élargit les tolérances"
+],
+"a": [
+0
+],
+"p": [
+554,
+521
+],
+"e": "Contrôler, point 4 : systèmes zéro défaut là où c'est possible, et documentation du poste (procédures, instructions) (p. 554).",
+"ratee": false,
+"hc": false,
+"multi": false
+},
+{
+"id": "N103",
+"src": "AJOUT",
+"phase": "CTL",
+"q": "Le bilan d'un projet 6σ comprend : (plusieurs réponses)",
+"o": [
+"Un bilan technique",
+"Un bilan financier",
+"Un bilan humain",
+"Un bilan méthodologique"
+],
+"a": [
+0,
+1,
+2,
+3
+],
+"p": [
+555,
+522
+],
+"e": "Bilan technique, financier, humain et méthodologique (p. 555).",
+"ratee": false,
+"hc": false,
+"multi": true
+},
+{
+"id": "N104",
+"src": "AJOUT",
+"phase": "CTL",
+"q": "À la clôture d'un projet 6σ, on : (plusieurs réponses)",
+"o": [
+"Documente les éléments de suivi",
+"Diffuse le document de présentation aux Black Belts",
+"Fête la fin du projet",
+"Supprime les indicateurs"
+],
+"a": [
+0,
+1,
+2
+],
+"p": [
+555,
+522
+],
+"e": "Clôture : documenter, présenter, diffuser à tous les BB, fêter la fin du projet (p. 555).",
+"ratee": false,
+"hc": false,
+"multi": true
+},
+{
+"id": "N105",
+"src": "AJOUT",
+"phase": "CTL",
+"q": "Carte c avec c̄ = 9 : quelles sont les limites de contrôle ?",
+"o": [
+"0 et 18",
+"6 et 12",
+"3 et 15",
+"9 et 27"
+],
+"a": [
+0
+],
+"p": [
+827,
+1036
+],
+"e": "c̄ ± 3√c̄ = 9 ± 9, soit LIC = 0 et LSC = 18 (p. 827).",
+"ratee": false,
+"hc": false,
+"multi": false
+},
+{
+"id": "N106",
+"src": "AJOUT",
+"phase": "CTL",
+"q": "La fréquence de prélèvement d'une carte de contrôle doit être :",
+"o": [
+"Au moins 4 fois la fréquence des actions correctives",
+"Une fois par an",
+"Égale au takt time",
+"Libre"
+],
+"a": [
+0
+],
+"p": [
+1037,
+819
+],
+"e": "Prélever au moins 4 fois plus souvent que la fréquence des actions correctives (déréglages) (p. 1037).",
+"ratee": false,
+"hc": false,
+"multi": false
+},
+{
+"id": "N107",
+"src": "AJOUT",
+"phase": "CTL",
+"q": "Carte X̄-R : tous les points sont proches de la ligne centrale. Que faire ?",
+"o": [
+"Recalculer les limites et espacer les prélèvements",
+"Régler immédiatement",
+"Arrêter la production",
+"Rien, jamais"
+],
+"a": [
+0
+],
+"p": [
+1038
+],
+"e": "Règles de pilotage : tous les points au centre → recalculer les limites, espacer les prélèvements (p. 1038).",
+"ratee": false,
+"hc": false,
+"multi": false
+},
+{
+"id": "N108",
+"src": "AJOUT",
+"phase": "CTL",
+"q": "Carte R : un point passe sous la limite inférieure. Cela signifie :",
+"o": [
+"Que la capabilité s'améliore (dispersion plus faible)",
+"Que le procédé est déréglé en position",
+"Que l'instrument est faux",
+"Qu'il faut arrêter"
+],
+"a": [
+0
+],
+"p": [
+1038
+],
+"e": "Limite inférieure de la carte R franchie : la dispersion diminue, la capabilité s'améliore (p. 1038).",
+"ratee": false,
+"hc": false,
+"multi": false
+},
+{
+"id": "N109",
+"src": "AJOUT",
+"phase": "CTL",
+"q": "Face aux causes communes (aléatoires), il faut :",
+"o": [
+"Vivre avec, ou changer le système",
+"Régler la machine à chaque point",
+"Chercher un coupable",
+"Arrêter la production"
+],
+"a": [
+0
+],
+"p": [
+780
+],
+"e": "Causes communes : on vit avec ; causes spéciales (assignables) : actions correctives (p. 780).",
+"ratee": false,
+"hc": false,
+"multi": false
+},
+{
+"id": "N110",
+"src": "AJOUT",
+"phase": "CTL",
+"q": "Carte p : le taux de non-conformes passe de 5 % à 1 %. C'est :",
+"o": [
+"Aussi une cause spéciale, à identifier pour la conserver",
+"Une erreur de calcul",
+"Sans importance",
+"Un déréglage à corriger en remontant le taux"
+],
+"a": [
+0
+],
+"p": [
+822
+],
+"e": "Une amélioration nette est aussi une cause spéciale : on l'analyse pour la conserver (p. 822).",
+"ratee": false,
+"hc": false,
+"multi": false
+},
+{
 "id": "E1",
 "src": "EXAMEN 2023",
 "phase": "DEF",

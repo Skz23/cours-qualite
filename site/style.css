@@ -52,3 +52,8 @@ label.chk{display:inline-flex;gap:.3rem;align-items:center;margin-right:1rem}
  #menuBtn{display:block}nav{display:none;width:100%;flex-direction:column}nav.open{display:flex}
  main{padding:.6rem}.card{padding:.8rem}h1{font-size:1.3rem}.timer{top:2.8rem}
 }
+.resume{background:var(--warn2);border-radius:8px;padding:.6rem .8rem;color:#5b4300}
+details.liste summary{cursor:pointer;list-style:none}details.liste summary::-webkit-details-marker{display:none}
+details.liste summary .q{display:block;margin-top:.3rem}details.liste ol{margin:.6rem 0}
+details.liste li.bonne{color:var(--ok);font-weight:600}
+.fiche ol{padding-left:1.3rem}.fiche ol li{margin:.2rem 0}

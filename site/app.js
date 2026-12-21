@@ -167,7 +167,7 @@
     let h = `<h1>Fiches de révision</h1><div class="tabs">${F.map(f => `<button data-f="${f.id}" class="${f.id === cur.id ? "on" : ""}">${esc(f.titre)}</button>`).join("")}</div>
       <div class="card fiche"><h2>${esc(cur.titre)}</h2>${cur.html.replace(/\{p:(\d+)\}/g, (m, p) => lienPage(+p))}
       <p class="muted">Contenu tiré uniquement des cours. Les liens « p. N » ouvrent la page correspondante.</p></div>
-      <a class="btn" href="#entrainement/${cur.id}">S'entraîner sur ${esc(PNOM[cur.id])}</a>`;
+      ${PNOM[cur.id] ? `<a class="btn" href="#entrainement/${cur.id}">S'entraîner sur ${esc(PNOM[cur.id])}</a><a class="btn sec" href="#questions/${cur.id}">Voir la liste des questions ${esc(PNOM[cur.id])}</a>` : ""}`;
     app.innerHTML = h;
     app.querySelectorAll("[data-f]").forEach(b => b.onclick = () => { location.hash = "#fiches/" + b.dataset.f; });
   }
@@ -238,6 +238,41 @@
     app.innerHTML = `<h1>${s.titre} : bilan</h1><div class="card"><p><b>${s.ok}</b> juste(s) sur <b>${s.fait}</b> question(s) répondue(s).</p>
       <a class="btn" href="#erreurs">Voir mes erreurs</a><a class="btn sec" href="#entrainement">Nouvelle série</a></div>`;
     serie = null;
+  }
+
+  // ---------- Liste des questions ----------
+  function questions(phase) {
+    const f = { phase: phase || "TOUT", src: "TOUT", txt: "", rep: false };
+    app.innerHTML = `<h1>Liste des questions</h1><div class="card">
+      <div class="grid">
+        <label>Phase<select id="lPhase"><option value="TOUT">Toutes (${Q.length})</option>${PHASES.map(p => `<option value="${p.id}" ${p.id === f.phase ? "selected" : ""}>${p.nom} (${Q.filter(q => q.phase === p.id).length})</option>`).join("")}</select></label>
+        <label>Origine<select id="lSrc"><option value="TOUT">Toutes</option><option value="ARCHE">Test ARCHE</option><option value="AJOUT">Ajoutées (cours)</option><option value="EXAMEN 2023">Exemples d'examen 2023</option></select></label>
+      </div>
+      <input type="search" id="lTxt" placeholder="Filtrer par mot (ex. : capabilité, kanban, R&R…)" style="margin-top:.6rem">
+      <p><label class="chk"><input type="checkbox" id="lRep"> Afficher les réponses et explications</label></p>
+      <p class="muted">Liste non exhaustive : questions du test ARCHE, exemples officiels 2023 et questions ajoutées à partir des cours. Cliquez sur une question pour voir sa réponse.</p></div>
+      <div id="lOut"></div>`;
+    const rendre = () => {
+      f.phase = $("#lPhase").value; f.src = $("#lSrc").value; f.txt = norm($("#lTxt").value.trim()); f.rep = $("#lRep").checked;
+      const qs = Q.filter(q => (f.phase === "TOUT" || q.phase === f.phase) && (f.src === "TOUT" || q.src === f.src) &&
+        (!f.txt || norm(q.q + " " + q.o.join(" ") + " " + q.e).includes(f.txt)));
+      let h = `<p class="muted">${qs.length} question(s)</p>`;
+      PHASES.forEach(p => {
+        const sub = qs.filter(q => q.phase === p.id);
+        if (!sub.length) return;
+        h += `<h2>${p.nom} <span class="muted">(${sub.length})</span></h2>`;
+        sub.forEach(q => {
+          h += `<details class="card liste" ${f.rep ? "open" : ""}><summary><div class="meta">${tags(q)}</div><span class="q">${esc(q.q)}</span></summary>
+            ${q.img ? `<img class="fig" src="${q.img}" alt="Figure de la question">` : ""}
+            <ol type="a">${q.o.map((o, i) => `<li class="${q.a.includes(i) ? "bonne" : ""}">${esc(o)}${q.a.includes(i) ? " ✔" : ""}</li>`).join("")}</ol>
+            <div class="expl">${lierPages(q.e)}${q.p.length ? `<div class="muted">Pages : ${q.p.map(lienPage).join(" ")}</div>` : ""}</div></details>`;
+        });
+      });
+      $("#lOut").innerHTML = h;
+    };
+    ["#lPhase", "#lSrc", "#lRep"].forEach(id => $(id).onchange = rendre);
+    let to = null; $("#lTxt").oninput = () => { clearTimeout(to); to = setTimeout(rendre, 200); };
+    rendre();
   }
 
   // ---------- Examen blanc ----------
@@ -415,7 +450,7 @@
     document.querySelectorAll("nav a").forEach(a => a.classList.toggle("on", a.getAttribute("href") === "#" + page));
     $("#nav").classList.remove("open");
     if (page !== "examen") clearInterval(tick);
-    const pages = { accueil, fiches: () => fiches(arg), entrainement: () => entrainement(arg), examen, erreurs, recherche: () => recherche(arg ? decodeURIComponent(arg) : ""), rapport, resultat: () => resultat(arg) };
+    const pages = { accueil, questions: () => questions(arg), fiches: () => fiches(arg), entrainement: () => entrainement(arg), examen, erreurs, recherche: () => recherche(arg ? decodeURIComponent(arg) : ""), rapport, resultat: () => resultat(arg) };
     (pages[page] || accueil)();
     if (page !== "examen") window.scrollTo(0, 0);
   }
