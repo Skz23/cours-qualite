@@ -167,7 +167,7 @@ window.QUESTIONS = [
 "id": "Q8",
 "src": "ARCHE",
 "phase": "ANA",
-"q": "Même question, autres résultats Minitab.",
+"q": "D'après les résultats Minitab, l'affirmation la plus correcte sur les 2 groupes de variables :",
 "o": [
 "corrélés",
 "non corrélés",
@@ -1977,7 +1977,7 @@ window.QUESTIONS = [
 "id": "Q88",
 "src": "ARCHE",
 "phase": "MGT",
-"q": "Mêmes données, avec 80 pièces de sécurité en plus des 100 :",
+"q": "Demande sur le délai d'appro : moyenne 100, écart type 40. Stock 100, plus 80 pièces de sécurité : taux de service ?",
 "o": [
 "50 %",
 "97,5 %",
@@ -4941,7 +4941,7 @@ window.QUESTIONS = [
 "id": "N112",
 "src": "AJOUT",
 "phase": "ANA",
-"q": "Même problème : test d'égalité des variances entre les deux boulangers. Que conclure ?",
+"q": "Problème « Poids du pain » : test d'égalité des variances entre les boulangers Bernard et Kevin. Que conclure ?",
 "o": [
 "Le test est invalide car la valeur de p de Levene est inférieure à 0,10",
 "Non concluant : pas de preuve que les écarts types diffèrent",
@@ -5377,6 +5377,2422 @@ window.QUESTIONS = [
 "multi": true
 },
 {
+"id": "N131",
+"src": "AJOUT",
+"phase": "MES",
+"q": "Problème « Transmission » (100 lots, limite inférieure 88). Que peut-on dire de la distribution ? (2 réponses)",
+"o": [
+"On ne rejette pas H0 : la normalité est acceptable, d'autant que N est grand",
+"L'intervalle 88,930 – 89,120 estime la moyenne de tous les lots, pas l'étendue des lots",
+"95 % des lots ont une transmission comprise entre 88,930 et 89,120",
+"Tous les lots respectent la spécification, puisque la moyenne dépasse 88",
+"La valeur de p de 0,365 prouve que 36,5 % des lots sont non normaux"
+],
+"a": [
+0,
+1
+],
+"p": [
+915,
+956
+],
+"e": "p = 0,365 > 0,05 et N = 100 : on accepte H0 (p. 915, p. 956). L'IC porte sur la moyenne. Le minimum observé, 87,800, est sous la limite de 88.",
+"hc": false,
+"multi": true,
+"dur": true,
+"sortie": "Rapport récapitulatif pour Transmission\nTest de normalité d'Anderson-Darling\n  A au carré   0,40\n  Valeur de P  0,365\nMoyenne 89,025   EcTyp 0,481   N 100\nMinimum 87,800   Médiane 89,000   Maximum 90,300\nIC à 95 % pour la moyenne : 88,930 ; 89,120"
+},
+{
+"id": "N132",
+"src": "AJOUT",
+"phase": "MES",
+"q": "Problème « Transmission » (limite inférieure 88) : rapport de capabilité, avec une seule limite de spécification. Quelles lectures sont justes ? (2 réponses)",
+"o": [
+"Pp et Cp sont absents parce que les données ne sont pas normales",
+"Pp et Cp sont absents parce qu'il n'y a pas de limite supérieure",
+"Le procédé n'est pas capable vis-à-vis de la limite inférieure",
+"Le procédé est capable, car Ppk et CPI sont presque égaux",
+"Ppk = 0,71 signifie que 71 % des lots sont conformes"
+],
+"a": [
+1,
+2
+],
+"p": [
+916,
+789,
+917
+],
+"e": "Ppk = PPI = 0,71 < 1 : non capable (p. 789). Pp et Cp ont besoin des deux limites (IT = TS − TI). La non-qualité attendue est de 1,6 % environ (p. 917).",
+"hc": false,
+"multi": true,
+"dur": true,
+"sortie": "Rapport de capabilité du procédé pour Transmission\nLSI 88   LSS *   Moyenne 89,025   N 100\nEcart type (global) 0,480609   Ecart type (à l'intérieur) 0,464754\nCapabilité globale :     Pp *   PPI 0,71   PPS *   Ppk 0,71\nCapabilité potentielle : Cp *   CPI 0,74"
+},
+{
+"id": "N133",
+"src": "AJOUT",
+"phase": "MES",
+"q": "Problème « Poids du pain » : récapitulatif pour les lundis. Quelle conclusion est correcte au risque de 5 % ?",
+"o": [
+"Le test est inutilisable, car N est inférieur à 50",
+"Les poids du lundi suivent une loi normale, car N = 30 suffit au théorème central limite",
+"Les poids du lundi ne suivent pas une loi normale, mais de justesse",
+"On accepte H0, car 0,044 est très proche de 0,05"
+],
+"a": [
+2
+],
+"p": [
+890,
+956
+],
+"e": "p = 0,044 < 0,05 : on rejette la normalité. Le cours dit « tout juste non normal » (p. 890). Le seuil est fixé avant le test : « proche » ne change pas la décision.",
+"hc": false,
+"multi": false,
+"dur": true,
+"sortie": "Rapport récapitulatif pour Poids — Jour = 1-lundi\nTest de normalité d'Anderson-Darling\n  A au carré   0,75\n  Valeur de P  0,044\nMoyenne 273,93   EcTyp 7,95   N 30"
+},
+{
+"id": "N134",
+"src": "AJOUT",
+"phase": "MES",
+"q": "Délai de traitement d'un laboratoire, en jours. Quelle est la première question à se poser d'après le cours ?",
+"o": [
+"Combien de valeurs extrêmes faut-il supprimer pour que la valeur de p dépasse 0,05 ?",
+"Faut-il augmenter N, puisque 390 valeurs ne suffisent pas ?",
+"Est-ce normal que ce ne soit pas normal ? Un délai est souvent asymétrique",
+"L'instrument de mesure est-il capable, puisque p est faible ?"
+],
+"a": [
+2
+],
+"p": [
+922,
+895
+],
+"e": "p < 0,005 : non normal. Mais une donnée de temps a un comportement asymétrique : on envisage une autre loi ou une transformation (p. 922). On n'écarte des valeurs que si elles sont expliquées (p. 895).",
+"hc": false,
+"multi": false,
+"dur": true,
+"sortie": "Rapport récapitulatif pour Lead Time\nTest de normalité d'Anderson-Darling\n  A au carré   4,63\n  Valeur de P  < 0,005\nMoyenne 7,75   EcTyp 4,30   Asymétrie 0,71   N 390\nMinimum 0,22   Médiane 6,89   Maximum 20,39"
+},
+{
+"id": "N135",
+"src": "AJOUT",
+"phase": "MES",
+"q": "Identification de loi pour un délai de traitement en laboratoire (N = 390). Quel choix le cours fait-il, et pourquoi ?",
+"o": [
+"Box-Cox : la transformation est simple (racine carrée) et p = 0,268 suffit",
+"Johnson : c'est la valeur de p la plus élevée, donc le seul choix valable",
+"Loi normale : c'est la plus connue, même si p < 0,005",
+"Log-normale : un délai suit toujours cette loi"
+],
+"a": [
+0
+],
+"p": [
+923,
+922
+],
+"e": "Johnson a la meilleure valeur de p (0,460), mais le cours préfère une transformation simple de type puissance. On ne se fie pas seulement à la valeur de p pour choisir (p. 923).",
+"hc": false,
+"multi": false,
+"dur": true,
+"sortie": "Test d'adéquation de l'ajustement — Lead Time\nLoi                          AD     Valeur de p\nNormale                    4,629      < 0,005\nBox-Cox (lambda = 0,5)     0,455        0,268\nLog-normale                3,982      < 0,005\nLogistique                 3,827      < 0,005\nTransformation de Johnson  0,355        0,460"
+},
+{
+"id": "N136",
+"src": "AJOUT",
+"phase": "MES",
+"q": "Une transformation de Box-Cox propose λ = 0,5. Quelles affirmations sont justes ? (2 réponses)",
+"o": [
+"On divise toutes les valeurs de Y par 2",
+"La transformation supprime la cause spéciale du processus",
+"On travaille sur la racine carrée de Y",
+"Les conclusions qualitatives obtenues sur Y transformé restent valables pour Y",
+"Les moyennes calculées sur Y transformé se lisent directement en jours"
+],
+"a": [
+2,
+3
+],
+"p": [
+923,
+895
+],
+"e": "λ est une puissance : Y^0,5 = √Y (p. 923). Les conclusions qualitatives sur Y transformé valent pour le Y d'origine (p. 895). La transformation est mathématique : elle n'agit pas sur le processus.",
+"hc": false,
+"multi": true,
+"dur": true
+},
+{
+"id": "N137",
+"src": "AJOUT",
+"phase": "MES",
+"q": "Test de normalité sur des notes de classement de 1 à 5 (N = 50). Comment expliquer le résultat ?",
+"o": [
+"La moyenne et la médiane sont trop proches",
+"Une cause spéciale agit : il faut supprimer les notes extrêmes, 1 et 5",
+"La variable est ordinale : on ne s'attend pas à une loi normale",
+"L'échantillon est trop petit pour conclure"
+],
+"a": [
+2
+],
+"p": [
+957,
+949
+],
+"e": "Le cours présente cet exemple comme un test sur un Y ordinal (p. 957). Une note de 1 à 5 est une donnée ordinale, pas une mesure continue (p. 949).",
+"hc": false,
+"multi": false,
+"dur": true,
+"sortie": "Rapport récapitulatif pour Résultat\nTest de normalité d'Anderson-Darling\n  A au carré   2,24\n  Valeur de P  < 0,005\nMoyenne 2,54   EcTyp 1,18   N 50\nMinimum 1   Médiane 3   Maximum 5"
+},
+{
+"id": "N138",
+"src": "AJOUT",
+"phase": "MES",
+"q": "Étude R&R : la répétabilité est bien plus élevée que la reproductibilité (r > R). Quelles pistes le cours donne-t-il ? (2 réponses)",
+"o": [
+"Il faut remplacer les pièces de l'étude par des pièces identiques",
+"L'instrument nécessite une maintenance",
+"La fixation ou la localisation de l'instrument est à améliorer",
+"Les graduations de l'instrument ne sont pas claires",
+"Il faut reformer les opérateurs à la lecture de l'instrument"
+],
+"a": [
+1,
+2
+],
+"p": [
+473
+],
+"e": "r > R : le problème vient de l'instrument (maintenance, rigidité, fixation). Former les opérateurs et clarifier les graduations correspond au cas r < R (p. 473).",
+"hc": false,
+"multi": true,
+"dur": true
+},
+{
+"id": "N139",
+"src": "AJOUT",
+"phase": "MES",
+"q": "Étude R&R : la reproductibilité est bien plus élevée que la répétabilité (r < R). Quelles pistes le cours donne-t-il ? (2 réponses)",
+"o": [
+"Vérifier que les graduations sont claires",
+"Reformer les opérateurs à l'utilisation et à la lecture de l'instrument",
+"Augmenter la tolérance de la pièce",
+"Lancer une maintenance de l'instrument",
+"Redessiner l'instrument pour le rendre plus rigide et améliorer sa fixation"
+],
+"a": [
+0,
+1
+],
+"p": [
+473
+],
+"e": "r < R : l'écart vient des opérateurs (formation, instrument difficile à utiliser, graduations). Rigidité et maintenance correspondent au cas r > R (p. 473).",
+"hc": false,
+"multi": true,
+"dur": true
+},
+{
+"id": "N140",
+"src": "AJOUT",
+"phase": "MES",
+"q": "Graphiques d'une étude R&R : presque tous les points de la carte X̄ sont à l'intérieur des limites. Que faut-il comprendre ?",
+"o": [
+"Le système de mesure ne distingue pas les pièces : il n'est pas adapté",
+"Le système de mesure est stable et sous contrôle : il est donc bien adapté",
+"Le procédé de fabrication est capable",
+"Les opérateurs mesurent tous de façon identique"
+],
+"a": [
+0
+],
+"p": [
+477
+],
+"e": "Piège classique : ici, au moins 50 % des points doivent être hors limites. La zone entre les limites est le « point aveugle » du système de mesure (p. 477).",
+"hc": false,
+"multi": false,
+"dur": true
+},
+{
+"id": "N141",
+"src": "AJOUT",
+"phase": "MES",
+"q": "Graphiques d'une étude R&R : quelles lectures sont correctes ? (2 réponses)",
+"o": [
+"Une ligne horizontale sur le graphique par opérateur révèle un effet opérateur",
+"Des lignes d'opérateurs qui se croisent révèlent une interaction opérateur/pièce",
+"Un point hors limites sur la carte des étendues révèle un manque de constance dans la répétition des mesures",
+"La carte des étendues doit avoir au moins 50 % de points hors limites",
+"Des lignes d'opérateurs parallèles révèlent une interaction opérateur/pièce"
+],
+"a": [
+1,
+2
+],
+"p": [
+477
+],
+"e": "La carte R doit toujours rester dans les limites. Lignes parallèles : un opérateur mesure toujours plus haut. Lignes croisées : interaction. Ligne horizontale : pas d'influence de l'opérateur (p. 477).",
+"hc": false,
+"multi": true,
+"dur": true
+},
+{
+"id": "N142",
+"src": "AJOUT",
+"phase": "MES",
+"q": "Pourquoi Minitab et le cours préfèrent-ils la méthode ANOVA à la méthode X̄-R pour une étude R&R croisée ?",
+"o": [
+"Elle convient aussi aux essais destructifs, où la pièce n'est mesurée qu'une fois",
+"Elle donne toujours un %R&R plus faible",
+"Elle ne demande qu'un seul opérateur",
+"Elle sépare l'effet de l'opérateur et l'interaction opérateur/pièce"
+],
+"a": [
+3
+],
+"p": [
+474
+],
+"e": "Avec l'ANOVA, la reproductibilité est scindée en « opérateur » et « interaction opérateur × pièce » : la méthode est plus juste et plus riche (p. 474).",
+"hc": false,
+"multi": false,
+"dur": true
+},
+{
+"id": "N143",
+"src": "AJOUT",
+"phase": "MES",
+"q": "Méthode de Charbonneau : 10 pièces, 3 contrôleurs, cote 10,025 ± 0,02 mm, R̄ = 0,001 mm, d2 = 1,693. Quelles conclusions ? (2 réponses)",
+"o": [
+"Cmc ≈ 11,3 : le moyen de mesure est capable",
+"L'indice Ici doit dépasser 25 % pour accepter le moyen",
+"Cmc ≈ 5,6, car l'intervalle de tolérance vaut 0,02",
+"L'indice Ici vaut environ 9 %, sous la limite de 25 %",
+"Cmc ≈ 0,09 : le moyen de mesure n'est pas capable"
+],
+"a": [
+0,
+3
+],
+"p": [
+401,
+402
+],
+"e": "σ = 0,001 / 1,693 = 0,00059 ; dispersion = 6σ = 0,00354 ; IT = 0,04 (± 0,02). Cmc = 0,04 / 0,00354 ≈ 11,3 > 4. Ici = 0,00354 / 0,04 ≈ 8,9 % < 25 % (p. 401).",
+"hc": false,
+"multi": true,
+"dur": true
+},
+{
+"id": "N144",
+"src": "AJOUT",
+"phase": "MES",
+"q": "Un procédé a z = 6 et se dérègle de 1,5σ vers la tolérance inférieure. À quelles distances de la moyenne se trouvent alors les tolérances ?",
+"o": [
+"4,5σ de chaque côté",
+"3σ pour TI et 9σ pour TS",
+"4,5σ pour TI et 7,5σ pour TS",
+"6σ de chaque côté"
+],
+"a": [
+2
+],
+"p": [
+535,
+534
+],
+"e": "6 − 1,5 = 4,5σ côté TI et 6 + 1,5 = 7,5σ côté TS. C'est l'aire au-delà de 4,5σ qui donne les 3,4 ppm (p. 535).",
+"hc": false,
+"multi": false,
+"dur": true
+},
+{
+"id": "N145",
+"src": "AJOUT",
+"phase": "MES",
+"q": "D'où viennent les 3,4 ppm associés au niveau 6 sigma ?",
+"o": [
+"De la différence entre Cp et Pp",
+"De l'aire hors de ± 6σ pour un procédé parfaitement centré",
+"De la prise en compte d'un déréglage de 1,5σ non détecté",
+"De l'incertitude du système de mesure"
+],
+"a": [
+2
+],
+"p": [
+534,
+1034
+],
+"e": "On se pénalise de 1,5σ, car le processus peut se dérégler sans que l'on s'en rende compte (p. 534). Un procédé centré à ± 6σ aurait bien moins de 3,4 ppm.",
+"hc": false,
+"multi": false,
+"dur": true
+},
+{
+"id": "N146",
+"src": "AJOUT",
+"phase": "MES",
+"q": "Un procédé a Cp = 1,8 et Cpk = 0,7. Quelle action est la plus logique ?",
+"o": [
+"Réduire d'abord la dispersion",
+"Recentrer la moyenne sur la cible",
+"Ne rien faire, car Cp est supérieur à 1,33",
+"Changer de machine, car le procédé est trop dispersé"
+],
+"a": [
+1
+],
+"p": [
+789,
+788
+],
+"e": "Cp > 1,33 : la dispersion est bonne. Cpk < 1 : le procédé est mal centré (indicateur de centrage, p. 789). On règle la position.",
+"hc": false,
+"multi": false,
+"dur": true
+},
+{
+"id": "N147",
+"src": "AJOUT",
+"phase": "MES",
+"q": "Quelle situation est impossible ?",
+"o": [
+"Cpk = 1,5 et Cp = 1,2",
+"Cp = 1,2 et Cpk = 1,2",
+"Cp = 1,5 et Cpk = 1,2",
+"Cp = 1,5 et Cpk = −0,2"
+],
+"a": [
+0
+],
+"p": [
+788
+],
+"e": "Cpk ≤ Cp toujours, avec égalité si le procédé est centré. Un Cpk négatif est possible : la moyenne est alors hors tolérance (p. 788).",
+"hc": false,
+"multi": false,
+"dur": true
+},
+{
+"id": "N148",
+"src": "AJOUT",
+"phase": "MES",
+"q": "Que mesurent Cm et Cmk, par rapport à Cp et Cpk ?",
+"o": [
+"La dispersion globale du processus avec ses 5M, avec un seuil plus souple (> 1,33)",
+"La dispersion à long terme, avec un seuil plus souple (> 1)",
+"La dispersion instantanée de la machine, avec un seuil plus exigeant (> 2)",
+"La capabilité du moyen de mesure"
+],
+"a": [
+2
+],
+"p": [
+1033,
+828
+],
+"e": "Cm et Cmk portent sur la seule machine, dans un contexte figé. On demande Cm et Cmk > 2, contre 1,33 ou 1,66 pour Cp et Cpk (p. 1033, p. 828).",
+"hc": false,
+"multi": false,
+"dur": true
+},
+{
+"id": "N149",
+"src": "AJOUT",
+"phase": "MES",
+"q": "Machine 1 : 40 pièces hors tolérance sur 1 000. Machine 2 : 0 pièce hors tolérance. Que dirait Taguchi pour choisir ?",
+"o": [
+"Les deux machines se valent si l'on trie les pièces",
+"La machine 2 est forcément la meilleure : une pièce dans la tolérance ne cause aucune perte à personne",
+"La machine 1 est meilleure si sa production est plus rapide",
+"Le nombre de pièces hors tolérance ne suffit pas : il faut regarder l'écart à la cible et la dispersion"
+],
+"a": [
+3
+],
+"p": [
+768,
+772,
+774
+],
+"e": "Pour Taguchi, plus on s'éloigne du nominal, plus les pertes sont grandes, même dans la tolérance (p. 772). Il faut viser la cible et réduire la dispersion (p. 774).",
+"hc": false,
+"multi": false,
+"dur": true
+},
+{
+"id": "N150",
+"src": "AJOUT",
+"phase": "MES",
+"q": "Fonction de perte de Taguchi : l'écart à la cible passe de 0,1 à 0,3 mm. La perte est multipliée par :",
+"o": [
+"3",
+"6",
+"9",
+"0, si la pièce reste dans la tolérance"
+],
+"a": [
+2
+],
+"p": [
+778
+],
+"e": "L = K(X − cible)² : la perte varie avec le carré de l'écart, donc 3² = 9 (p. 778). Être dans la tolérance n'annule pas la perte.",
+"hc": false,
+"multi": false,
+"dur": true
+},
+{
+"id": "N151",
+"src": "AJOUT",
+"phase": "MES",
+"q": "Que signifie un intervalle de confiance à 95 % sur une moyenne ?",
+"o": [
+"95 % des individus de la population sont dans l'intervalle",
+"95 % des prochaines mesures du processus tomberont dans l'intervalle, tant qu'il reste stable",
+"Pour 19 échantillons sur 20 tirés de la même population, l'intervalle contient la vraie moyenne",
+"La moyenne de l'échantillon a 95 % de chances d'être exacte"
+],
+"a": [
+2
+],
+"p": [
+962
+],
+"e": "L'intervalle de confiance porte sur le paramètre estimé (moyenne, proportion, écart type), pas sur les individus (p. 962).",
+"hc": false,
+"multi": false,
+"dur": true
+},
+{
+"id": "N152",
+"src": "AJOUT",
+"phase": "MES",
+"q": "Parmi ces données, lesquelles sont continues ? (2 réponses)",
+"o": [
+"Le poids d'une pièce",
+"La taille des jantes : 15, 16, 17 ou 18 pouces",
+"Le nombre de défauts sur un produit",
+"Un indice de satisfaction de 0 à 10",
+"Le temps mis pour fabriquer un produit"
+],
+"a": [
+0,
+4
+],
+"p": [
+949
+],
+"e": "Le nombre de défauts et la taille des jantes sont discrets, même s'ils sont chiffrés. La satisfaction de 0 à 10 est ordinale (p. 949).",
+"hc": false,
+"multi": true,
+"dur": true
+},
+{
+"id": "N153",
+"src": "AJOUT",
+"phase": "MES",
+"q": "Y suit une loi normale. Peut-on en déduire que le processus est maîtrisé ?",
+"o": [
+"Non : un Y non normal révèle une cause spéciale, mais la réciproque est fausse",
+"Oui : la normalité suffit à prouver la maîtrise",
+"Non : un processus maîtrisé n'est jamais normal",
+"Oui, si N est supérieur à 30 : un Y normal prouve l'absence de cause spéciale"
+],
+"a": [
+0
+],
+"p": [
+956,
+894
+],
+"e": "« Réciproque fausse » (p. 956). La maîtrise demande 3 conditions : pas de dérive dans le temps, normalité et respect des spécifications (p. 894).",
+"hc": false,
+"multi": false,
+"dur": true
+},
+{
+"id": "N154",
+"src": "AJOUT",
+"phase": "ANA",
+"q": "Dix lancers de dé de chaque main : quelles conclusions tirer ? (2 réponses)",
+"o": [
+"L'intervalle de confiance contient 0, ce qui est cohérent avec la valeur de p",
+"La main droite donne en moyenne des résultats plus élevés, c'est prouvé",
+"On n'a pas la preuve d'une différence entre les deux mains",
+"Il y a 76,8 % de chances que la main droite soit meilleure",
+"Les deux moyennes sont égales, c'est prouvé"
+],
+"a": [
+0,
+2
+],
+"p": [
+955,
+970
+],
+"e": "p = 0,768 : le hasard explique facilement l'écart observé (p. 955). « Pas de preuve » ne veut pas dire « égalité prouvée » : l'échantillon peut être trop petit (p. 970).",
+"hc": false,
+"multi": true,
+"dur": true,
+"sortie": "Test t à 2 échantillons de MG et MD\n      N  Moyenne  EcTyp\nMG   10    3,90    1,85\nMD   10    4,100   0,994\n\nDifférence = µ (MG) - µ (MD)\nEstimation de la différence : -0,200\nIC à 95 % pour la différence : (-1,637 ; 1,237)\nValeur de T = -0,30   Valeur de p = 0,768   DL = 13"
+},
+{
+"id": "N155",
+"src": "AJOUT",
+"phase": "ANA",
+"q": "Test des variances selon les réacteurs (« Transmission »). Quelle conclusion est la bonne ?",
+"o": [
+"Les moyennes des réacteurs sont égales",
+"Pas de preuve : les réacteurs 3 et 4 paraissent différents, sans que ce soit démontré",
+"Au moins une variance diffère, car les deux valeurs de p sont inférieures à 0,10",
+"Les réacteurs 3 et 4 ont des variances différentes, c'est prouvé"
+],
+"a": [
+1
+],
+"p": [
+919
+],
+"e": "0,098 et 0,086 sont supérieures à 0,05 : « rien de probant » (p. 919). Ce test porte sur les dispersions, pas sur les moyennes.",
+"hc": false,
+"multi": false,
+"dur": true,
+"sortie": "Test de l'égalité des variances : Transmission en fonction de Réacteur\nComparaisons multiples   Valeur de P  0,098\nTest de Levene           Valeur de P  0,086\n\nRéacteur    1       2       3       4\nEcTyp     0,4351  0,5006  0,3920  0,5830\nN           20      28      29      23"
+},
+{
+"id": "N156",
+"src": "AJOUT",
+"phase": "ANA",
+"q": "Groupes non normaux : le test des comparaisons multiples donne p = 0,03 et celui de Levene p = 0,09. Que conclure sur les variances ?",
+"o": [
+"Au moins une variance est différente : un seul des deux tests significatif suffit",
+"Pas de différence : Levene est toujours prioritaire",
+"Le test est invalide, car les groupes ne sont pas normaux",
+"Rien : avec des groupes non normaux, il faut que les deux tests soient significatifs"
+],
+"a": [
+0
+],
+"p": [
+971
+],
+"e": "Si un groupe n'est pas normal, les deux tests sont complémentaires : un des deux p < 0,05 permet de conclure Ha (p. 971).",
+"hc": false,
+"multi": false,
+"dur": true
+},
+{
+"id": "N157",
+"src": "AJOUT",
+"phase": "ANA",
+"q": "Racine du lead time selon le nombre de retouches (1 seul passage, ou 2-3 regroupés). Que conclure ? (2 réponses)",
+"o": [
+"Le test de Welch est interdit, car les variances diffèrent",
+"Les retouches expliquent 100 % du délai, puisque p = 0,000",
+"Les dispersions des deux groupes sont différentes",
+"Le groupe 2-3 a la plus grande dispersion",
+"Les délais avec retouches 2-3 sont en moyenne plus longs"
+],
+"a": [
+2,
+4
+],
+"p": [
+938,
+937
+],
+"e": "Levene p = 0,002 : variances différentes (0,68 contre 0,45, donc le groupe 1 est le plus dispersé). Welch p = 0,000 : moyennes différentes, 3,77 contre 2,49. R² ≈ 31 % : le reste vient d'autres causes (p. 938).",
+"hc": false,
+"multi": true,
+"dur": true,
+"sortie": "Test de l'égalité des variances : Levene, valeur de P = 0,002\n\nANOVA à un facteur contrôlé (test de Welch)\nRacine LeadTime en fonction de Code retouche recodé\nValeur F 321,42   Valeur de p 0,000\nR carré 31,44 %   R carré (prév) 30,89 %\nCode      N   Moyenne   EcTyp\n1       336    2,4929   0,6817\n2-3      54    3,7731   0,4480"
+},
+{
+"id": "N158",
+"src": "AJOUT",
+"phase": "ANA",
+"q": "Sur la racine du lead time, le test de Levene selon le code retouche donne p = 0,002. On le refait sur le lead time brut : que montre la comparaison ?",
+"o": [
+"La conclusion sur les variances change selon que Y est transformé ou non",
+"Les retouches n'ont aucun effet sur le délai",
+"Le premier test était faux, car Levene ne marche pas sur une racine",
+"Les moyennes des deux groupes sont égales"
+],
+"a": [
+0
+],
+"p": [
+939,
+938
+],
+"e": "Sur √Y : p = 0,002. Sur Y brut : p = 0,980, plus de différence de variances. Le cours souligne ce point : ce sont les conditions remplies par le Y normalisé qui permettent de conclure (p. 939).",
+"hc": false,
+"multi": false,
+"dur": true,
+"sortie": "Test de l'égalité des variances : Lead Time en fonction du Code retouche recodé\nCode      N   EcTyp\n1       336   3,37037\n2-3      54   3,32407\nComparaisons multiples   Valeur de P  0,899\nTest de Levene           Valeur de P  0,980"
+},
+{
+"id": "N159",
+"src": "AJOUT",
+"phase": "ANA",
+"q": "Khi² entre le code retouche et le produit. Où faut-il regarder pour interpréter ? (2 réponses)",
+"o": [
+"Nulle part : p = 0,000 signifie qu'il n'y a pas de lien",
+"Le produit 2, car il a le plus de retouches 2-3",
+"Le produit 1, car son effectif observé est presque égal à l'effectif attendu",
+"Les produits 3 et 4 : leurs contributions au Khi² sont les plus fortes",
+"Le produit 3 a plus de retouches 2-3 qu'attendu, le produit 4 en a moins"
+],
+"a": [
+3,
+4
+],
+"p": [
+939,
+976
+],
+"e": "p = 0,000 : les proportions diffèrent. On observe alors les contributions les plus élevées (p. 976) : produit 3 (13 observés pour 6,09 attendus) et produit 4 (4 pour 16,89) (p. 939).",
+"hc": false,
+"multi": true,
+"dur": true,
+"sortie": "Test d'association du Khi deux : Code retouche ; N° Produit\nLigne « retouches 2-3 »\nProduit           1      2      3      4      5      6\nObservé           5     14     13      4      8     10\nAttendu         5,12  11,22   6,09  16,89   8,58   6,09\nContribution    0,00   0,69   7,83   9,84   0,04   2,51\n\nKhi deux de Pearson 24,273   DL 5   Valeur de P 0,000"
+},
+{
+"id": "N160",
+"src": "AJOUT",
+"phase": "ANA",
+"q": "Khi² entre la taille de série et le produit. Quelle réaction est la bonne ?",
+"o": [
+"Regrouper des modalités ou collecter plus de données avant de conclure",
+"Conclure à un lien : p = 0,000 est sans appel, quels que soient les effectifs attendus",
+"Remplacer le Khi² par une étude R&R",
+"Rejeter tout lien, car il y a trop de degrés de liberté"
+],
+"a": [
+0
+],
+"p": [
+932,
+976
+],
+"e": "5 cellules ont un effectif attendu inférieur à 5 : la condition du Khi² n'est pas remplie. On collecte davantage ou on regroupe (p. 976).",
+"hc": false,
+"multi": false,
+"dur": true,
+"sortie": "Tableau de statistiques : Taille série ; N° Produit\nTest du Khi deux\n              Khi deux   DL   Valeur de P\nPearson        118,902   10         0,000\n5 cellules avec des dénombrements attendus inférieurs à 5."
+},
+{
+"id": "N161",
+"src": "AJOUT",
+"phase": "ANA",
+"q": "Khi² d'indépendance entre la taille de série (3 modalités) et le produit (6 modalités). Combien de degrés de liberté Minitab doit-il afficher ?",
+"o": [
+"17",
+"9",
+"10",
+"18"
+],
+"a": [
+2
+],
+"p": [
+932,
+972
+],
+"e": "(3 − 1) × (6 − 1) = 10, ce que confirme la sortie de la page 932.",
+"hc": false,
+"multi": false,
+"dur": true
+},
+{
+"id": "N162",
+"src": "AJOUT",
+"phase": "ANA",
+"q": "ANOVA de la racine du lead time selon la charge de travail : p = 0,048, R² prévu = 0 %, résidus corrects. Quelle est la meilleure conclusion ?",
+"o": [
+"Il n'y a pas d'effet, puisque le R² prévu est nul",
+"L'effet est significatif : la charge de travail est donc la cause principale du délai",
+"Les résidus invalident le test",
+"L'effet est significatif, mais ce facteur n'aide pas à prévoir le délai"
+],
+"a": [
+3
+],
+"p": [
+931,
+985
+],
+"e": "p < 0,05 : une différence existe. Le R² prévu à 0 % dit que le modèle ne prédit rien pour de nouvelles observations (p. 985) : ce n'est pas un levier prioritaire (p. 931).",
+"hc": false,
+"multi": false,
+"dur": true
+},
+{
+"id": "N163",
+"src": "AJOUT",
+"phase": "ANA",
+"q": "Racine du lead time selon la lettre du lot (9 lettres). Quelles lectures sont justes ? (2 réponses)",
+"o": [
+"Toutes les lettres de lot ont des moyennes différentes",
+"Le modèle prévoit bien le délai d'un nouveau lot",
+"Au moins une lettre de lot a une moyenne différente",
+"p = 0,001 signifie que la lettre explique 99,9 % de la variation",
+"La lettre du lot explique une part très faible de la variation"
+],
+"a": [
+2,
+4
+],
+"p": [
+934,
+985
+],
+"e": "p = 0,001 : au moins une moyenne diffère. Mais le R² est de 6,8 % et le R² prévu de 2,1 % : ne pas confondre significatif et important (p. 934, p. 985).",
+"hc": false,
+"multi": true,
+"dur": true,
+"sortie": "ANOVA à un facteur contrôlé : Racine LeadTime en fonction de Lot lettre\nTest de Welch\nSource       DL Num   DL Dén   Valeur F   Valeur de p\nLot lettre        8  147,148       3,56         0,001\nR carré 6,82 %   R carré (ajust) 4,76 %   R carré (prév) 2,12 %"
+},
+{
+"id": "N164",
+"src": "AJOUT",
+"phase": "ANA",
+"q": "ANOVA des distances de quatre lanceurs : p = 0,000 et R² prévu = 35 %. Les résidus ne sont pas normaux et dépendent des valeurs ajustées. Que conclure ?",
+"o": [
+"Le R² prévu de 35 % suffit à valider le modèle",
+"Il n'y a pas de différence, car les résidus ne sont pas normaux",
+"Un lien semble exister, mais aucune conclusion formelle n'est possible",
+"Les moyennes diffèrent, c'est prouvé, car p = 0,000"
+],
+"a": [
+2
+],
+"p": [
+984,
+985
+],
+"e": "L'algorithme du cours : si les résidus ne sont pas corrects, « aucune conclusion formelle : un lien semble exister, analyses complémentaires nécessaires » (p. 985).",
+"hc": false,
+"multi": false,
+"dur": true
+},
+{
+"id": "N165",
+"src": "AJOUT",
+"phase": "ANA",
+"q": "Graphique « 4 en 1 » des résidus d'une régression : la droite de Henry affiche une valeur de P de 0,211. Que signifie-t-elle ?",
+"o": [
+"La régression n'est pas significative",
+"On ne rejette pas la normalité des résidus",
+"X n'explique que 21,1 % de Y",
+"Les résidus dépendent des valeurs ajustées"
+],
+"a": [
+1
+],
+"p": [
+981
+],
+"e": "Piège signalé par le cours : cette valeur de p est celle du test d'Anderson-Darling sur les résidus, « pas la valeur de p du test de régression » (p. 981).",
+"hc": false,
+"multi": false,
+"dur": true,
+"sortie": "Diagrammes des valeurs résiduelles pour Prix K$\nDroite de Henry\n  N            518\n  AD           0,497\n  Valeur de P  0,211"
+},
+{
+"id": "N166",
+"src": "AJOUT",
+"phase": "ANA",
+"q": "ANOVA : quelles conditions les résidus doivent-ils remplir ? (3 réponses)",
+"o": [
+"Être stables dans le temps",
+"Être normalement distribués",
+"Avoir une moyenne égale à celle de Y",
+"Être indépendants du niveau du facteur",
+"Avoir des variances forcément égales entre groupes"
+],
+"a": [
+0,
+1,
+3
+],
+"p": [
+983,
+981
+],
+"e": "Trois conditions : normalité, indépendance vis-à-vis du facteur, stabilité dans le temps. L'égalité des variances n'est pas obligatoire : on utilise le test de Welch (p. 983).",
+"hc": false,
+"multi": true,
+"dur": true
+},
+{
+"id": "N167",
+"src": "AJOUT",
+"phase": "ANA",
+"q": "Dans une ANOVA à un facteur, que vaut la « valeur ajustée » d'une observation ?",
+"o": [
+"La moyenne générale de toutes les données",
+"L'écart entre la mesure et la moyenne générale",
+"La moyenne de son groupe",
+"La médiane de son groupe"
+],
+"a": [
+2
+],
+"p": [
+980
+],
+"e": "Valeur résiduelle = valeur observée − valeur ajustée, et la valeur ajustée est la moyenne du groupe (p. 980).",
+"hc": false,
+"multi": false,
+"dur": true
+},
+{
+"id": "N168",
+"src": "AJOUT",
+"phase": "ANA",
+"q": "« Transmission » en fonction du numéro de lot. À quoi sert cette régression, et que dit-elle ? (2 réponses)",
+"o": [
+"Elle prouve que le procédé est capable",
+"Un R² de 0 % signifie que les données sont fausses",
+"Elle cherche une dérive dans le temps, et n'en montre pas de linéaire",
+"Elle ne détecterait pas forcément une variation cyclique",
+"Elle montre que la transmission baisse nettement au fil des lots"
+],
+"a": [
+2,
+3
+],
+"p": [
+916
+],
+"e": "p = 0,8, R² = 0 et pente quasi nulle : pas de dérive linéaire. Le cours précise que la méthode convient aux phénomènes linéaires (fatigue), pas aux cycles (p. 916).",
+"hc": false,
+"multi": true,
+"dur": true,
+"sortie": "Droite d'ajustement\nTransmission = 89,04 - 0,000226 Lot\nS 0,483010   R carré 0,0 %   R carré (ajust) 0,0 %\nValeur de p = 0,8\nRésidus : AD 0,322   Valeur de P 0,525"
+},
+{
+"id": "N169",
+"src": "AJOUT",
+"phase": "ANA",
+"q": "GLM du poids des baguettes. Quels facteurs garde-t-on dans le modèle d'après les valeurs de p ? (3 réponses)",
+"o": [
+"Les précipitations",
+"Le type de farine",
+"La quantité produite",
+"Le boulanger",
+"Le type de levure"
+],
+"a": [
+1,
+2,
+3
+],
+"p": [
+901,
+902
+],
+"e": "On supprime les facteurs non significatifs (p ≥ 0,05) : levure (0,955) et précipitations (0,673). Farine, boulanger et quantité ont p = 0,000 (p. 901, p. 902).",
+"hc": false,
+"multi": true,
+"dur": true,
+"sortie": "Analyse de variance (extrait)\nSource               Valeur F   Valeur de p\nPrécipitation (mm)       0,18         0,673\nQté produite            24,48         0,000\nBoulanger               26,73         0,000\nType de farine          75,54         0,000\nType de levure           0,05         0,955\n\nR carré 74,64 %   R carré (ajust) 71,93 %   R carré (prév) 68,82 %"
+},
+{
+"id": "N170",
+"src": "AJOUT",
+"phase": "ANA",
+"q": "GLM du poids des baguettes : la quantité produite et le poids de pâte crue ont un FIV proche de 15. Que faut-il faire ?",
+"o": [
+"Retirer des facteurs un à un, jusqu'à ce que tous les FIV soient inférieurs à 5",
+"Rien : le FIV ne concerne que les variables discrètes",
+"Ajouter des facteurs pour faire baisser les FIV",
+"Garder les deux : leur valeur de p de 0,000 est prioritaire, et un FIV élevé prouve un effet fort"
+],
+"a": [
+0
+],
+"p": [
+902,
+903
+],
+"e": "FIV > 5 : ces X sont corrélés entre eux. On retire des facteurs jusqu'à ce que tous les FIV passent sous 5 (p. 903).",
+"hc": false,
+"multi": false,
+"dur": true,
+"sortie": "Terme                     Coeff   Valeur de p     FIV\nQté produite           -0,04827         0,000   14,78\nPoids de pâte crue       0,1764         0,000   14,51\nTempérature matin       -0,0823         0,333    1,33"
+},
+{
+"id": "N171",
+"src": "AJOUT",
+"phase": "ANA",
+"q": "Un GLM sur le lead time affiche un R² prévu de 97 %, mais des résidus non normaux et liés aux valeurs ajustées. Quel est le verdict du cours ?",
+"o": [
+"Le modèle est validé grâce à son R² prévu",
+"Il faut supprimer les observations gênantes jusqu'à valider les résidus",
+"Il faut remplacer le GLM par une étude R&R",
+"Le modèle n'est pas validé : il donne seulement des pistes de X"
+],
+"a": [
+3
+],
+"p": [
+926,
+985
+],
+"e": "« GLM non validé (malgré un R² prévu de 97 %), des pistes de X intéressantes » (p. 926). Un R² élevé ne prouve pas que les hypothèses sont vérifiées (p. 985).",
+"hc": false,
+"multi": false,
+"dur": true
+},
+{
+"id": "N172",
+"src": "AJOUT",
+"phase": "ANA",
+"q": "Pourquoi le R² ajusté est-il plus prudent que le R² pour comparer deux modèles ?",
+"o": [
+"Il mesure la qualité des prévisions sur de nouvelles données",
+"Il corrige la non-normalité des résidus",
+"Il tient compte du nombre de X dans le modèle",
+"Il est toujours supérieur au R²"
+],
+"a": [
+2
+],
+"p": [
+985
+],
+"e": "Plus il y a de X, plus le R² ajusté s'éloigne du R². La capacité de prévision, c'est le R² prévu (p. 985).",
+"hc": false,
+"multi": false,
+"dur": true
+},
+{
+"id": "N173",
+"src": "AJOUT",
+"phase": "ANA",
+"q": "ANOVA du poids selon le type de farine : p = 0, résidus non normaux, alors que le poids global est normal. Quelle est l'interprétation du cours ?",
+"o": [
+"Une autre cause spéciale, cachée jusque-là, agit encore sur le poids",
+"Le type de farine n'a aucun effet",
+"L'effet de la farine est annulé : seuls des résidus normaux révèlent un effet",
+"L'ANOVA doit être remplacée par un Khi²"
+],
+"a": [
+0
+],
+"p": [
+889
+],
+"e": "En isolant la farine, la partie non expliquée devient non normale : il reste une cause spéciale, maintenant visible (p. 889).",
+"hc": false,
+"multi": false,
+"dur": true
+},
+{
+"id": "N174",
+"src": "AJOUT",
+"phase": "ANA",
+"q": "Khi² entre le boulanger et le jour de la semaine : p = 0. Bernard travaille surtout le dimanche et le lundi. Quel risque cela crée-t-il dans l'analyse du poids ?",
+"o": [
+"Aucun : le Khi² prouve que les deux facteurs sont indépendants",
+"Obtenir un poids moyen négatif",
+"Attribuer au boulanger un effet qui vient en fait du jour",
+"Rendre la mesure du poids non répétable"
+],
+"a": [
+2
+],
+"p": [
+892,
+883
+],
+"e": "Les deux X sont liés (p. 892). Une différence entre boulangers peut donc cacher un effet du jour : une corrélation n'est pas une cause (p. 883).",
+"hc": false,
+"multi": false,
+"dur": true
+},
+{
+"id": "N175",
+"src": "AJOUT",
+"phase": "ANA",
+"q": "Quelles affirmations sur la puissance d'un test sont justes ? (2 réponses)",
+"o": [
+"Plus elle est élevée, plus on risque d'accepter H0 à tort",
+"Elle vaut 1 − β",
+"Elle vaut 1 − α",
+"C'est la probabilité de rejeter H0 quand H0 est fausse",
+"Elle se calcule aussi pour les tests de normalité"
+],
+"a": [
+1,
+3
+],
+"p": [
+912
+],
+"e": "Puissance = 1 − β : aptitude à détecter une différence réelle. Pas de calcul de puissance pour les tests de normalité (p. 912).",
+"hc": false,
+"multi": true,
+"dur": true
+},
+{
+"id": "N176",
+"src": "AJOUT",
+"phase": "ANA",
+"q": "Pour préparer un test t, on veut calculer la taille d'échantillon. Quelles valeurs prudentes faut-il saisir ?",
+"o": [
+"La moyenne de la population et la valeur de p visée",
+"La plus grande différence et le plus grand écart type",
+"La plus petite différence à détecter et le plus grand écart type",
+"La plus petite différence à détecter et le plus petit écart type observé"
+],
+"a": [
+2
+],
+"p": [
+913
+],
+"e": "On renseigne les données « les plus contraignantes » : différence mini, écart type maxi, α = 0,05 (p. 913).",
+"hc": false,
+"multi": false,
+"dur": true
+},
+{
+"id": "N177",
+"src": "AJOUT",
+"phase": "ANA",
+"q": "Le tribunal acquitte un suspect qui est en réalité coupable (H0 : il est innocent). De quoi s'agit-il ?",
+"o": [
+"D'une conclusion juste",
+"De la puissance du test",
+"Du risque α : rejeter H0 alors qu'elle est vraie",
+"Du risque β : garder H0 alors que Ha est vraie"
+],
+"a": [
+3
+],
+"p": [
+964,
+947
+],
+"e": "Condamner un innocent = α ; acquitter un coupable = β (p. 964).",
+"hc": false,
+"multi": false,
+"dur": true
+},
+{
+"id": "N178",
+"src": "AJOUT",
+"phase": "ANA",
+"q": "Test de normalité avec N = 12 et p = 0,40. Que dit l'algorithme du cours ?",
+"o": [
+"Pas assez de données : il faut compléter les mesures",
+"Il faut appliquer une transformation de Box-Cox",
+"La normalité est acceptée",
+"La normalité est rejetée"
+],
+"a": [
+0
+],
+"p": [
+956
+],
+"e": "N < 15 : pas assez de données. Entre 15 et 30 : voir le BB. Au-delà de 30 : les données suffisent (p. 956).",
+"hc": false,
+"multi": false,
+"dur": true
+},
+{
+"id": "N179",
+"src": "AJOUT",
+"phase": "ANA",
+"q": "Y est discret (conforme / non conforme) et X continu (température). Que propose le cours ? (2 réponses)",
+"o": [
+"Inverser X et Y pour revenir à un test classique",
+"Un test de Levene",
+"Une régression logistique",
+"Une ANOVA avec Y comme réponse et X comme facteur",
+"Un test t apparié"
+],
+"a": [
+0,
+2
+],
+"p": [
+508,
+966
+],
+"e": "Tableau du choix des tests : X continu et Y discret → régression logistique (p. 508), ou inverser X et Y (p. 966).",
+"hc": false,
+"multi": true,
+"dur": true
+},
+{
+"id": "N180",
+"src": "AJOUT",
+"phase": "ANA",
+"q": "La boîte à moustaches de l'équipe 3 est plus courte que les autres. Que peut-on affirmer ?",
+"o": [
+"L'équipe 3 a moins de mesures que les autres",
+"Rien de définitif : c'est une hypothèse, à confirmer par un test d'égalité des variances",
+"L'équipe 3 a la meilleure moyenne",
+"L'équipe 3 a une dispersion plus faible : des boîtes de longueurs différentes suffisent à le prouver"
+],
+"a": [
+1
+],
+"p": [
+953,
+965
+],
+"e": "Le graphique permet de faire une hypothèse. Seul le test confirme ou non (p. 953). Pour une étendue, il s'agit du test d'égalité des variances (p. 965).",
+"hc": false,
+"multi": false,
+"dur": true
+},
+{
+"id": "N181",
+"src": "AJOUT",
+"phase": "ANA",
+"q": "Pourquoi l'auteur du cours préfère-t-il l'ANOVA au test t, même pour deux groupes ?",
+"o": [
+"Elle ne demande jamais de vérifier les résidus",
+"Elle compare les variances plutôt que les moyennes",
+"Elle donne directement l'intervalle de confiance de la différence",
+"Elle fournit aussi le R² prévu et l'analyse des résidus"
+],
+"a": [
+3
+],
+"p": [
+888
+],
+"e": "L'ANOVA est « plus riche » : résidus, dérive dans le temps, R² prévu. C'est le test t qui donne directement l'IC sur la différence (p. 888).",
+"hc": false,
+"multi": false,
+"dur": true
+},
+{
+"id": "N182",
+"src": "AJOUT",
+"phase": "ANA",
+"q": "Que peut-on conclure d'un diagramme multi-vari où une équipe se détache nettement ?",
+"o": [
+"L'équipe est la cause racine : le graphique le démontre statistiquement",
+"La variation est forcément cyclique",
+"Il n'y a pas d'interaction entre les facteurs",
+"C'est une piste : seule une analyse de variance permet de conclure"
+],
+"a": [
+3
+],
+"p": [
+505,
+502
+],
+"e": "Le multi-vari ne fournit pas de preuve statistique : seule l'ANAVAR permet de conclure (p. 505).",
+"hc": false,
+"multi": false,
+"dur": true
+},
+{
+"id": "N183",
+"src": "AJOUT",
+"phase": "DEF",
+"q": "Un client dit : « Je veux être servi vite au guichet. » Dans le tableau des CTQ, à quoi correspond « 5 minutes maximum » ?",
+"o": [
+"À la caractéristique",
+"À la spécification",
+"Au besoin",
+"À l'exigence"
+],
+"a": [
+1
+],
+"p": [
+446
+],
+"e": "Besoin → exigence (être servi vite) → caractéristique (le temps d'attente) → spécification (la valeur limite : 5 min) (p. 446).",
+"hc": false,
+"multi": false,
+"dur": true
+},
+{
+"id": "N184",
+"src": "AJOUT",
+"phase": "DEF",
+"q": "Dans le tableau des CTQ (besoin, exigences, caractéristiques, spécification), qu'est-ce qu'une « caractéristique » ?",
+"o": [
+"La valeur cible exigée par le client",
+"Ce qui permet de mesurer la satisfaction du client",
+"Ce qui amène le client à utiliser le produit",
+"La fonction que le produit doit remplir"
+],
+"a": [
+1
+],
+"p": [
+446
+],
+"e": "Besoin = raison d'être ; exigences = fonctions ; caractéristiques = critères mesurables ; spécification = niveau des critères (p. 446).",
+"hc": false,
+"multi": false,
+"dur": true
+},
+{
+"id": "N185",
+"src": "AJOUT",
+"phase": "DEF",
+"q": "Kano : pour une caractéristique donnée, une forte performance laisse le client indifférent et une faible performance le mécontente. Elle est :",
+"o": [
+"Attractive (séduction)",
+"Obligatoire (« devrait être »)",
+"Indifférente",
+"Proportionnelle (performance)"
+],
+"a": [
+1
+],
+"p": [
+448
+],
+"e": "C'est la définition des caractéristiques obligatoires. L'attractive est l'inverse : indifférence si elle est absente, délice si elle est présente (p. 448).",
+"hc": false,
+"multi": false,
+"dur": true
+},
+{
+"id": "N186",
+"src": "AJOUT",
+"phase": "DEF",
+"q": "Kano : les réponses des utilisateurs sur une caractéristique sont incohérentes entre elles. Dans quelle catégorie la classer ?",
+"o": [
+"Questionnable",
+"Opposée",
+"Proportionnelle",
+"Indifférente"
+],
+"a": [
+0
+],
+"p": [
+448
+],
+"e": "Questionnable = avis incohérents. Opposée = réponses contraires aux attentes du questionnaire (p. 448).",
+"hc": false,
+"multi": false,
+"dur": true
+},
+{
+"id": "N187",
+"src": "AJOUT",
+"phase": "DEF",
+"q": "Quels éléments font partie des 7 critères de sélection d'un projet 6 sigma ? (3 réponses)",
+"o": [
+"La solution a déjà été validée et chiffrée sur un autre site",
+"Le projet s'appuie sur des données quantifiées",
+"Le projet dure moins d'une semaine",
+"Il n'y a pas de solution a priori",
+"Les problèmes sont connus et compris par toute l'équipe"
+],
+"a": [
+1,
+3,
+4
+],
+"p": [
+436
+],
+"e": "Les 7 critères : perçu par le client, problème compris par l'équipe, objectifs SMART, pas de solution a priori, lien avec la stratégie, outils 6σ utiles, données quantifiées (p. 436).",
+"hc": false,
+"multi": true,
+"dur": true
+},
+{
+"id": "N188",
+"src": "AJOUT",
+"phase": "DEF",
+"q": "À quoi sert surtout le diagramme « Est / N'est pas » en phase Définir ?",
+"o": [
+"À ne pas adopter trop vite une solution et à faire apparaître des oppositions",
+"À répartir les responsabilités dans l'équipe",
+"À fixer, avec tout le groupe, ce qui entre dans le périmètre du projet et ce qui reste en dehors",
+"À classer les attentes du client"
+],
+"a": [
+0
+],
+"p": [
+452,
+454
+],
+"e": "Couplé au QQOQCP, il évite la solution a priori (p. 452). Le périmètre relève du « Dedans / Dehors » (p. 454).",
+"hc": false,
+"multi": false,
+"dur": true
+},
+{
+"id": "N189",
+"src": "AJOUT",
+"phase": "DEF",
+"q": "Dedans / Dehors : que fait le groupe d'un post-it sur lequel il n'y a pas de consensus ?",
+"o": [
+"Il le met « Dehors » par prudence, pour ne pas élargir le périmètre du projet",
+"Il le retire du tableau",
+"Il le place à la frontière, pour le clarifier et en rediscuter plus tard",
+"Il laisse l'animateur trancher tout de suite"
+],
+"a": [
+2
+],
+"p": [
+454
+],
+"e": "Les post-it à la frontière sont clarifiés et rediscutés plus tard (p. 454).",
+"hc": false,
+"multi": false,
+"dur": true
+},
+{
+"id": "N190",
+"src": "AJOUT",
+"phase": "DEF",
+"q": "Quelle description correspond à la charte de projet dans le cours ?",
+"o": [
+"Un compte rendu rédigé à la clôture du projet",
+"Un contrat entre le sponsor et le chef de projet, mis à jour à chaque phase",
+"Un plan de contrôle destiné aux opérateurs",
+"Un document signé par le sponsor, puis figé jusqu'à la clôture du projet"
+],
+"a": [
+1
+],
+"p": [
+456
+],
+"e": "La charte est un moyen de communication, un document de référence et un contrat. Elle est mise à jour à chaque phase (p. 456).",
+"hc": false,
+"multi": false,
+"dur": true
+},
+{
+"id": "N191",
+"src": "AJOUT",
+"phase": "DEF",
+"q": "Matrice des parties prenantes : que représentent l'intérêt et l'engagement ? (2 réponses)",
+"o": [
+"L'intérêt : les résultats du projet vont dans le sens de la partie prenante ou contre elle",
+"L'engagement : la participation de la partie prenante au projet",
+"L'intérêt : la capacité de la partie prenante à agir sur le coût, la qualité et le délai du projet",
+"L'engagement : le budget qu'elle apporte",
+"L'intérêt se note toujours de 0 à 5"
+],
+"a": [
+0,
+1
+],
+"p": [
+445
+],
+"e": "Intérêt de −5 (contre) à +5 (vers) ; engagement de 0 à 5 ; la capacité à agir, c'est le pouvoir (p. 445).",
+"hc": false,
+"multi": true,
+"dur": true
+},
+{
+"id": "N192",
+"src": "AJOUT",
+"phase": "DEF",
+"q": "Dans l'exemple du cours, une association professionnelle a un pouvoir de 5, un intérêt de −5 et un engagement de 1. Quelle est la bonne approche ?",
+"o": [
+"L'associer au projet pour augmenter son intérêt ou son engagement",
+"Demander au sponsor de l'exclure du projet",
+"L'informer une fois la solution choisie, pour éviter les blocages",
+"L'ignorer pour l'instant, car un engagement de 1 la rend inoffensive"
+],
+"a": [
+0
+],
+"p": [
+445
+],
+"e": "Il faut déplacer un maximum de parties prenantes à fort pouvoir vers la zone favorable. Dans l'exemple, l'action prévue est de l'associer au projet (p. 445).",
+"hc": false,
+"multi": false,
+"dur": true
+},
+{
+"id": "N193",
+"src": "AJOUT",
+"phase": "DEF",
+"q": "SIPOC d'un atelier de soudure : où placer « tôle » et « rebut » ?",
+"o": [
+"Tôle : Input ; rebut : Output",
+"Tôle : Supplier ; rebut : Output",
+"Tôle : Process ; rebut : Customer",
+"Tôle : Input ; rebut : Process"
+],
+"a": [
+0
+],
+"p": [
+451
+],
+"e": "La tôle est une entrée, dont Ascométal est le fournisseur. Déchets, rebut et produit fini sont des sorties (p. 451).",
+"hc": false,
+"multi": false,
+"dur": true
+},
+{
+"id": "N194",
+"src": "AJOUT",
+"phase": "DEF",
+"q": "Quels sont les trois livrables de la phase Définir selon le cours ? (3 réponses)",
+"o": [
+"La description à haut niveau du processus ou du produit",
+"L'étude de capabilité du processus et du moyen de mesure",
+"Le plan de contrôle",
+"La charte du projet",
+"La synthèse de la voix du client et des parties prenantes"
+],
+"a": [
+0,
+3,
+4
+],
+"p": [
+443
+],
+"e": "La capabilité appartient à Mesurer, le plan de contrôle à Maîtriser (p. 443).",
+"hc": false,
+"multi": true,
+"dur": true
+},
+{
+"id": "N195",
+"src": "AJOUT",
+"phase": "DEF",
+"q": "Pourquoi un questionnaire fermé est-il risqué au tout début d'un projet ?",
+"o": [
+"Il coûte toujours plus cher et prend plus de temps que des entretiens",
+"Ses réponses ne peuvent pas être comptées",
+"Il est interdit par la norme NF X06-091",
+"On n'en sait pas encore assez pour poser les bonnes questions"
+],
+"a": [
+3
+],
+"p": [
+950
+],
+"e": "« Au départ, vous n'en savez pas assez pour pouvoir exploiter un questionnaire fermé. » L'entretien aide à comprendre et à préparer l'enquête (p. 950).",
+"hc": false,
+"multi": false,
+"dur": true
+},
+{
+"id": "N196",
+"src": "AJOUT",
+"phase": "DEF",
+"q": "Selon le cours, quelle phrase résume le lien entre coûts et qualité ?",
+"o": [
+"Qualité et coûts évoluent sans lien",
+"S'intéresser à la qualité fait diminuer les coûts",
+"S'intéresser aux coûts fait augmenter la qualité",
+"Améliorer la qualité augmente toujours les coûts"
+],
+"a": [
+1
+],
+"p": [
+526
+],
+"e": "« Si vous vous intéressez aux coûts, la qualité diminue. Si vous vous intéressez à la qualité, les coûts diminuent. » (p. 526)",
+"hc": false,
+"multi": false,
+"dur": true
+},
+{
+"id": "N197",
+"src": "AJOUT",
+"phase": "MGT",
+"q": "Quelle définition correspond au Jidoka ?",
+"o": [
+"La machine distingue une pièce non conforme et s'arrête sans qu'un opérateur la surveille",
+"Le signal d'un poste aval autorise la production",
+"L'équipe revient sur ses erreurs pour en tirer des leçons",
+"Le volume et le mix de production sont lissés sur une période fixe pour éviter les gros lots"
+],
+"a": [
+0
+],
+"p": [
+257
+],
+"e": "Jidoka = « autonomation », l'automatisation avec une touche d'intelligence humaine. Les autres définitions : Heijunka, Kanban, Hansei (p. 257).",
+"hc": false,
+"multi": false,
+"dur": true
+},
+{
+"id": "N198",
+"src": "AJOUT",
+"phase": "MGT",
+"q": "Quelles sont les deux fonctions d'un kanban ? (2 réponses)",
+"o": [
+"Autoriser le déplacement des produits (kanban de prélèvement)",
+"Mesurer le TRS du poste",
+"Calculer le stock de sécurité",
+"Prévoir la demande à long terme et planifier la capacité des postes",
+"Autoriser la fabrication (kanban de production)"
+],
+"a": [
+0,
+4
+],
+"p": [
+257
+],
+"e": "Kanban de production et kanban de prélèvement (p. 257).",
+"hc": false,
+"multi": true,
+"dur": true
+},
+{
+"id": "N199",
+"src": "AJOUT",
+"phase": "MGT",
+"q": "Quelle est la différence entre un système « milkman » et un système kanban ?",
+"o": [
+"Le milkman réapprovisionne une fois la dernière pièce prise, sans calcul de stock de sécurité",
+"Le milkman demande un calcul plus précis du stock de sécurité et de la quantité à réapprovisionner",
+"Le milkman ne concerne que les produits finis",
+"Le milkman fonctionne en flux poussé, piloté par le MRP"
+],
+"a": [
+0
+],
+"p": [
+258
+],
+"e": "Le milkman est proche du kanban, mais moins élaboré : il met en évidence les manquants et réduit le temps de rupture (p. 258).",
+"hc": false,
+"multi": false,
+"dur": true
+},
+{
+"id": "N200",
+"src": "AJOUT",
+"phase": "MGT",
+"q": "Quelle est la différence entre le « pace maker » et le goulot ?",
+"o": [
+"Le pace maker donne le rythme ; le goulot limite l'écoulement par manque de capacité",
+"Le goulot donne le rythme de toute la chaîne ; le pace maker limite l'écoulement vers l'aval",
+"Ce sont deux noms pour le même poste",
+"Le pace maker est toujours le dernier poste de la ligne"
+],
+"a": [
+0
+],
+"p": [
+258
+],
+"e": "Le cours met en garde contre la confusion entre procédé « cadenceur » et procédé « goulet » (p. 258).",
+"hc": false,
+"multi": false,
+"dur": true
+},
+{
+"id": "N201",
+"src": "AJOUT",
+"phase": "MGT",
+"q": "L'archivage obligatoire des factures est :",
+"o": [
+"Un gaspillage à supprimer immédiatement",
+"Une valeur ajoutée",
+"Une non-valeur ajoutée obligatoire",
+"Une surproduction"
+],
+"a": [
+2
+],
+"p": [
+631
+],
+"e": "C'est l'exemple du cours : une tâche sans valeur pour le client, mais nécessaire à l'entreprise. On optimise son temps de traitement (p. 631).",
+"hc": false,
+"multi": false,
+"dur": true
+},
+{
+"id": "N202",
+"src": "AJOUT",
+"phase": "MGT",
+"q": "Quel est le bon enchaînement du principe des 5S ?",
+"o": [
+"Nettoyer pour inspecter, inspecter pour détecter, détecter pour corriger",
+"Trier pour corriger, corriger pour nettoyer, nettoyer pour standardiser",
+"Inspecter pour nettoyer, nettoyer pour ranger, ranger pour trier",
+"Détecter pour nettoyer, nettoyer pour corriger, corriger pour inspecter"
+],
+"a": [
+0
+],
+"p": [
+632
+],
+"e": "Principe de la fiche 5S : le nettoyage sert à inspecter, donc à prévenir les pannes (p. 632).",
+"hc": false,
+"multi": false,
+"dur": true
+},
+{
+"id": "N203",
+"src": "AJOUT",
+"phase": "MGT",
+"q": "Quelles affirmations décrivent le SMED ? (2 réponses)",
+"o": [
+"On commence par distinguer les opérations internes et externes",
+"La première étape est d'investir dans un outillage plus rapide",
+"Le changement se mesure de la dernière pièce bonne à la première pièce bonne",
+"Le changement se mesure de l'arrêt de la machine à son redémarrage, réglages exclus",
+"Une opération interne se fait pendant que la machine tourne"
+],
+"a": [
+0,
+2
+],
+"p": [
+258
+],
+"e": "Interne = machine à l'arrêt. On commence par l'organisation, sans investissement, puis on transforme l'interne en externe et on rationalise (p. 258).",
+"hc": false,
+"multi": true,
+"dur": true
+},
+{
+"id": "N204",
+"src": "AJOUT",
+"phase": "MGT",
+"q": "Dans le PDCA, que recouvre l'étape « Act » (ou « Adjust ») ?",
+"o": [
+"Suivre et tester les résultats obtenus, puis les comparer à ceux de la situation initiale",
+"Ancrer l'amélioration pour ne pas revenir en arrière, ou ajuster le plan si le problème persiste",
+"Réaliser les actions prévues",
+"Planifier les ressources nécessaires"
+],
+"a": [
+1
+],
+"p": [
+258
+],
+"e": "Do = réaliser ; Check = comparer ; Plan = préparer ; Act = modifier les règles ou ajuster le plan (p. 258).",
+"hc": false,
+"multi": false,
+"dur": true
+},
+{
+"id": "N205",
+"src": "AJOUT",
+"phase": "MGT",
+"q": "Quel outil met en évidence les déplacements inutiles dans un atelier ?",
+"o": [
+"La Heijunka box",
+"Le diagramme spaghetti",
+"Le Hansei",
+"L'analyse ABC"
+],
+"a": [
+1
+],
+"p": [
+256,
+640
+],
+"e": "Le diagramme spaghetti représente les flux physiques sur un plan. La Heijunka box nivelle volumes et mix, l'ABC segmente les articles, le Hansei est un retour critique (p. 256, p. 640).",
+"hc": false,
+"multi": false,
+"dur": true
+},
+{
+"id": "N206",
+"src": "AJOUT",
+"phase": "MGT",
+"q": "Quels avantages le cours attribue-t-il au FIFO ? (2 réponses)",
+"o": [
+"Il lutte contre la péremption",
+"Il supprime tout besoin d'organisation physique",
+"Il est nécessaire au flux tiré",
+"Il permet aux flux de se croiser",
+"Il augmente la taille des lots"
+],
+"a": [
+0,
+2
+],
+"p": [
+638,
+256
+],
+"e": "Le FIFO garantit des flux qui ne se croisent pas. Son inconvénient est de demander une organisation physique adaptée (p. 638).",
+"hc": false,
+"multi": true,
+"dur": true
+},
+{
+"id": "N207",
+"src": "AJOUT",
+"phase": "MGT",
+"q": "Théorie des contraintes : on gagne une heure sur un poste qui n'est pas le goulot. Quel est l'effet sur le débit du système ?",
+"o": [
+"Le débit augmente d'une heure de production",
+"Le goulot se déplace forcément",
+"Le débit augmente de la moitié",
+"Aucun : un gain sur un non-goulot est un leurre"
+],
+"a": [
+3
+],
+"p": [
+683,
+684
+],
+"e": "Une heure gagnée hors goulot ne change pas le débit ; une heure perdue au goulot est perdue pour tout le système (p. 683, p. 684).",
+"hc": false,
+"multi": false,
+"dur": true
+},
+{
+"id": "N208",
+"src": "AJOUT",
+"phase": "MGT",
+"q": "Calcul du takt time : quel temps faut-il mettre au numérateur ?",
+"o": [
+"Le temps de traversée du produit",
+"Le temps total de 24 heures",
+"Le temps d'ouverture hors pauses",
+"Le temps de cycle du goulot"
+],
+"a": [
+2
+],
+"p": [
+633
+],
+"e": "Takt = temps d'ouverture (hors pauses) / demande client. Il dépend du client, pas de la machine (p. 633).",
+"hc": false,
+"multi": false,
+"dur": true
+},
+{
+"id": "N209",
+"src": "AJOUT",
+"phase": "MGT",
+"q": "Quel ordre de lecture est celui d'un A3 ?",
+"o": [
+"Contexte, objectifs, problème, plan d'action, causes probables, mesures possibles, contrôle des résultats",
+"Contexte, problème, objectifs, causes, mesures possibles, plan d'action, contrôle des résultats",
+"Problème, plan d'action, causes, contexte, objectifs, contrôle",
+"Objectifs, contrôle, contexte, problème, mesures, causes"
+],
+"a": [
+1
+],
+"p": [
+255
+],
+"e": "L'A3 se lit du haut à gauche au bas à droite et « raconte » la démarche dans l'ordre (p. 255).",
+"hc": false,
+"multi": false,
+"dur": true
+},
+{
+"id": "N210",
+"src": "AJOUT",
+"phase": "IMP",
+"q": "AMDEC : quelles règles de cotation sont justes ? (2 réponses)",
+"o": [
+"Plus le moyen de détection en place est efficace, plus la note de détection est forte",
+"La gravité dépend de la fréquence d'apparition",
+"Plus la défaillance risque de passer inaperçue, plus la note de détection est forte",
+"La gravité dépend de l'effet, pas de la cause",
+"La fréquence est celle de l'effet chez le client"
+],
+"a": [
+2,
+3
+],
+"p": [
+291
+],
+"e": "G : la cause n'a pas d'incidence sur la gravité. F : probabilité que la cause apparaisse et entraîne le mode. ND : note forte si le risque de ne pas détecter est grand (p. 291).",
+"hc": false,
+"multi": true,
+"dur": true
+},
+{
+"id": "N211",
+"src": "AJOUT",
+"phase": "IMP",
+"q": "Trois modes de défaillance : A (F2, G4, D4), B (F4, G2, D3), C (F1, G4, D4). Seuil de criticité : 20. Lesquels traiter, et dans quel ordre ?",
+"o": [
+"A, C puis B",
+"A puis B",
+"B seulement, car sa fréquence est la plus forte",
+"A, puis C, car ils ont la même gravité"
+],
+"a": [
+1
+],
+"p": [
+292
+],
+"e": "IPR : A = 32, B = 24, C = 16. Au-delà du seuil de 20, on agit sur A puis B. Plus l'IPR est élevé, plus le problème est prioritaire (p. 292).",
+"hc": false,
+"multi": false,
+"dur": true
+},
+{
+"id": "N212",
+"src": "AJOUT",
+"phase": "IMP",
+"q": "Matrice de criticité du cours : une défaillance « occasionnelle » aux conséquences « critiques » est classée :",
+"o": [
+"Négligeable",
+"Acceptable",
+"Indésirable",
+"Inacceptable"
+],
+"a": [
+2
+],
+"p": [
+295
+],
+"e": "Ligne « Occasionnel » : acceptable, indésirable, indésirable, inacceptable (p. 295).",
+"hc": false,
+"multi": false,
+"dur": true
+},
+{
+"id": "N213",
+"src": "AJOUT",
+"phase": "IMP",
+"q": "Quels paramètres une matrice de criticité utilise-t-elle ?",
+"o": [
+"La gravité et la détection",
+"La fréquence et la gravité",
+"La fréquence, la gravité et la détection",
+"Le coût et la faisabilité"
+],
+"a": [
+1
+],
+"p": [
+294
+],
+"e": "La matrice de criticité ne fait intervenir que F et G ; l'IPR en utilise trois (p. 294).",
+"hc": false,
+"multi": false,
+"dur": true
+},
+{
+"id": "N214",
+"src": "AJOUT",
+"phase": "IMP",
+"q": "AMDEC : « la vanne reste ouverte » est un exemple de :",
+"o": [
+"Cause",
+"Mode de défaillance",
+"Effet",
+"Moyen de détection"
+],
+"a": [
+1
+],
+"p": [
+284,
+283
+],
+"e": "« Défaillance en position ouverte » est un mode générique (p. 284). Le mode est la manière dont le système cesse de fonctionner ou fonctionne mal (p. 283).",
+"hc": false,
+"multi": false,
+"dur": true
+},
+{
+"id": "N215",
+"src": "AJOUT",
+"phase": "IMP",
+"q": "Que se passe-t-il après la mise en œuvre des actions d'une AMDEC ?",
+"o": [
+"On relève le seuil de criticité",
+"On archive l'AMDEC, qui n'est plus utile",
+"On vérifie leur efficacité et on recalcule les criticités",
+"On supprime de la grille les modes déjà traités et on la clôture"
+],
+"a": [
+2
+],
+"p": [
+639,
+300
+],
+"e": "« Vérifier l'efficacité des actions et recalculer les criticités » (p. 639). Le plan d'action comporte une colonne « criticité après action » (p. 300).",
+"hc": false,
+"multi": false,
+"dur": true
+},
+{
+"id": "N216",
+"src": "AJOUT",
+"phase": "IMP",
+"q": "Quelle AMDEC choisir pour réduire les risques de produits non conformes liés à la fabrication ?",
+"o": [
+"L'AMDEC moyen de production",
+"L'AMDEC produit",
+"L'AMDEC fonctionnelle du client",
+"L'AMDEC processus"
+],
+"a": [
+3
+],
+"p": [
+271
+],
+"e": "Produit : conception. Processus : procédé de fabrication. Moyen de production : sécurité et disponibilité des équipements (p. 271).",
+"hc": false,
+"multi": false,
+"dur": true
+},
+{
+"id": "N217",
+"src": "AJOUT",
+"phase": "IMP",
+"q": "Quelles étapes suivent la réalisation des essais, dans la validation d'une solution ?",
+"o": [
+"Réaliser l'AMDEC de toutes les solutions, calculer les capabilités, puis fixer les X",
+"Fixer les X, refaire des essais de confirmation, calculer les nouvelles capabilités",
+"Mettre à jour la voix du client, puis refaire le SIPOC",
+"Déployer partout, puis mesurer les gains"
+],
+"a": [
+1
+],
+"p": [
+518
+],
+"e": "Ordre de la synthèse : essais, X fixés, essais de confirmation, nouvelles capabilités ; l'AMDEC vient ensuite, sur la solution retenue (p. 518).",
+"hc": false,
+"multi": false,
+"dur": true
+},
+{
+"id": "N218",
+"src": "AJOUT",
+"phase": "IMP",
+"q": "Sur quels critères la synthèse du cours sélectionne-t-elle les solutions ? (3 réponses)",
+"o": [
+"L'effet",
+"L'économie",
+"La faisabilité",
+"L'ancienneté de l'idée",
+"Le nombre de personnes qui l'ont proposée"
+],
+"a": [
+0,
+1,
+2
+],
+"p": [
+518
+],
+"e": "Effet : cela résout-il le problème ? Faisabilité : est-ce techniquement faisable ? Économie : à quel coût ? (p. 518)",
+"hc": false,
+"multi": true,
+"dur": true
+},
+{
+"id": "N219",
+"src": "AJOUT",
+"phase": "IMP",
+"q": "Vote pondéré rapide : que fait-on d'une idée sur laquelle les avis sont partagés ?",
+"o": [
+"On en rediscute avant de décider",
+"On l'adopte par défaut, pour avancer",
+"On l'abandonne",
+"On double son poids"
+],
+"a": [
+0
+],
+"p": [
+375
+],
+"e": "Unanimité : adoptée. Presque pas de vote : abandonnée. Avis partagés : nouvelles discussions (p. 375).",
+"hc": false,
+"multi": false,
+"dur": true
+},
+{
+"id": "N220",
+"src": "AJOUT",
+"phase": "IMP",
+"q": "Quelle méthode, fondée sur des mots clés (« aucun », « plus », « moins »…), s'applique à la pression, à la température ou au débit ?",
+"o": [
+"HACCP",
+"Matrice de Pugh",
+"HAZOP",
+"HFMEA"
+],
+"a": [
+2
+],
+"p": [
+302
+],
+"e": "HAZOP : mots clés appliqués à des paramètres physiques. HACCP : points critiques en agroalimentaire. HFMEA : santé (p. 302).",
+"hc": false,
+"multi": false,
+"dur": true
+},
+{
+"id": "N221",
+"src": "AJOUT",
+"phase": "IMP",
+"q": "Technique de l'inversion, plan d'expériences, AMDEC, gestion de projet : dans quel ordre la phase Améliorer les mobilise-t-elle ?",
+"o": [
+"Plan d'expériences, inversion, AMDEC, gestion de projet",
+"Inversion, AMDEC, plan d'expériences, gestion de projet",
+"Inversion, plan d'expériences, AMDEC, gestion de projet",
+"AMDEC, inversion, gestion de projet, plan d'expériences"
+],
+"a": [
+2
+],
+"p": [
+517
+],
+"e": "1. Imaginer des solutions ; 2. expérimenter pour valider ; 3. analyser les risques ; 4. planifier (p. 517).",
+"hc": false,
+"multi": false,
+"dur": true
+},
+{
+"id": "N222",
+"src": "AJOUT",
+"phase": "CTL",
+"q": "Lots de 50 articles, 20 % de non-conformes en moyenne. Quelles sont les limites d'une carte np ?",
+"o": [
+"Environ 0,03 et 0,37",
+"0 et 20",
+"Environ 1,5 et 18,5",
+"Environ 7,2 et 12,8"
+],
+"a": [
+2
+],
+"p": [
+827,
+823
+],
+"e": "np̄ = 10 ; 3√(10 × 0,8) ≈ 8,5, donc 1,5 et 18,5 (p. 827). Les valeurs 0,03 et 0,37 sont celles d'une carte p : une proportion, pas un nombre.",
+"hc": false,
+"multi": false,
+"dur": true
+},
+{
+"id": "N223",
+"src": "AJOUT",
+"phase": "CTL",
+"q": "4 000 articles présentent 1 290 défauts, et un article peut en avoir plusieurs. On prélève des lots de taille constante. Quelle carte choisir ?",
+"o": [
+"Carte c",
+"Carte np",
+"Carte p",
+"Carte u"
+],
+"a": [
+0
+],
+"p": [
+823,
+792
+],
+"e": "On compte des non-conformités (défauts), pas des articles non conformes, avec un échantillon constant : carte c. Taille variable : carte u (p. 792).",
+"hc": false,
+"multi": false,
+"dur": true
+},
+{
+"id": "N224",
+"src": "AJOUT",
+"phase": "CTL",
+"q": "Quelle loi justifie les limites des cartes aux attributs ? (2 réponses)",
+"o": [
+"Poisson pour np et p",
+"Binomiale pour np et p",
+"Poisson pour c et u",
+"Student pour toutes les cartes",
+"Binomiale pour c et u"
+],
+"a": [
+1,
+2
+],
+"p": [
+824
+],
+"e": "Articles non conformes : loi binomiale. Non-conformités : loi de Poisson, où σ = √λ, d'où le 3√c̄ (p. 824).",
+"hc": false,
+"multi": true,
+"dur": true
+},
+{
+"id": "N225",
+"src": "AJOUT",
+"phase": "CTL",
+"q": "Probabilité de détecter un déréglage dès le premier échantillon. Quelle lecture du tableau est juste ? (2 réponses)",
+"o": [
+"Avec n = 5, un déréglage de 1σ est détecté dès le premier point dans environ 78 % des cas",
+"Avec n = 1, on détecte mieux qu'avec n = 5",
+"Augmenter n améliore la détection à déréglage égal",
+"Avec n = 5, un déréglage de 1σ passe inaperçu dans environ 78 % des cas",
+"Le tableau donne le risque α"
+],
+"a": [
+2,
+3
+],
+"p": [
+818,
+817
+],
+"e": "Le tableau donne 1 − β. Pour n = 5 et k = 1 : 22,4 % de détection, donc β ≈ 77,6 % (p. 818).",
+"hc": false,
+"multi": true,
+"dur": true,
+"sortie": "Probabilité (en %) de détecter un déréglage de k écarts types\n  k      0,5     1    1,5     2    2,5\nn = 1    0,6   2,3    6,7  15,9   30,8\nn = 4    2,3  15,9   50,0  84,1   97,7\nn = 5    3,0  22,4   63,7  92,9   99,5"
+},
+{
+"id": "N226",
+"src": "AJOUT",
+"phase": "CTL",
+"q": "Un point sort des limites, on règle la machine, alors qu'elle était bien réglée. De quel risque s'agit-il ?",
+"o": [
+"Le risque β, dit risque client",
+"Le risque β, dit risque fournisseur",
+"Le risque α, dit risque client",
+"Le risque α, dit risque fournisseur"
+],
+"a": [
+3
+],
+"p": [
+811
+],
+"e": "α : conclure à un déréglage qui n'existe pas (fournisseur). β : ne pas voir un vrai déréglage (client) (p. 811).",
+"hc": false,
+"multi": false,
+"dur": true
+},
+{
+"id": "N227",
+"src": "AJOUT",
+"phase": "CTL",
+"q": "Huit points consécutifs de la carte des étendues sont sous la moyenne. Quelle est la bonne réaction ?",
+"o": [
+"Régler le procédé de l'écart moyen",
+"Chercher l'origine de l'amélioration pour la maintenir",
+"Ne rien faire : aucun point n'est hors limites",
+"Augmenter la dispersion pour revenir à la moyenne"
+],
+"a": [
+1
+],
+"p": [
+1038
+],
+"e": "Sur la carte R, une tendance inférieure signifie que la capabilité machine s'améliore. Régler de l'écart moyen, c'est la règle de la carte des moyennes (p. 1038).",
+"hc": false,
+"multi": false,
+"dur": true
+},
+{
+"id": "N228",
+"src": "AJOUT",
+"phase": "CTL",
+"q": "Carte des moyennes : huit points consécutifs au-dessus de la moyenne, tous dans les limites. Que faire ?",
+"o": [
+"Régler de l'écart entre le dernier point et la cible",
+"Recalculer les limites sur ces huit points",
+"Continuer à produire : aucun point n'est hors des limites de contrôle",
+"Régler le procédé de l'écart moyen entre la tendance et la cible"
+],
+"a": [
+3
+],
+"p": [
+1038
+],
+"e": "Plus de 7 points du même côté : on règle de l'écart moyen. L'écart du dernier point sert pour un point hors limites ou une série croissante (p. 1038).",
+"hc": false,
+"multi": false,
+"dur": true
+},
+{
+"id": "N229",
+"src": "AJOUT",
+"phase": "CTL",
+"q": "Quelles étapes précèdent la mise en place des cartes de contrôle en production ? (2 réponses)",
+"o": [
+"Attendre l'apparition d'une cause spéciale",
+"Observer le procédé avec une carte sans limites",
+"Supprimer les prélèvements pour ne pas gêner la production",
+"Vérifier la capabilité et, au besoin, améliorer d'abord le procédé",
+"Fixer les limites de contrôle égales aux tolérances du client"
+],
+"a": [
+1,
+3
+],
+"p": [
+828
+],
+"e": "Observation (normalité), capabilité (Cp et Cpk > 1,66 ; Cm et Cmk > 2), amélioration si besoin, puis calcul des limites (p. 828).",
+"hc": false,
+"multi": true,
+"dur": true
+},
+{
+"id": "N230",
+"src": "AJOUT",
+"phase": "CTL",
+"q": "Un procédé est réglé en moyenne une fois toutes les 8 heures. Quelle fréquence de prélèvement minimale respecte la règle empirique du cours ?",
+"o": [
+"Toutes les 2 heures",
+"Toutes les 8 heures",
+"Une fois par semaine",
+"Toutes les 4 heures"
+],
+"a": [
+0
+],
+"p": [
+819
+],
+"e": "Le prélèvement doit être au moins 4 fois plus fréquent que les actions correctives : 8 h / 4 = 2 h (p. 819).",
+"hc": false,
+"multi": false,
+"dur": true
+},
+{
+"id": "N231",
+"src": "AJOUT",
+"phase": "CTL",
+"q": "Expérience de Deming sur le lanceur : quelle leçon en tirer ?",
+"o": [
+"La dispersion n'a pas d'importance si la moyenne est bonne",
+"Il faut corriger le réglage après chaque pièce, de l'écart mesuré, pour rester sur la cible",
+"Un procédé bien réglé ne varie plus",
+"Décider ou régler à partir d'une seule mesure est irréaliste : il faut un échantillon"
+],
+"a": [
+3
+],
+"p": [
+420,
+419
+],
+"e": "« Régler une machine ou décider à partir d'une mesure est irréaliste. » On raisonne en position ET en dispersion (p. 420).",
+"hc": false,
+"multi": false,
+"dur": true
+},
+{
+"id": "N232",
+"src": "AJOUT",
+"phase": "CTL",
+"q": "Que faut-il faire pour standardiser une solution, d'après la synthèse du cours ? (2 réponses)",
+"o": [
+"Refaire la charte du projet",
+"Interdire toute modification du nouveau standard, même si un point demande un effort particulier",
+"Laisser chaque opérateur choisir sa méthode",
+"Réaliser un audit de poste pour repérer les écarts entre le standard et la pratique",
+"Mettre en place des indicateurs de performance"
+],
+"a": [
+3,
+4
+],
+"p": [
+555
+],
+"e": "Simplifier (audit de poste, points mal formalisés), puis pérenniser (documentation, bonnes pratiques, indicateurs) (p. 555).",
+"hc": false,
+"multi": true,
+"dur": true
+},
+{
+"id": "N233",
+"src": "AJOUT",
+"phase": "CTL",
+"q": "Dans la phase Contrôler, sur quoi place-t-on les limites de contrôle et sur quoi suit-on la capabilité ?",
+"o": [
+"Limites de contrôle sur les tolérances du client, capabilité sur les X",
+"Les deux sur Y uniquement",
+"Limites de contrôle sur Y, capabilité sur les X",
+"Limites de contrôle sur les X critiques, capabilité sur Y"
+],
+"a": [
+3
+],
+"p": [
+554
+],
+"e": "On définit le contrôle de chaque X et ses limites, puis on recalcule les capabilités sur la caractéristique Y (p. 554).",
+"hc": false,
+"multi": false,
+"dur": true
+},
+{
+"id": "N234",
+"src": "AJOUT",
+"phase": "CTL",
+"q": "Quel est l'inconvénient du contrôle par attributs par rapport au contrôle par mesure ? (2 réponses)",
+"o": [
+"Il est moins riche en information",
+"Il ne permet pas de distinguer les causes spéciales",
+"Il exige des critères de non-conformité clairs",
+"Il impose un contrôle à 100 %",
+"Il coûte toujours plus cher"
+],
+"a": [
+0,
+2
+],
+"p": [
+822,
+821
+],
+"e": "Moins riche et dépendant de critères clairs (p. 822). Il sert justement à réduire le coût ou à compter quand on ne peut pas mesurer (p. 821).",
+"hc": false,
+"multi": true,
+"dur": true
+},
+{
 "id": "E1",
 "src": "EXAMEN 2023",
 "phase": "DEF",
@@ -5457,7 +7873,7 @@ window.QUESTIONS = [
 471,
 910
 ],
-"e": "%R&R > 30 % : amélioration nécessaire, le système n'est pas capable (p. 471, 910).",
+"e": "%R&R > 30 % : le système n'est pas capable (p. 471, 910) ; c'est la réponse du corrigé officiel. ⚠ 85,26 est en fait √(78,9² + 32,3²), donc une valeur et non un pourcentage : rapporté à TV, on obtient 85,26 / 344,13 ≈ 24,8 %. Le jour J, vérifiez bien ce que représente le chiffre donné.",
 "hc": false,
 "multi": false
 },

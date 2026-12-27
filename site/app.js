@@ -73,6 +73,7 @@
   function tags(q) {
     let t = `<span class="tag">${PNOM[q.phase]}</span><span class="tag">${q.id}</span>`;
     if (q.src === "AJOUT") t += `<span class="tag aj" title="Question écrite à partir des cours, page citée">Ajoutée (cours)</span>`;
+    if (q.dur) t += `<span class="tag dur" title="Question plus difficile que l'examen">Difficile</span>`;
     if (q.src === "EXAMEN 2023") t += `<span class="tag ex">Exemple d'examen 2023</span>`;
     if (q.hc) t += `<span class="tag hc" title="Sujet non détaillé dans les cours">Non couvert par les cours</span>`;
     if (q.e.includes("⚠")) t += `<span class="tag hc">⚠ à noter</span>`;
@@ -176,7 +177,7 @@
       <label>Phase<select id="fPhase"><option value="TOUT">Toutes les phases</option>${PHASES.map(p => `<option value="${p.id}" ${p.id === filtres.phase ? "selected" : ""}>${p.nom} (${Q.filter(q => q.phase === p.id).length})</option>`).join("")}</select></label>
       <label style="display:block;margin-top:.6rem">Questions<select id="fQuoi">
         <option value="toutes">Toutes</option><option value="nonvues">Jamais travaillées</option><option value="ratees">Ratées à la dernière tentative</option>
-        <option value="arche">Test ARCHE uniquement</option><option value="ajout">Questions ajoutées (cours) uniquement</option></select></label>
+        <option value="arche">Test ARCHE uniquement</option><option value="ajout">Questions ajoutées (cours) uniquement</option><option value="dur">Difficiles uniquement (${Q.filter(q => q.dur).length})</option><option value="minitab">Avec sortie Minitab ou figure à lire (${Q.filter(q => q.sortie || q.img).length})</option></select></label>
       <p><button class="btn" id="go">Commencer</button></p></div>`;
     app.innerHTML = h;
     $("#go").onclick = () => {
@@ -186,6 +187,8 @@
       if (quoi === "ratees") qs = qs.filter(q => S.stats[q.id] && !S.stats[q.id].last);
       if (quoi === "arche") qs = qs.filter(q => q.src === "ARCHE");
       if (quoi === "ajout") qs = qs.filter(q => q.src === "AJOUT");
+      if (quoi === "dur") qs = qs.filter(q => q.dur);
+      if (quoi === "minitab") qs = qs.filter(q => q.sortie || q.img);
       if (!qs.length) { alert("Aucune question pour ce choix."); return; }
       serie = { ids: shuffle(qs.map(q => q.id)), i: 0, ok: 0, fait: 0, mode: "entrainement", titre: "Entraînement" };
       afficherSerie();
@@ -314,7 +317,7 @@
     let h = `<div class="timer"><span>Examen blanc</span><span>⏱ <b id="chrono">${fmt(E.fin - Date.now())}</b></span></div>
       <div class="tabs">${PHASES.map(p => `<button data-qcm="${p.id}" class="${p.id === E.cur ? "on" : ""}">${p.nom} <span class="s">${nbRep(p.id)}/${p.n}</span></button>`).join("")}</div>
       <div class="qnav">${ids.map((x, i) => `<button data-i="${i}" class="${(E.rep[x] || []).length ? "done" : ""} ${i === E.idx ? "cur" : ""}">${i + 1}</button>`).join("")}</div>
-      <div class="card"><div class="muted">QCM ${PNOM[E.cur]}, question ${E.idx + 1} / ${ids.length}</div>${rendreQuestion(q, E.rep[id] || [], { corrige: false, nom: "x" }).replace(/<span class="tag (aj|ex|hc|r)"[^>]*>[^<]*<\/span>/g, "")}</div>
+      <div class="card"><div class="muted">QCM ${PNOM[E.cur]}, question ${E.idx + 1} / ${ids.length}</div>${rendreQuestion(q, E.rep[id] || [], { corrige: false, nom: "x" }).replace(/<span class="tag (aj|ex|hc|r|dur)"[^>]*>[^<]*<\/span>/g, "")}</div>
       <button class="btn sec" id="prev" ${E.idx === 0 ? "disabled" : ""}>← Précédente</button><button class="btn" id="next">${E.idx + 1 < ids.length ? "Suivante →" : "QCM suivant →"}</button>
       <button class="btn sec" id="effacer">Effacer ma réponse</button>
       <p style="margin-top:1.5rem"><button class="btn ko" id="envoyer">Tout envoyer et terminer</button> <button class="btn sec" id="abandon">Abandonner</button></p>`;
@@ -432,6 +435,7 @@
       <li><b>Q86</b> Stock de sécurité : le délai fournisseur compte aussi en théorie ; les cours ne permettent pas de trancher.</li>
       <li>%R&R : les seuils varient selon la source. ${r("p. 471")} : &lt; 10 % souhaitable, 10-20 % acceptable, 20-30 % acceptable selon l'application et les coûts, &gt; 30 % à améliorer. ${r("p. 910")} : 10-20 % « limite ». Minitab ${r("p. 911")} : 10-30 % « limite ». Tous s'accordent sur &lt; 10 % bon et &gt; 30 % inacceptable.</li>
       <li>Exemple d'examen 2023, Q1 (Kano) : la réponse officielle est « catégoriser les fonctions du produit », comme la fiche ${r("p. 643")}. Les notes personnelles ${r("p. 54")} parlent d'« évaluer les attentes des clients ».</li>
+      <li>Exemple d'examen 2023, Q4 (R&R) : le corrigé officiel répond « non capable » d'après « 85,26 % ». Or 85,26 = √(78,9² + 32,3²) est une valeur, pas un pourcentage ; rapportée à TV (344,13), elle donne environ 24,8 %, dans la zone 20-30 % ${r("(p. 471)")}. Le site garde la réponse officielle, avec une note.</li>
       <li>Seuil « capable » : 1,33 (ISO 9000) ou 1,66 (QS 9000) ${r("(p. 1033)")}.</li></ul>
     <h3>Sujets du corrigé non couverts par les cours</h3>
       <p>Double boîte, méthode périodique, PDP, CBN, PIC, données techniques, lot économique, Wilson, stock de sécurité et taux de service (Q15-17, 52-58, 86-90). Les cours ne font que les citer ${r("(p. 28, 650, 661, 672)")}. Ces questions sont gardées avec la mention « Non couvert par les cours » et la réponse du corrigé.</p>
@@ -440,7 +444,7 @@
     <h3>Questions [FIGURE]</h3>
       <p>Les figures des questions 5, 6, 7, 8, 9, 13, 14, 52 et 98 ont été fournies à part et sont intégrées. Les réponses du corrigé sont cohérentes avec les figures et avec les cours. La 52 (MRP) reste « non couverte par les cours ». Les questions 97 et 106 décrivent leur figure dans le texte. Les images des exemples d'examen Q5 et Q6 viennent du PDF d'exemple 2023.</p>
     <h3>Questions ajoutées</h3>
-      <p>${Q.filter(q => q.src === "AJOUT").length} questions ont été écrites à partir des cours pour compléter l'examen blanc, surtout en Define et Improve. Chacune cite sa page source et porte l'étiquette « Ajoutée (cours) ».</p></div>`;
+      <p>${Q.filter(q => q.src === "AJOUT").length} questions ont été écrites à partir des cours pour compléter l'examen blanc, surtout en Define et Improve. Chacune cite sa page source et porte l'étiquette « Ajoutée (cours) ». ${Q.filter(q => q.dur).length} d'entre elles, étiquetées « Difficile », sont volontairement plus dures que l'examen.</p></div>`;
   }
 
   // ---------- Routeur ----------
