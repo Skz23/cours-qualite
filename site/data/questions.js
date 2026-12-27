@@ -37,11 +37,11 @@ window.QUESTIONS = [
 1
 ],
 "p": [
+653,
 649,
-635,
 659
 ],
-"e": "Le Kanban est une « méthode d'appel par l'aval » qui simplifie le pilotage. Il ne supprime pas tout stock, « kanban » veut dire étiquette, et il exige des conditions : fiabilité et flexibilité du fournisseur, consommation régulière du client (p. 649-659).",
+"e": "Le Kanban est une « méthode d'appel par l'aval » qui simplifie le pilotage. Il ne supprime pas tout stock, « kanban » veut dire étiquette, et il exige des conditions : fiabilité et flexibilité du fournisseur, consommation régulière du client (p. 653, 659).",
 "hc": false,
 "multi": false
 },
@@ -747,10 +747,10 @@ window.QUESTIONS = [
 ],
 "p": [
 12,
-659,
+660,
 723
 ],
-"e": "La variabilité impose des stocks tampons ; les stocks cachent les problèmes (analogie du bateau, p. 659 ; loi de Little p. 12).",
+"e": "La variabilité impose des stocks tampons ; les stocks cachent les problèmes (analogie du bateau, p. 660 ; loi de Little p. 12).",
 "hc": false,
 "multi": false
 },
@@ -1580,10 +1580,10 @@ window.QUESTIONS = [
 1
 ],
 "p": [
-352,
+356,
 357
 ],
-"e": "Traiter le symptôme ne supprime pas la cause : « trouver la cause avant la solution » (p. 352-357).",
+"e": "Traiter le symptôme ne supprime pas la cause : « trouver la cause avant la solution » (p. 356).",
 "hc": false,
 "multi": false
 },
@@ -1738,9 +1738,10 @@ window.QUESTIONS = [
 ],
 "p": [
 817,
+818,
 1034
 ],
-"e": "D'après le corrigé, une carte X̄-R (n = 5) détecte très probablement un déréglage de 1,5σ. Nuance des cours : les courbes d'efficacité (p. 817) montrent qu'un décalage de 1σ échappe environ 77 % du temps à un point. La p. 1034 parle d'un déréglage de ±1,5σ « non détectable » pour la convention des DPMO.",
+"e": "D'après le corrigé, une carte X̄-R (n = 5) détecte très probablement un déréglage de 1,5σ. Nuance des cours : les courbes d'efficacité (p. 817) montrent qu'un décalage de 1σ échappe environ 77 % du temps à un point ; à 1,5σ, un point le détecte dans 63,7 % des cas (p. 818). La p. 1034 parle d'un déréglage de ±1,5σ « non détectable » pour la convention des DPMO.",
 "hc": false,
 "multi": false
 },
@@ -2836,7 +2837,7 @@ window.QUESTIONS = [
 788,
 1033
 ],
-"e": "Cp et Cpk utilisent la dispersion court terme ; Pp et Ppk la dispersion globale, long terme (p. 788).",
+"e": "Cp et Cpk utilisent la dispersion court terme ; Pp et Ppk la dispersion globale, long terme (p. 788). ⚠ Le formulaire (p. 1033) calcule Cp avec la dispersion globale et précise que Cp est « parfois nommé Pp » : vérifiez toujours quel σ est donné.",
 "hc": false,
 "multi": false
 },
@@ -2964,9 +2965,9 @@ window.QUESTIONS = [
 1
 ],
 "p": [
-972
+975
 ],
-"e": "ddl = (r − 1)(c − 1) = 2 × 3 = 6 (p. 972).",
+"e": "ddl = (r − 1)(c − 1) = 2 × 3 = 6 (p. 975).",
 "hc": false,
 "multi": false
 },
@@ -3679,10 +3680,10 @@ window.QUESTIONS = [
 3
 ],
 "p": [
-691,
-841
+695,
+842
 ],
-"e": "On relève la VSM actuelle en remontant le flux depuis le client, à pied, en mesurant soi-même (p. 691, 841).",
+"e": "On relève la VSM actuelle en remontant le flux depuis le client, à pied, en mesurant soi-même (p. 695, 842).",
 "hc": false,
 "multi": false
 },
@@ -4424,10 +4425,10 @@ window.QUESTIONS = [
 0
 ],
 "p": [
-967,
-968
+968,
+970
 ],
-"e": "Variances inégales : test t de Welch, moins puissant (p. 968).",
+"e": "Variances inégales : test t de Welch, moins puissant (p. 970).",
 "hc": false,
 "multi": false
 },
@@ -4489,9 +4490,10 @@ window.QUESTIONS = [
 1
 ],
 "p": [
-972
+976,
+967
 ],
-"e": "Condition du Khi 2 : effectifs théoriques ≥ 5, sinon on regroupe des cellules (p. 972).",
+"e": "Condition du Khi 2 : effectifs théoriques ≥ 5 (p. 967), sinon on collecte plus de données ou on regroupe des cellules (p. 976).",
 "hc": false,
 "multi": false
 },
@@ -4510,10 +4512,9 @@ window.QUESTIONS = [
 2
 ],
 "p": [
-979,
 985
 ],
-"e": "R² ajusté pour comparer des modèles à nombre de X différent ; R² prévu pour la capacité de prévision (p. 979).",
+"e": "R² ajusté pour comparer des modèles à nombre de X différent ; R² prévu pour la capacité de prévision (p. 985).",
 "hc": false,
 "multi": false
 },
@@ -4602,7 +4603,7 @@ window.QUESTIONS = [
 "p": [
 552
 ],
-"e": "Validation : processus expérimental, essais, fixer les X (signal/bruit), essais de confirmation, nouvelles capabilités (p. 552).",
+"e": "Validation : processus expérimental, essais, fixer les X (signal/bruit), essais de confirmation, nouvelles capabilités (p. 552). ⚠ « Réduire le ratio signal/bruit » est la formulation du cours ; dans la méthode Taguchi, on cherche au contraire à augmenter ce rapport.",
 "hc": false,
 "multi": true
 },
@@ -5995,13 +5996,13 @@ window.QUESTIONS = [
 "id": "N157",
 "src": "AJOUT",
 "phase": "ANA",
-"q": "Racine du lead time selon le nombre de retouches (1 seul passage, ou 2-3 regroupés). Que conclure ? (2 réponses)",
+"q": "Racine du lead time selon le code retouche (code 1, ou codes 2 et 3 regroupés). Que conclure ? (2 réponses)",
 "o": [
 "Le test de Welch est interdit, car les variances diffèrent",
 "Les retouches expliquent 100 % du délai, puisque p = 0,000",
 "Les dispersions des deux groupes sont différentes",
 "Le groupe 2-3 a la plus grande dispersion",
-"Les délais avec retouches 2-3 sont en moyenne plus longs"
+"Les délais du groupe 2-3 sont en moyenne plus longs"
 ],
 "a": [
 2,
@@ -8372,20 +8373,21 @@ window.QUESTIONS = [
 "id": "N261",
 "src": "AJOUT",
 "phase": "DEF",
-"q": "À quelle phase le tableau des principaux livrables rattache-t-il « CTQ permettant de mesurer la douleur » et « composition de l'équipe projet » ?",
+"q": "Dans l'expression « synthèse des voix » de la phase Définir, que désigne la VOB ?",
 "o": [
-"Mesurer pour les CTQ, Définir pour l'équipe",
-"Définir, pour les deux",
-"Définir pour les CTQ, Améliorer pour l'équipe",
-"Mesurer, pour les deux"
+"La voix des Black Belts",
+"La voix de l'entreprise (business)",
+"La voix du bureau d'études",
+"La voix du client (buyer)"
 ],
 "a": [
 1
 ],
 "p": [
-433
+433,
+443
 ],
-"e": "Tableau des livrables, colonne Définir (p. 433). À noter : le jalon de projet de la p. 556 place « CTQ et Y » en Mesurer.",
+"e": "VOC = client, VOB = business, VOE = employés : la collecte des voix est un livrable de Définir (p. 433).",
 "hc": false,
 "multi": false
 },
@@ -9147,7 +9149,7 @@ window.QUESTIONS = [
 "p": [
 469
 ],
-"e": "Répétabilité : même méthode, mêmes instruments, même opérateur (p. 469). Le corrigé officiel retient b.",
+"e": "Répétabilité : même méthode, mêmes instruments, même opérateur (p. 469). Le corrigé officiel retient b. ⚠ La définition complète de la norme ajoute « pendant un court intervalle de temps », ce qui correspond à la proposition a : signalez-le à votre formateur.",
 "hc": false,
 "multi": false
 },

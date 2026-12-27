@@ -447,6 +447,10 @@
       <li>%R&R : les seuils varient selon la source. ${r("p. 471")} : &lt; 10 % souhaitable, 10-20 % acceptable, 20-30 % acceptable selon l'application et les coûts, &gt; 30 % à améliorer. ${r("p. 910")} : 10-20 % « limite ». Minitab ${r("p. 911")} : 10-30 % « limite ». Tous s'accordent sur &lt; 10 % bon et &gt; 30 % inacceptable.</li>
       <li>Exemple d'examen 2023, Q1 (Kano) : la réponse officielle est « catégoriser les fonctions du produit », comme la fiche ${r("p. 643")}. Les notes personnelles ${r("p. 54")} parlent d'« évaluer les attentes des clients ».</li>
       <li>Exemple d'examen 2023, Q4 (R&R) : le corrigé officiel répond « non capable » d'après « 85,26 % ». Or 85,26 = √(78,9² + 32,3²) est une valeur, pas un pourcentage ; rapportée à TV (344,13), elle donne environ 24,8 %, dans la zone 20-30 % ${r("(p. 471)")}. Le site garde la réponse officielle, avec une note.</li>
+      <li>Exemple d'examen 2023, Q2 (répétabilité) : le corrigé officiel retient b. La définition complète de la norme ajoute pourtant « pendant un court intervalle de temps » (proposition a). Le site garde la réponse officielle, avec une note.</li>
+      <li>Cp et Pp : ${r("p. 788")} calcule Cp avec la dispersion court terme et Pp avec la dispersion globale ; ${r("p. 1033")} calcule Cp avec la dispersion globale (« parfois nommé Pp »).</li>
+      <li>CTQ : ${r("p. 433")} les classe dans les livrables de Définir, ${r("p. 543")} et ${r("p. 556")} dans ceux de Mesurer.</li>
+      <li>Ratio signal/bruit : le cours écrit « réduire » ${r("(p. 518, 552)")} ; la méthode Taguchi cherche à l'augmenter.</li>
       <li>Seuil « capable » : 1,33 (ISO 9000) ou 1,66 (QS 9000) ${r("(p. 1033)")}.</li></ul>
     <h3>Thème officiel absent des cours</h3>
       <p>Le <b>COPIL</b> (comité de pilotage) figure dans la liste des thèmes de l'examen, mais le terme n'a pas été trouvé dans le texte des cours. Le site n'a donc ni question ni fiche dessus : à compléter avec votre formateur.</p>

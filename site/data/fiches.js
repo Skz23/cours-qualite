@@ -19,7 +19,7 @@ window.FICHES = [
 <tr><td>Management de projet complexe</td><td>année</td><td>stratégique</td><td>refonte d'organisation</td></tr></table>
 <ul><li><b>Kaizen</b> = KAI (changement) + ZEN (mieux, bon). Ce sont de petites améliorations continues : un état d'esprit plus qu'une méthode {p:344} {p:635} {p:257}. Kaizen (continu, petits pas) ≠ innovation (rupture) {p:349}.</li>
 <li><b>Les 10 règles du Kaizen</b> {p:15} : abandonner les idées fixes ; accueillir toutes les idées ; s'attaquer aux processus, jamais aux personnes ; ne pas chercher la perfection et gagner 40 à 60 % dès maintenant ; corriger l'erreur tout de suite, sur place ; utiliser l'intelligence plutôt que le portefeuille ; voir les problèmes comme des opportunités ; chercher les causes réelles avec les 5 Pourquoi ; prendre les idées de 10 personnes plutôt qu'attendre l'idée géniale d'une seule ; essayer, puis valider.</li>
-<li><b>Résolution de problème</b> : « la chasse au défaut n'est pas la chasse au coupable » et « trouver la cause avant la solution » {p:352}. Démarche générique en 5 étapes : définir, chercher les causes, trouver les solutions, valider, pérenniser {p:357}.</li>
+<li><b>Résolution de problème</b> : « la chasse au défaut n'est pas la chasse au coupable » et « trouver la cause avant la solution » {p:355} {p:356}. Démarche générique en 5 étapes : définir, chercher les causes, trouver les solutions, valider, pérenniser {p:357}.</li>
 <li><b>5 Pourquoi</b> = une cause racine unique ; <b>6M</b> = toutes les causes potentielles {p:365} {p:366}.</li>
 <li><b>A3</b> (Toyota, lu de haut en bas : contexte, problème, objectifs, causes, mesures, plan d'action, contrôle) {p:255}. <b>8D</b> créé par Ford {p:399}. <b>PDCA</b> : Plan, Do, Check, Act, la roue de Deming {p:258} {p:352}.</li></ul>
 
@@ -75,7 +75,7 @@ window.FICHES = [
 
 <h3>VSM (cartographie de la chaîne de valeur, MIFA) {p:691}</h3>
 <ul><li>Rother et Shook, « Learning to See ». Elle représente les flux d'information et de matière, de la commande à la livraison {p:259}.</li>
-<li>Démarche : choisir la famille → dessiner la VSM actuelle en remontant depuis le client, à pied et à la main → analyser → VSM cible → plan d'action {p:691} {p:841}.</li>
+<li>Démarche : choisir la famille → dessiner la VSM actuelle en remontant depuis le client, à pied et à la main → analyser → VSM cible → plan d'action {p:695} {p:842}.</li>
 <li>Données par étape : temps de cycle, temps de changement, ouverture, nombre d'opérateurs, rebuts… Stocks en pièces et en jours de couverture ; ligne de temps (séjour vs VA) {p:845} {p:848}.</li>
 <li>Directives Lean : takt, flux continu, supermarchés, planifier un seul processus, Heijunka, flux tiré, prélèvement cadencé {p:695} {p:851}.</li></ul>
 
@@ -262,11 +262,11 @@ Finalité : éliminer le temps perdu à chercher {p:632}. Diagnostic 1 à 2 h ; 
 <tr><td>ANOVA, régression</td><td>résidus normaux, indépendants, stables {p:979}</td></tr>
 <tr><td>Égalité des variances</td><td>Bartlett (si normalité) ou Levene (sans) ; Minitab donne les deux, donc rien à vérifier avant {p:971}</td></tr>
 <tr><td>Corrélation</td><td>Pearson (variables normales) ; sinon Spearman</td></tr>
-<tr><td>Khi 2</td><td>effectifs théoriques ≥ 5, sinon regrouper ; ddl = (r − 1)(c − 1) {p:972}</td></tr></table>
+<tr><td>Khi 2</td><td>effectifs théoriques ≥ 5, sinon regrouper ; ddl = (r − 1)(c − 1) {p:975} {p:976}</td></tr></table>
 
 <h3>Régression et corrélation</h3>
 <ul><li>R va de −1 à +1 : forte ou faible, positive ou négative ; R ≈ 0 n'exclut pas une relation non linéaire {p:511} {p:512}.</li>
-<li><b>R²</b> = % de variation expliquée ; <b>R² ajusté</b> pour comparer des modèles à nombre de X différent ; <b>R² prévu</b> pour la capacité de prévision {p:979} {p:985}.</li>
+<li><b>R²</b> = % de variation expliquée ; <b>R² ajusté</b> pour comparer des modèles à nombre de X différent ; <b>R² prévu</b> pour la capacité de prévision {p:985}.</li>
 <li>Corrélation ≠ causalité {p:990}. GLM : FIV &lt; 5 ; on retire les termes à p &gt; 0,05 {p:902}.</li>
 <li>Intervalle de confiance d'une proportion : f ± 1,96 √(f(1 − f)/n) à 95 % {p:976}.</li></ul>`},
 
@@ -380,7 +380,7 @@ Finalité : éliminer le temps perdu à chercher {p:632}. Diagnostic 1 à 2 h ; 
 <tr><td>Loi normale</td><td>±1σ 68,26 % ; ±2σ 95,44 % ; ±3σ 99,73 % ; ±4σ 99,994 %</td><td>{p:423}</td></tr>
 <tr><td>Classes d'histogramme</td><td>1 + 10 log(N)/3 ou √N</td><td>{p:1028}</td></tr>
 <tr><td>Boîte à moustaches</td><td>aberrant au-delà de Q3 + 1,5(Q3 − Q1)</td><td>{p:501}</td></tr>
-<tr><td>Khi 2</td><td>ddl = (r − 1)(c − 1) ; effectifs théoriques ≥ 5</td><td>{p:972}</td></tr>
+<tr><td>Khi 2</td><td>ddl = (r − 1)(c − 1) ; effectifs théoriques ≥ 5</td><td>{p:975} {p:976}</td></tr>
 <tr><td>Test t</td><td>ddl = n1 + n2 − 2</td><td>{p:970}</td></tr>
 <tr><td>IC d'une proportion (95 %)</td><td>f ± 1,96 √(f(1 − f)/n)</td><td>{p:976}</td></tr>
 <tr><td>Décision</td><td>p &lt; 0,05 → Ha ; p ≥ 0,05 → pas de preuve</td><td>{p:954}</td></tr></table>
