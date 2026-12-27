@@ -29,6 +29,15 @@
     try { s = JSON.parse(localStorage.getItem(KEY)); } catch (e) { s = null; }
     if (!s) s = { stats: {}, erreurs: {}, exams: [], exam: null };
     s.stats = s.stats || {}; s.erreurs = s.erreurs || {}; s.exams = s.exams || [];
+    // v2 : options des questions N1 à N110 mélangées, on convertit l'examen en cours et le dernier résultat
+    if ((s.v || 1) < 2) {
+      const ordre = window.ORDRE_V2 || {};
+      [s.exam, s.dernierExam].forEach(e => {
+        const rep = (e && e.rep) || {};
+        Object.keys(rep).forEach(id => { if (ordre[id]) rep[id] = rep[id].map(i => ordre[id][i]).sort(); });
+      });
+      s.v = 2;
+    }
     return s;
   }
   let S = load();
@@ -74,6 +83,7 @@
     let t = `<span class="tag">${PNOM[q.phase]}</span><span class="tag">${q.id}</span>`;
     if (q.src === "AJOUT") t += `<span class="tag aj" title="Question écrite à partir des cours, page citée">Ajoutée (cours)</span>`;
     if (q.dur) t += `<span class="tag dur" title="Question plus difficile que l'examen">Difficile</span>`;
+    if (q.calc) t += `<span class="tag aj">Calcul</span>`;
     if (q.src === "EXAMEN 2023") t += `<span class="tag ex">Exemple d'examen 2023</span>`;
     if (q.hc) t += `<span class="tag hc" title="Sujet non détaillé dans les cours">Non couvert par les cours</span>`;
     if (q.e.includes("⚠")) t += `<span class="tag hc">⚠ à noter</span>`;
@@ -177,7 +187,7 @@
       <label>Phase<select id="fPhase"><option value="TOUT">Toutes les phases</option>${PHASES.map(p => `<option value="${p.id}" ${p.id === filtres.phase ? "selected" : ""}>${p.nom} (${Q.filter(q => q.phase === p.id).length})</option>`).join("")}</select></label>
       <label style="display:block;margin-top:.6rem">Questions<select id="fQuoi">
         <option value="toutes">Toutes</option><option value="nonvues">Jamais travaillées</option><option value="ratees">Ratées à la dernière tentative</option>
-        <option value="arche">Test ARCHE uniquement</option><option value="ajout">Questions ajoutées (cours) uniquement</option><option value="dur">Difficiles uniquement (${Q.filter(q => q.dur).length})</option><option value="minitab">Avec sortie Minitab ou figure à lire (${Q.filter(q => q.sortie || q.img).length})</option></select></label>
+        <option value="arche">Test ARCHE uniquement</option><option value="ajout">Questions ajoutées (cours) uniquement</option><option value="dur">Difficiles uniquement (${Q.filter(q => q.dur).length})</option><option value="calc">Calculs uniquement (${Q.filter(q => q.calc).length})</option><option value="minitab">Avec sortie Minitab ou figure à lire (${Q.filter(q => q.sortie || q.img).length})</option></select></label>
       <p><button class="btn" id="go">Commencer</button></p></div>`;
     app.innerHTML = h;
     $("#go").onclick = () => {
@@ -188,6 +198,7 @@
       if (quoi === "arche") qs = qs.filter(q => q.src === "ARCHE");
       if (quoi === "ajout") qs = qs.filter(q => q.src === "AJOUT");
       if (quoi === "dur") qs = qs.filter(q => q.dur);
+      if (quoi === "calc") qs = qs.filter(q => q.calc);
       if (quoi === "minitab") qs = qs.filter(q => q.sortie || q.img);
       if (!qs.length) { alert("Aucune question pour ce choix."); return; }
       serie = { ids: shuffle(qs.map(q => q.id)), i: 0, ok: 0, fait: 0, mode: "entrainement", titre: "Entraînement" };
@@ -437,6 +448,8 @@
       <li>Exemple d'examen 2023, Q1 (Kano) : la réponse officielle est « catégoriser les fonctions du produit », comme la fiche ${r("p. 643")}. Les notes personnelles ${r("p. 54")} parlent d'« évaluer les attentes des clients ».</li>
       <li>Exemple d'examen 2023, Q4 (R&R) : le corrigé officiel répond « non capable » d'après « 85,26 % ». Or 85,26 = √(78,9² + 32,3²) est une valeur, pas un pourcentage ; rapportée à TV (344,13), elle donne environ 24,8 %, dans la zone 20-30 % ${r("(p. 471)")}. Le site garde la réponse officielle, avec une note.</li>
       <li>Seuil « capable » : 1,33 (ISO 9000) ou 1,66 (QS 9000) ${r("(p. 1033)")}.</li></ul>
+    <h3>Thème officiel absent des cours</h3>
+      <p>Le <b>COPIL</b> (comité de pilotage) figure dans la liste des thèmes de l'examen, mais le terme n'a pas été trouvé dans le texte des cours. Le site n'a donc ni question ni fiche dessus : à compléter avec votre formateur.</p>
     <h3>Sujets du corrigé non couverts par les cours</h3>
       <p>Double boîte, méthode périodique, PDP, CBN, PIC, données techniques, lot économique, Wilson, stock de sécurité et taux de service (Q15-17, 52-58, 86-90). Les cours ne font que les citer ${r("(p. 28, 650, 661, 672)")}. Ces questions sont gardées avec la mention « Non couvert par les cours » et la réponse du corrigé.</p>
     <h3>Explications reprises du corrigé</h3>
