@@ -171,12 +171,15 @@
   function fiches(id) {
     const F = window.FICHES || [];
     const cur = F.find(f => f.id === id) || F[0];
-    let h = `<h1>Fiches de révision</h1><div class="tabs">${F.map(f => `<button data-f="${f.id}" class="${f.id === cur.id ? "on" : ""}">${esc(f.titre)}</button>`).join("")}</div>
-      <div class="card fiche"><h2>${esc(cur.titre)}</h2>${cur.html.replace(/\{p:(\d+)\}/g, (m, p) => lienPage(+p))}
+    const ph = cur.phase || cur.id, complete = F.filter(f => f.phase === cur.id);
+    const lien = complete.map(f => `<a class="btn" href="#fiches/${f.id}">Ouvrir « ${esc(f.titre)} »</a>`).join(" ") || (cur.phase ? `<button class="btn sec" id="imprimer">Imprimer ou enregistrer en PDF</button>` : "");
+    let h = `<h1 class="noprint">Fiches de révision</h1><div class="tabs">${F.map(f => `<button data-f="${f.id}" class="${f.id === cur.id ? "on" : ""}">${esc(f.titre)}</button>`).join("")}</div>
+      ${lien ? `<p class="noprint">${lien}</p>` : ""}<div class="card fiche"><h2>${esc(cur.titre)}</h2>${cur.html.replace(/\{p:(\d+)\}/g, (m, p) => lienPage(+p))}
       <p class="muted">Contenu tiré uniquement des cours. Les liens « p. N » ouvrent la page correspondante.</p></div>
-      ${PNOM[cur.id] ? `<a class="btn" href="#entrainement/${cur.id}">S'entraîner sur ${esc(PNOM[cur.id])}</a><a class="btn sec" href="#questions/${cur.id}">Voir la liste des questions ${esc(PNOM[cur.id])}</a>` : ""}`;
+      ${PNOM[ph] ? `<div class="noprint"><a class="btn" href="#entrainement/${ph}">S'entraîner sur ${esc(PNOM[ph])}</a><a class="btn sec" href="#questions/${ph}">Voir la liste des questions ${esc(PNOM[ph])}</a></div>` : ""}`;
     app.innerHTML = h;
     app.querySelectorAll("[data-f]").forEach(b => b.onclick = () => { location.hash = "#fiches/" + b.dataset.f; });
+    if ($("#imprimer")) $("#imprimer").onclick = () => { app.querySelectorAll(".fiche details").forEach(d => { d.open = true; }); window.print(); };
   }
 
   // Entraînement / révision des erreurs : une question à la fois, correction immédiate.

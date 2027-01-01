@@ -9,4 +9,5 @@ Ouvrir `site/index.html` dans un navigateur (double-clic). Rien n'est envoyé su
 Contenu :
 - `data/questions.js` : 410 questions : les 111 du test ARCHE (figures comprises), 6 exemples d'examen 2023 et 293 questions ajoutées à partir des cours, page citée (dont 20 sur le modèle de l'examen 2023 : sorties Minitab à interpréter, définitions, et 104 plus difficiles que l'examen et 37 calculs).
 - `data/fiches.js` : 8 fiches (6 phases, formulaire, glossaire), tirées des cours.
+- `data/fiches-completes.js` : 3 fiches complètes (Mesurer, Analyser, AMDEC), imprimables.
 - `data/pages.js` : texte des 1 043 pages, pour la recherche hors ligne.

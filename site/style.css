@@ -58,3 +58,15 @@ details.liste summary .q{display:block;margin-top:.3rem}details.liste ol{margin:
 details.liste li.bonne{color:var(--ok);font-weight:600}
 .fiche ol{padding-left:1.3rem}.fiche ol li{margin:.2rem 0}
 pre.sortie { background: #f4f6f8; border: 1px solid #d5dbe1; border-left: 4px solid #4a6fa5; border-radius: 6px; padding: .6em .8em; font: .85em/1.45 ui-monospace, Menlo, Consolas, monospace; white-space: pre-wrap; overflow-x: auto; margin: .5em 0; }
+.tw{overflow-x:auto}
+.somm{font-size:.9rem;color:var(--mute);margin:.6rem 0 1rem}
+.formule{background:#eef3fb;border-left:4px solid #4a6fa5;border-radius:0 8px 8px 0;padding:.6rem .8rem;margin:.6rem 0;line-height:1.7}
+.exemple{background:var(--acc2);border-left:4px solid var(--acc);border-radius:0 8px 8px 0;padding:.6rem .8rem;margin:.6rem 0}
+.exemple table{background:#fff}
+.fiche h3{margin-top:1.6rem;padding-bottom:.2rem;border-bottom:2px solid var(--line)}
+.fiche .pieges{list-style:none;padding:.4rem .8rem;background:var(--ko2);border-radius:8px}.fiche .pieges li::before{content:"⚠ ";color:var(--ko)}
+.fiche details{margin:.35rem 0}.fiche summary{cursor:pointer;font-weight:600}.qr details{border:1px solid var(--line);border-radius:8px;padding:.5rem .7rem}
+svg.sch{display:block;width:100%;max-width:620px;height:auto;margin:.6rem auto;font:13px system-ui,sans-serif}
+.chaine{display:flex;align-items:center;gap:.5rem;margin:.6rem 0}.chaine span{flex:1;text-align:center;border:1px solid var(--acc);border-radius:8px;padding:.5rem;background:var(--acc2);font-size:.9rem}.chaine i{font-style:normal;font-size:1.3rem}
+.mat .m1{background:#e3f4ea}.mat .m2{background:#f4f7d8}.mat .m3{background:#fde9c8}.mat .m4{background:#f8cfcc}
+@media print{.tw,.pieges li{break-inside:avoid}@page{size:A4;margin:12mm}body{background:#fff;font-size:10pt}header,nav,footer,.tabs,.noprint,.btn{display:none!important}main{max-width:none;padding:0}.card{border:0;box-shadow:none;padding:0}.tw{overflow:visible}table{font-size:8.8pt}tr,.exemple,.formule,svg.sch,pre,.qr details{break-inside:avoid}h3{break-after:avoid}a.pg{border:0}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
